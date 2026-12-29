@@ -1,0 +1,12 @@
+,value
+parameters (quantile CNN),7385888.0
+parameters (MSE CNN),3699248.0
+scaler mean kW,77.99992370605469
+scaler std kW,21.364534378051758
+train windows (stride 1),1723555.0
+val windows,1780.0
+checkpoint val loss (recomputed),0.18244294241573034
+history best val loss,0.1824429424157303
+kept epoch,5.0
+epochs run,10.0
+train seconds (recorded),148.6676847934723

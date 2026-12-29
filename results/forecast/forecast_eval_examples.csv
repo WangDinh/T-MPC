@@ -1,0 +1,3601 @@
+example,series,minute,kW
+(a) stable,hist,-60.0,50.19391
+(a) stable,hist,-59.75,49.813103
+(a) stable,hist,-59.5,50.730095
+(a) stable,hist,-59.25,51.018494
+(a) stable,hist,-59.0,51.18661
+(a) stable,hist,-58.75,51.627613
+(a) stable,hist,-58.5,51.991478
+(a) stable,hist,-58.25,52.663303
+(a) stable,hist,-58.0,50.781216
+(a) stable,hist,-57.75,50.042915
+(a) stable,hist,-57.5,51.109077
+(a) stable,hist,-57.25,51.191074
+(a) stable,hist,-57.0,52.02586
+(a) stable,hist,-56.75,53.08547
+(a) stable,hist,-56.5,52.59258
+(a) stable,hist,-56.25,51.28434
+(a) stable,hist,-56.0,52.48011
+(a) stable,hist,-55.75,52.017696
+(a) stable,hist,-55.5,51.611515
+(a) stable,hist,-55.25,52.65353
+(a) stable,hist,-55.0,52.255978
+(a) stable,hist,-54.75,51.75105
+(a) stable,hist,-54.5,50.439632
+(a) stable,hist,-54.25,50.056835
+(a) stable,hist,-54.0,51.250923
+(a) stable,hist,-53.75,52.48793
+(a) stable,hist,-53.5,52.428593
+(a) stable,hist,-53.25,52.444576
+(a) stable,hist,-53.0,52.618687
+(a) stable,hist,-52.75,52.412376
+(a) stable,hist,-52.5,51.942142
+(a) stable,hist,-52.25,52.44791
+(a) stable,hist,-52.0,52.393055
+(a) stable,hist,-51.75,51.785046
+(a) stable,hist,-51.5,52.69562
+(a) stable,hist,-51.25,53.124687
+(a) stable,hist,-51.0,52.70045
+(a) stable,hist,-50.75,53.134575
+(a) stable,hist,-50.5,53.78375
+(a) stable,hist,-50.25,52.73104
+(a) stable,hist,-50.0,50.80962
+(a) stable,hist,-49.75,50.64876
+(a) stable,hist,-49.5,51.33014
+(a) stable,hist,-49.25,51.409954
+(a) stable,hist,-49.0,51.676865
+(a) stable,hist,-48.75,52.61006
+(a) stable,hist,-48.5,52.744728
+(a) stable,hist,-48.25,52.24988
+(a) stable,hist,-48.0,52.273685
+(a) stable,hist,-47.75,52.955063
+(a) stable,hist,-47.5,52.438133
+(a) stable,hist,-47.25,51.767227
+(a) stable,hist,-47.0,52.592236
+(a) stable,hist,-46.75,52.420773
+(a) stable,hist,-46.5,52.197784
+(a) stable,hist,-46.25,51.10851
+(a) stable,hist,-46.0,50.554432
+(a) stable,hist,-45.75,50.604805
+(a) stable,hist,-45.5,51.23397
+(a) stable,hist,-45.25,52.01758
+(a) stable,hist,-45.0,51.027084
+(a) stable,hist,-44.75,51.70111
+(a) stable,hist,-44.5,52.75846
+(a) stable,hist,-44.25,52.111282
+(a) stable,hist,-44.0,52.49669
+(a) stable,hist,-43.75,52.89273
+(a) stable,hist,-43.5,51.73905
+(a) stable,hist,-43.25,51.319187
+(a) stable,hist,-43.0,52.644672
+(a) stable,hist,-42.75,52.24068
+(a) stable,hist,-42.5,52.235622
+(a) stable,hist,-42.25,53.34928
+(a) stable,hist,-42.0,51.76366
+(a) stable,hist,-41.75,50.75856
+(a) stable,hist,-41.5,50.781673
+(a) stable,hist,-41.25,52.432156
+(a) stable,hist,-41.0,52.80406
+(a) stable,hist,-40.75,51.017307
+(a) stable,hist,-40.5,51.67557
+(a) stable,hist,-40.25,52.45205
+(a) stable,hist,-40.0,53.292816
+(a) stable,hist,-39.75,53.47043
+(a) stable,hist,-39.5,52.436672
+(a) stable,hist,-39.25,52.05392
+(a) stable,hist,-39.0,51.36642
+(a) stable,hist,-38.75,51.849678
+(a) stable,hist,-38.5,52.98772
+(a) stable,hist,-38.25,53.24371
+(a) stable,hist,-38.0,52.541634
+(a) stable,hist,-37.75,52.109577
+(a) stable,hist,-37.5,52.63007
+(a) stable,hist,-37.25,51.91339
+(a) stable,hist,-37.0,51.14243
+(a) stable,hist,-36.75,51.382202
+(a) stable,hist,-36.5,51.49479
+(a) stable,hist,-36.25,52.237232
+(a) stable,hist,-36.0,51.637966
+(a) stable,hist,-35.75,49.619602
+(a) stable,hist,-35.5,49.952065
+(a) stable,hist,-35.25,52.437904
+(a) stable,hist,-35.0,53.63655
+(a) stable,hist,-34.75,52.37898
+(a) stable,hist,-34.5,51.64135
+(a) stable,hist,-34.25,51.289894
+(a) stable,hist,-34.0,51.72446
+(a) stable,hist,-33.75,51.86095
+(a) stable,hist,-33.5,52.54704
+(a) stable,hist,-33.25,52.61903
+(a) stable,hist,-33.0,51.76159
+(a) stable,hist,-32.75,52.333023
+(a) stable,hist,-32.5,52.518986
+(a) stable,hist,-32.25,53.152515
+(a) stable,hist,-32.0,53.17701
+(a) stable,hist,-31.75,51.858303
+(a) stable,hist,-31.5,52.603966
+(a) stable,hist,-31.25,52.80671
+(a) stable,hist,-31.0,52.885715
+(a) stable,hist,-30.75,53.634132
+(a) stable,hist,-30.5,51.632446
+(a) stable,hist,-30.25,50.492565
+(a) stable,hist,-30.0,51.163242
+(a) stable,hist,-29.75,52.056274
+(a) stable,hist,-29.5,52.87748
+(a) stable,hist,-29.25,52.96177
+(a) stable,hist,-29.0,51.514374
+(a) stable,hist,-28.75,50.92531
+(a) stable,hist,-28.5,51.52423
+(a) stable,hist,-28.25,51.542286
+(a) stable,hist,-28.0,51.79701
+(a) stable,hist,-27.75,52.129017
+(a) stable,hist,-27.5,52.039772
+(a) stable,hist,-27.25,51.92374
+(a) stable,hist,-27.0,52.04311
+(a) stable,hist,-26.75,52.219524
+(a) stable,hist,-26.5,52.72161
+(a) stable,hist,-26.25,52.820744
+(a) stable,hist,-26.0,52.317616
+(a) stable,hist,-25.75,52.65422
+(a) stable,hist,-25.5,52.549343
+(a) stable,hist,-25.25,51.88154
+(a) stable,hist,-25.0,52.30554
+(a) stable,hist,-24.75,52.14179
+(a) stable,hist,-24.5,51.477955
+(a) stable,hist,-24.25,52.0115
+(a) stable,hist,-24.0,52.870155
+(a) stable,hist,-23.75,52.99186
+(a) stable,hist,-23.5,52.73978
+(a) stable,hist,-23.25,52.40065
+(a) stable,hist,-23.0,50.37952
+(a) stable,hist,-22.75,50.09409
+(a) stable,hist,-22.5,49.395813
+(a) stable,hist,-22.25,49.285755
+(a) stable,hist,-22.0,49.18559
+(a) stable,hist,-21.75,48.312164
+(a) stable,hist,-21.5,48.81563
+(a) stable,hist,-21.25,48.94087
+(a) stable,hist,-21.0,48.927876
+(a) stable,hist,-20.75,49.065876
+(a) stable,hist,-20.5,50.430576
+(a) stable,hist,-20.25,50.982697
+(a) stable,hist,-20.0,50.21151
+(a) stable,hist,-19.75,49.410126
+(a) stable,hist,-19.5,48.306843
+(a) stable,hist,-19.25,49.203186
+(a) stable,hist,-19.0,49.20678
+(a) stable,hist,-18.75,49.20859
+(a) stable,hist,-18.5,51.050087
+(a) stable,hist,-18.25,50.798923
+(a) stable,hist,-18.0,50.49797
+(a) stable,hist,-17.75,49.825912
+(a) stable,hist,-17.5,50.092594
+(a) stable,hist,-17.25,51.15025
+(a) stable,hist,-17.0,52.570843
+(a) stable,hist,-16.75,52.994507
+(a) stable,hist,-16.5,52.588898
+(a) stable,hist,-16.25,51.885326
+(a) stable,hist,-16.0,52.026203
+(a) stable,hist,-15.75,52.067947
+(a) stable,hist,-15.5,52.01298
+(a) stable,hist,-15.25,52.339123
+(a) stable,hist,-15.0,52.73403
+(a) stable,hist,-14.75,52.782906
+(a) stable,hist,-14.5,52.48612
+(a) stable,hist,-14.25,53.56772
+(a) stable,hist,-14.0,54.220493
+(a) stable,hist,-13.75,53.77501
+(a) stable,hist,-13.5,53.11249
+(a) stable,hist,-13.25,52.638577
+(a) stable,hist,-13.0,51.927998
+(a) stable,hist,-12.75,51.196022
+(a) stable,hist,-12.5,52.17329
+(a) stable,hist,-12.25,53.359978
+(a) stable,hist,-12.0,52.4141
+(a) stable,hist,-11.75,51.328037
+(a) stable,hist,-11.5,50.456226
+(a) stable,hist,-11.25,50.774773
+(a) stable,hist,-11.0,51.115288
+(a) stable,hist,-10.75,51.318035
+(a) stable,hist,-10.5,51.77033
+(a) stable,hist,-10.25,51.313663
+(a) stable,hist,-10.0,51.17348
+(a) stable,hist,-9.75,51.00257
+(a) stable,hist,-9.5,53.31279
+(a) stable,hist,-9.25,53.665363
+(a) stable,hist,-9.0,51.83765
+(a) stable,hist,-8.75,52.21181
+(a) stable,hist,-8.5,52.29036
+(a) stable,hist,-8.25,51.536537
+(a) stable,hist,-8.0,52.68366
+(a) stable,hist,-7.75,53.53328
+(a) stable,hist,-7.5,52.478386
+(a) stable,hist,-7.25,52.02425
+(a) stable,hist,-7.0,52.158108
+(a) stable,hist,-6.75,52.221703
+(a) stable,hist,-6.5,51.66729
+(a) stable,hist,-6.25,52.25494
+(a) stable,hist,-6.0,52.764965
+(a) stable,hist,-5.75,52.744267
+(a) stable,hist,-5.5,52.274258
+(a) stable,hist,-5.25,51.962498
+(a) stable,hist,-5.0,52.47666
+(a) stable,hist,-4.75,53.01865
+(a) stable,hist,-4.5,52.571667
+(a) stable,hist,-4.25,52.39666
+(a) stable,hist,-4.0,52.784233
+(a) stable,hist,-3.75,51.990326
+(a) stable,hist,-3.5,52.29519
+(a) stable,hist,-3.25,52.451015
+(a) stable,hist,-3.0,52.135914
+(a) stable,hist,-2.75,52.88169
+(a) stable,hist,-2.5,52.24804
+(a) stable,hist,-2.25,51.7126
+(a) stable,hist,-2.0,52.081635
+(a) stable,hist,-1.75,51.829212
+(a) stable,hist,-1.5,52.31175
+(a) stable,hist,-1.25,52.277134
+(a) stable,hist,-1.0,51.41268
+(a) stable,hist,-0.75,51.731804
+(a) stable,hist,-0.5,51.906948
+(a) stable,hist,-0.25,51.79586
+(a) stable,actual,0.25,51.532623
+(a) stable,actual,0.5,51.7185
+(a) stable,actual,0.75,52.761673
+(a) stable,actual,1.0,52.886795
+(a) stable,actual,1.25,53.18304
+(a) stable,actual,1.5,53.073967
+(a) stable,actual,1.75,52.903194
+(a) stable,actual,2.0,52.9354
+(a) stable,actual,2.25,53.27798
+(a) stable,actual,2.5,53.507523
+(a) stable,actual,2.75,52.733345
+(a) stable,actual,3.0,52.37615
+(a) stable,actual,3.25,52.590508
+(a) stable,actual,3.5,52.70735
+(a) stable,actual,3.75,50.980743
+(a) stable,actual,4.0,50.726475
+(a) stable,actual,4.25,51.12046
+(a) stable,actual,4.5,50.56375
+(a) stable,actual,4.75,51.58495
+(a) stable,actual,5.0,52.04219
+(a) stable,actual,5.25,50.895065
+(a) stable,actual,5.5,51.1375
+(a) stable,actual,5.75,53.006874
+(a) stable,actual,6.0,52.78911
+(a) stable,actual,6.25,51.65307
+(a) stable,actual,6.5,52.516563
+(a) stable,actual,6.75,53.389183
+(a) stable,actual,7.0,52.635242
+(a) stable,actual,7.25,52.297375
+(a) stable,actual,7.5,53.114563
+(a) stable,actual,7.75,53.53535
+(a) stable,actual,8.0,53.08731
+(a) stable,actual,8.25,52.75128
+(a) stable,actual,8.5,53.334446
+(a) stable,actual,8.75,52.850407
+(a) stable,actual,9.0,52.455612
+(a) stable,actual,9.25,52.84029
+(a) stable,actual,9.5,52.47919
+(a) stable,actual,9.75,51.990673
+(a) stable,actual,10.0,51.208443
+(a) stable,actual,10.25,50.39907
+(a) stable,actual,10.5,51.05109
+(a) stable,actual,10.75,51.012627
+(a) stable,actual,11.0,51.600906
+(a) stable,actual,11.25,51.181328
+(a) stable,actual,11.5,49.96138
+(a) stable,actual,11.75,48.5716
+(a) stable,actual,12.0,48.542164
+(a) stable,actual,12.25,49.69699
+(a) stable,actual,12.5,48.874172
+(a) stable,actual,12.75,49.39949
+(a) stable,actual,13.0,50.89978
+(a) stable,actual,13.25,51.802296
+(a) stable,actual,13.5,52.42376
+(a) stable,actual,13.75,52.388687
+(a) stable,actual,14.0,52.038162
+(a) stable,actual,14.25,51.980663
+(a) stable,actual,14.5,51.457413
+(a) stable,actual,14.75,52.319683
+(a) stable,actual,15.0,52.758984
+(a) stable,actual,15.25,52.835804
+(a) stable,actual,15.5,52.200504
+(a) stable,actual,15.75,51.682014
+(a) stable,actual,16.0,52.02154
+(a) stable,actual,16.25,52.13417
+(a) stable,actual,16.5,52.21963
+(a) stable,actual,16.75,51.69063
+(a) stable,actual,17.0,52.545204
+(a) stable,actual,17.25,52.577286
+(a) stable,actual,17.5,51.94927
+(a) stable,actual,17.75,51.555626
+(a) stable,actual,18.0,51.864056
+(a) stable,actual,18.25,52.88997
+(a) stable,actual,18.5,52.573143
+(a) stable,actual,18.75,52.038742
+(a) stable,actual,19.0,51.15174
+(a) stable,actual,19.25,51.94731
+(a) stable,actual,19.5,52.409157
+(a) stable,actual,19.75,52.25011
+(a) stable,actual,20.0,52.055874
+(a) stable,actual,20.25,51.21776
+(a) stable,actual,20.5,52.927345
+(a) stable,actual,20.75,53.676773
+(a) stable,actual,21.0,52.09078
+(a) stable,actual,21.25,52.171368
+(a) stable,actual,21.5,52.50829
+(a) stable,actual,21.75,52.190765
+(a) stable,actual,22.0,51.154736
+(a) stable,actual,22.25,51.47639
+(a) stable,actual,22.5,51.928684
+(a) stable,actual,22.75,51.99354
+(a) stable,actual,23.0,53.59791
+(a) stable,actual,23.25,53.704628
+(a) stable,actual,23.5,52.547844
+(a) stable,actual,23.75,52.591198
+(a) stable,actual,24.0,54.3921
+(a) stable,actual,24.25,54.225807
+(a) stable,actual,24.5,52.227345
+(a) stable,actual,24.75,52.701023
+(a) stable,actual,25.0,52.549686
+(a) stable,actual,25.25,52.37661
+(a) stable,actual,25.5,51.935936
+(a) stable,actual,25.75,51.624
+(a) stable,actual,26.0,51.336452
+(a) stable,actual,26.25,50.887093
+(a) stable,actual,26.5,52.44561
+(a) stable,actual,26.75,52.433765
+(a) stable,actual,27.0,52.71908
+(a) stable,actual,27.25,52.82155
+(a) stable,actual,27.5,52.674118
+(a) stable,actual,27.75,51.88372
+(a) stable,actual,28.0,51.19602
+(a) stable,actual,28.25,51.596794
+(a) stable,actual,28.5,51.88441
+(a) stable,actual,28.75,52.849148
+(a) stable,actual,29.0,53.653343
+(a) stable,actual,29.25,52.87479
+(a) stable,actual,29.5,52.022522
+(a) stable,actual,29.75,52.11372
+(a) stable,actual,30.0,51.540443
+(a) stable,actual,30.25,51.950306
+(a) stable,actual,30.5,52.524426
+(a) stable,actual,30.75,49.896828
+(a) stable,actual,31.0,49.607643
+(a) stable,actual,31.25,51.740246
+(a) stable,actual,31.5,51.25191
+(a) stable,actual,31.75,51.437634
+(a) stable,actual,32.0,52.66066
+(a) stable,actual,32.25,51.838985
+(a) stable,actual,32.5,51.303085
+(a) stable,actual,32.75,51.670162
+(a) stable,actual,33.0,50.648273
+(a) stable,actual,33.25,51.272038
+(a) stable,actual,33.5,52.66779
+(a) stable,actual,33.75,52.977486
+(a) stable,actual,34.0,52.48483
+(a) stable,actual,34.25,51.95065
+(a) stable,actual,34.5,51.262836
+(a) stable,actual,34.75,50.885178
+(a) stable,actual,35.0,50.90875
+(a) stable,actual,35.25,51.135185
+(a) stable,actual,35.5,52.36972
+(a) stable,actual,35.75,52.619907
+(a) stable,actual,36.0,51.787827
+(a) stable,actual,36.25,51.91071
+(a) stable,actual,36.5,52.02989
+(a) stable,actual,36.75,50.65517
+(a) stable,actual,37.0,49.857883
+(a) stable,actual,37.25,50.556965
+(a) stable,actual,37.5,52.15213
+(a) stable,actual,37.75,52.75266
+(a) stable,actual,38.0,51.896713
+(a) stable,actual,38.25,51.75469
+(a) stable,actual,38.5,52.147297
+(a) stable,actual,38.75,51.59507
+(a) stable,actual,39.0,50.70692
+(a) stable,actual,39.25,51.587368
+(a) stable,actual,39.5,52.074734
+(a) stable,actual,39.75,51.948925
+(a) stable,actual,40.0,52.21791
+(a) stable,actual,40.25,51.67362
+(a) stable,actual,40.5,51.134296
+(a) stable,actual,40.75,51.78989
+(a) stable,actual,41.0,52.769554
+(a) stable,actual,41.25,51.635517
+(a) stable,actual,41.5,51.427055
+(a) stable,actual,41.75,52.51611
+(a) stable,actual,42.0,52.26207
+(a) stable,actual,42.25,51.48421
+(a) stable,actual,42.5,51.681202
+(a) stable,actual,42.75,51.614616
+(a) stable,actual,43.0,51.30918
+(a) stable,actual,43.25,51.964798
+(a) stable,actual,43.5,51.11621
+(a) stable,actual,43.75,49.792103
+(a) stable,actual,44.0,50.431614
+(a) stable,actual,44.25,52.085087
+(a) stable,actual,44.5,53.386883
+(a) stable,actual,44.75,51.07182
+(a) stable,actual,45.0,48.788956
+(a) stable,actual,45.25,49.300476
+(a) stable,actual,45.5,49.458076
+(a) stable,actual,45.75,50.832867
+(a) stable,actual,46.0,52.783695
+(a) stable,actual,46.25,51.877342
+(a) stable,actual,46.5,50.37584
+(a) stable,actual,46.75,50.947502
+(a) stable,actual,47.0,51.61496
+(a) stable,actual,47.25,51.096085
+(a) stable,actual,47.5,49.883297
+(a) stable,actual,47.75,49.533348
+(a) stable,actual,48.0,50.05637
+(a) stable,actual,48.25,50.665295
+(a) stable,actual,48.5,51.359093
+(a) stable,actual,48.75,51.056755
+(a) stable,actual,49.0,50.786392
+(a) stable,actual,49.25,52.477695
+(a) stable,actual,49.5,51.616806
+(a) stable,actual,49.75,50.59515
+(a) stable,actual,50.0,51.13944
+(a) stable,actual,50.25,52.31497
+(a) stable,actual,50.5,53.268757
+(a) stable,actual,50.75,52.263058
+(a) stable,actual,51.0,51.24367
+(a) stable,actual,51.25,51.910194
+(a) stable,actual,51.5,52.27012
+(a) stable,actual,51.75,52.220093
+(a) stable,actual,52.0,52.109116
+(a) stable,actual,52.25,51.78643
+(a) stable,actual,52.5,52.618454
+(a) stable,actual,52.75,51.993317
+(a) stable,actual,53.0,51.680054
+(a) stable,actual,53.25,51.221092
+(a) stable,actual,53.5,51.544006
+(a) stable,actual,53.75,51.61416
+(a) stable,actual,54.0,52.43388
+(a) stable,actual,54.25,54.29067
+(a) stable,actual,54.5,52.875484
+(a) stable,actual,54.75,51.876247
+(a) stable,actual,55.0,52.360508
+(a) stable,actual,55.25,51.44557
+(a) stable,actual,55.5,51.44757
+(a) stable,actual,55.75,50.824635
+(a) stable,actual,56.0,50.415825
+(a) stable,actual,56.25,50.70622
+(a) stable,actual,56.5,50.889088
+(a) stable,actual,56.75,51.426476
+(a) stable,actual,57.0,52.189274
+(a) stable,actual,57.25,53.23635
+(a) stable,actual,57.5,53.02463
+(a) stable,actual,57.75,53.075577
+(a) stable,actual,58.0,52.795673
+(a) stable,actual,58.25,52.508858
+(a) stable,actual,58.5,51.792866
+(a) stable,actual,58.75,51.643944
+(a) stable,actual,59.0,52.89434
+(a) stable,actual,59.25,52.2447
+(a) stable,actual,59.5,51.18567
+(a) stable,actual,59.75,51.78252
+(a) stable,actual,60.0,51.638195
+(a) stable,P50,0.25,51.352245
+(a) stable,P50,0.5,51.411156
+(a) stable,P50,0.75,51.649914
+(a) stable,P50,1.0,51.646706
+(a) stable,P50,1.25,51.74425
+(a) stable,P50,1.5,51.69803
+(a) stable,P50,1.75,51.71815
+(a) stable,P50,2.0,51.75187
+(a) stable,P50,2.25,51.896374
+(a) stable,P50,2.5,51.92456
+(a) stable,P50,2.75,51.838146
+(a) stable,P50,3.0,51.617653
+(a) stable,P50,3.25,51.428383
+(a) stable,P50,3.5,51.61248
+(a) stable,P50,3.75,51.673157
+(a) stable,P50,4.0,51.719673
+(a) stable,P50,4.25,51.7186
+(a) stable,P50,4.5,52.058544
+(a) stable,P50,4.75,52.101513
+(a) stable,P50,5.0,51.80005
+(a) stable,P50,5.25,51.757595
+(a) stable,P50,5.5,51.86586
+(a) stable,P50,5.75,52.082844
+(a) stable,P50,6.0,52.077137
+(a) stable,P50,6.25,51.76841
+(a) stable,P50,6.5,52.010143
+(a) stable,P50,6.75,51.715137
+(a) stable,P50,7.0,51.54825
+(a) stable,P50,7.25,51.62194
+(a) stable,P50,7.5,51.761063
+(a) stable,P50,7.75,51.704876
+(a) stable,P50,8.0,51.75287
+(a) stable,P50,8.25,51.63371
+(a) stable,P50,8.5,51.54006
+(a) stable,P50,8.75,51.434853
+(a) stable,P50,9.0,51.66257
+(a) stable,P50,9.25,51.573734
+(a) stable,P50,9.5,51.50419
+(a) stable,P50,9.75,51.451527
+(a) stable,P50,10.0,51.141624
+(a) stable,P50,10.25,51.53669
+(a) stable,P50,10.5,51.794758
+(a) stable,P50,10.75,51.694267
+(a) stable,P50,11.0,51.567207
+(a) stable,P50,11.25,51.618874
+(a) stable,P50,11.5,51.531
+(a) stable,P50,11.75,51.74749
+(a) stable,P50,12.0,51.42493
+(a) stable,P50,12.25,51.348656
+(a) stable,P50,12.5,51.487885
+(a) stable,P50,12.75,51.78527
+(a) stable,P50,13.0,51.67596
+(a) stable,P50,13.25,51.41111
+(a) stable,P50,13.5,51.232246
+(a) stable,P50,13.75,51.207253
+(a) stable,P50,14.0,51.53704
+(a) stable,P50,14.25,51.849327
+(a) stable,P50,14.5,51.543266
+(a) stable,P50,14.75,51.54338
+(a) stable,P50,15.0,51.937584
+(a) stable,P50,15.25,51.9789
+(a) stable,P50,15.5,51.73322
+(a) stable,P50,15.75,51.766235
+(a) stable,P50,16.0,52.53993
+(a) stable,P50,16.25,51.994102
+(a) stable,P50,16.5,51.72427
+(a) stable,P50,16.75,51.665928
+(a) stable,P50,17.0,51.937027
+(a) stable,P50,17.25,51.764652
+(a) stable,P50,17.5,51.720387
+(a) stable,P50,17.75,51.365356
+(a) stable,P50,18.0,51.344463
+(a) stable,P50,18.25,51.33675
+(a) stable,P50,18.5,51.62734
+(a) stable,P50,18.75,51.639645
+(a) stable,P50,19.0,51.588173
+(a) stable,P50,19.25,51.81076
+(a) stable,P50,19.5,51.675827
+(a) stable,P50,19.75,51.705585
+(a) stable,P50,20.0,51.60813
+(a) stable,P50,20.25,51.53374
+(a) stable,P50,20.5,51.530247
+(a) stable,P50,20.75,51.82485
+(a) stable,P50,21.0,51.5538
+(a) stable,P50,21.25,51.562794
+(a) stable,P50,21.5,51.38699
+(a) stable,P50,21.75,51.843002
+(a) stable,P50,22.0,51.50351
+(a) stable,P50,22.25,51.35892
+(a) stable,P50,22.5,51.492077
+(a) stable,P50,22.75,51.889446
+(a) stable,P50,23.0,51.591293
+(a) stable,P50,23.25,51.437702
+(a) stable,P50,23.5,51.2882
+(a) stable,P50,23.75,51.2045
+(a) stable,P50,24.0,51.582
+(a) stable,P50,24.25,51.56743
+(a) stable,P50,24.5,51.974926
+(a) stable,P50,24.75,51.518063
+(a) stable,P50,25.0,51.688175
+(a) stable,P50,25.25,51.628647
+(a) stable,P50,25.5,51.553505
+(a) stable,P50,25.75,51.45556
+(a) stable,P50,26.0,51.50057
+(a) stable,P50,26.25,51.571983
+(a) stable,P50,26.5,51.81823
+(a) stable,P50,26.75,51.513622
+(a) stable,P50,27.0,51.465633
+(a) stable,P50,27.25,51.65782
+(a) stable,P50,27.5,51.753777
+(a) stable,P50,27.75,51.673832
+(a) stable,P50,28.0,51.445057
+(a) stable,P50,28.25,51.417267
+(a) stable,P50,28.5,51.4708
+(a) stable,P50,28.75,51.61045
+(a) stable,P50,29.0,51.716022
+(a) stable,P50,29.25,51.716736
+(a) stable,P50,29.5,51.764973
+(a) stable,P50,29.75,51.838047
+(a) stable,P50,30.0,51.687424
+(a) stable,P50,30.25,51.66665
+(a) stable,P50,30.5,51.74948
+(a) stable,P50,30.75,51.69002
+(a) stable,P50,31.0,51.840393
+(a) stable,P50,31.25,51.794064
+(a) stable,P50,31.5,51.68961
+(a) stable,P50,31.75,51.6191
+(a) stable,P50,32.0,51.386738
+(a) stable,P50,32.25,51.555096
+(a) stable,P50,32.5,51.272106
+(a) stable,P50,32.75,51.532253
+(a) stable,P50,33.0,51.772903
+(a) stable,P50,33.25,51.83777
+(a) stable,P50,33.5,51.660595
+(a) stable,P50,33.75,51.86592
+(a) stable,P50,34.0,51.674953
+(a) stable,P50,34.25,51.707153
+(a) stable,P50,34.5,51.402447
+(a) stable,P50,34.75,51.593594
+(a) stable,P50,35.0,51.871674
+(a) stable,P50,35.25,51.830463
+(a) stable,P50,35.5,51.750202
+(a) stable,P50,35.75,51.453102
+(a) stable,P50,36.0,51.523994
+(a) stable,P50,36.25,51.68997
+(a) stable,P50,36.5,51.839203
+(a) stable,P50,36.75,51.89217
+(a) stable,P50,37.0,51.969444
+(a) stable,P50,37.25,51.71753
+(a) stable,P50,37.5,51.6502
+(a) stable,P50,37.75,51.83939
+(a) stable,P50,38.0,51.64982
+(a) stable,P50,38.25,51.860962
+(a) stable,P50,38.5,51.739902
+(a) stable,P50,38.75,51.514572
+(a) stable,P50,39.0,51.794266
+(a) stable,P50,39.25,51.727894
+(a) stable,P50,39.5,51.647373
+(a) stable,P50,39.75,51.535114
+(a) stable,P50,40.0,51.791325
+(a) stable,P50,40.25,51.722363
+(a) stable,P50,40.5,51.553776
+(a) stable,P50,40.75,51.60893
+(a) stable,P50,41.0,51.774906
+(a) stable,P50,41.25,51.66054
+(a) stable,P50,41.5,51.79738
+(a) stable,P50,41.75,51.74112
+(a) stable,P50,42.0,51.62916
+(a) stable,P50,42.25,51.61729
+(a) stable,P50,42.5,51.901546
+(a) stable,P50,42.75,51.88081
+(a) stable,P50,43.0,51.855415
+(a) stable,P50,43.25,51.43795
+(a) stable,P50,43.5,51.55629
+(a) stable,P50,43.75,51.72997
+(a) stable,P50,44.0,51.360996
+(a) stable,P50,44.25,51.177414
+(a) stable,P50,44.5,51.07251
+(a) stable,P50,44.75,51.5346
+(a) stable,P50,45.0,51.52956
+(a) stable,P50,45.25,51.732235
+(a) stable,P50,45.5,51.954384
+(a) stable,P50,45.75,51.72309
+(a) stable,P50,46.0,51.33413
+(a) stable,P50,46.25,51.491604
+(a) stable,P50,46.5,51.646378
+(a) stable,P50,46.75,51.88235
+(a) stable,P50,47.0,51.199272
+(a) stable,P50,47.25,51.19118
+(a) stable,P50,47.5,51.62102
+(a) stable,P50,47.75,51.78758
+(a) stable,P50,48.0,51.712677
+(a) stable,P50,48.25,51.64083
+(a) stable,P50,48.5,51.84034
+(a) stable,P50,48.75,51.65357
+(a) stable,P50,49.0,51.665997
+(a) stable,P50,49.25,51.62773
+(a) stable,P50,49.5,51.627064
+(a) stable,P50,49.75,51.483982
+(a) stable,P50,50.0,51.667877
+(a) stable,P50,50.25,51.984844
+(a) stable,P50,50.5,51.662067
+(a) stable,P50,50.75,51.578415
+(a) stable,P50,51.0,51.788544
+(a) stable,P50,51.25,51.68622
+(a) stable,P50,51.5,51.440952
+(a) stable,P50,51.75,51.51493
+(a) stable,P50,52.0,51.40664
+(a) stable,P50,52.25,51.28811
+(a) stable,P50,52.5,51.415173
+(a) stable,P50,52.75,51.578636
+(a) stable,P50,53.0,51.864944
+(a) stable,P50,53.25,51.830616
+(a) stable,P50,53.5,51.59294
+(a) stable,P50,53.75,51.750874
+(a) stable,P50,54.0,51.493202
+(a) stable,P50,54.25,51.45095
+(a) stable,P50,54.5,51.352573
+(a) stable,P50,54.75,51.500492
+(a) stable,P50,55.0,51.493763
+(a) stable,P50,55.25,51.409252
+(a) stable,P50,55.5,51.247093
+(a) stable,P50,55.75,51.43269
+(a) stable,P50,56.0,51.52036
+(a) stable,P50,56.25,51.22517
+(a) stable,P50,56.5,51.22795
+(a) stable,P50,56.75,51.510517
+(a) stable,P50,57.0,51.624516
+(a) stable,P50,57.25,51.478474
+(a) stable,P50,57.5,51.593864
+(a) stable,P50,57.75,51.43261
+(a) stable,P50,58.0,51.651665
+(a) stable,P50,58.25,51.56097
+(a) stable,P50,58.5,51.4593
+(a) stable,P50,58.75,51.122982
+(a) stable,P50,59.0,51.322147
+(a) stable,P50,59.25,51.187534
+(a) stable,P50,59.5,51.45731
+(a) stable,P50,59.75,51.43982
+(a) stable,P50,60.0,51.59948
+(a) stable,P90,0.25,52.27336
+(a) stable,P90,0.5,52.751656
+(a) stable,P90,0.75,52.994762
+(a) stable,P90,1.0,52.91012
+(a) stable,P90,1.25,53.10185
+(a) stable,P90,1.5,53.06347
+(a) stable,P90,1.75,53.146423
+(a) stable,P90,2.0,53.289864
+(a) stable,P90,2.25,53.566204
+(a) stable,P90,2.5,53.543327
+(a) stable,P90,2.75,53.42479
+(a) stable,P90,3.0,53.241272
+(a) stable,P90,3.25,53.15883
+(a) stable,P90,3.5,53.32763
+(a) stable,P90,3.75,53.316383
+(a) stable,P90,4.0,53.486633
+(a) stable,P90,4.25,53.415806
+(a) stable,P90,4.5,53.761303
+(a) stable,P90,4.75,54.1243
+(a) stable,P90,5.0,53.69561
+(a) stable,P90,5.25,53.405804
+(a) stable,P90,5.5,53.51673
+(a) stable,P90,5.75,53.712444
+(a) stable,P90,6.0,53.856567
+(a) stable,P90,6.25,53.496437
+(a) stable,P90,6.5,53.639477
+(a) stable,P90,6.75,53.3805
+(a) stable,P90,7.0,53.402992
+(a) stable,P90,7.25,53.419598
+(a) stable,P90,7.5,53.27819
+(a) stable,P90,7.75,53.36221
+(a) stable,P90,8.0,53.480534
+(a) stable,P90,8.25,53.33933
+(a) stable,P90,8.5,53.257
+(a) stable,P90,8.75,53.073193
+(a) stable,P90,9.0,53.314266
+(a) stable,P90,9.25,53.135456
+(a) stable,P90,9.5,53.163685
+(a) stable,P90,9.75,53.052814
+(a) stable,P90,10.0,52.69595
+(a) stable,P90,10.25,53.211533
+(a) stable,P90,10.5,53.26855
+(a) stable,P90,10.75,53.282024
+(a) stable,P90,11.0,53.196827
+(a) stable,P90,11.25,53.314533
+(a) stable,P90,11.5,53.2727
+(a) stable,P90,11.75,53.432156
+(a) stable,P90,12.0,52.980064
+(a) stable,P90,12.25,52.981865
+(a) stable,P90,12.5,53.347164
+(a) stable,P90,12.75,53.50224
+(a) stable,P90,13.0,53.302498
+(a) stable,P90,13.25,52.99689
+(a) stable,P90,13.5,52.844315
+(a) stable,P90,13.75,53.127377
+(a) stable,P90,14.0,53.495773
+(a) stable,P90,14.25,53.688133
+(a) stable,P90,14.5,53.313152
+(a) stable,P90,14.75,53.3203
+(a) stable,P90,15.0,53.704105
+(a) stable,P90,15.25,53.784374
+(a) stable,P90,15.5,53.484154
+(a) stable,P90,15.75,53.535656
+(a) stable,P90,16.0,54.22385
+(a) stable,P90,16.25,53.63453
+(a) stable,P90,16.5,53.333847
+(a) stable,P90,16.75,53.363132
+(a) stable,P90,17.0,53.74656
+(a) stable,P90,17.25,53.704895
+(a) stable,P90,17.5,53.589603
+(a) stable,P90,17.75,53.379208
+(a) stable,P90,18.0,53.330055
+(a) stable,P90,18.25,53.310863
+(a) stable,P90,18.5,53.461117
+(a) stable,P90,18.75,53.50006
+(a) stable,P90,19.0,53.304226
+(a) stable,P90,19.25,53.630608
+(a) stable,P90,19.5,53.470688
+(a) stable,P90,19.75,53.521465
+(a) stable,P90,20.0,53.622
+(a) stable,P90,20.25,53.638573
+(a) stable,P90,20.5,53.741238
+(a) stable,P90,20.75,54.02858
+(a) stable,P90,21.0,53.724236
+(a) stable,P90,21.25,53.68833
+(a) stable,P90,21.5,53.42398
+(a) stable,P90,21.75,53.654987
+(a) stable,P90,22.0,53.4082
+(a) stable,P90,22.25,53.405197
+(a) stable,P90,22.5,53.46987
+(a) stable,P90,22.75,53.869328
+(a) stable,P90,23.0,53.608837
+(a) stable,P90,23.25,53.520187
+(a) stable,P90,23.5,53.42119
+(a) stable,P90,23.75,53.239304
+(a) stable,P90,24.0,53.69377
+(a) stable,P90,24.25,53.72293
+(a) stable,P90,24.5,53.957092
+(a) stable,P90,24.75,53.740883
+(a) stable,P90,25.0,53.803944
+(a) stable,P90,25.25,53.791527
+(a) stable,P90,25.5,53.706444
+(a) stable,P90,25.75,53.533924
+(a) stable,P90,26.0,53.53321
+(a) stable,P90,26.25,53.577103
+(a) stable,P90,26.5,53.857094
+(a) stable,P90,26.75,53.599728
+(a) stable,P90,27.0,53.580215
+(a) stable,P90,27.25,53.742874
+(a) stable,P90,27.5,53.751545
+(a) stable,P90,27.75,53.711548
+(a) stable,P90,28.0,53.486805
+(a) stable,P90,28.25,53.476032
+(a) stable,P90,28.5,53.626526
+(a) stable,P90,28.75,53.8969
+(a) stable,P90,29.0,53.93121
+(a) stable,P90,29.25,53.95218
+(a) stable,P90,29.5,54.01743
+(a) stable,P90,29.75,54.154583
+(a) stable,P90,30.0,53.885063
+(a) stable,P90,30.25,53.913643
+(a) stable,P90,30.5,53.850513
+(a) stable,P90,30.75,54.02368
+(a) stable,P90,31.0,54.083874
+(a) stable,P90,31.25,54.179947
+(a) stable,P90,31.5,54.00565
+(a) stable,P90,31.75,54.06842
+(a) stable,P90,32.0,53.727497
+(a) stable,P90,32.25,53.8108
+(a) stable,P90,32.5,53.585217
+(a) stable,P90,32.75,53.849186
+(a) stable,P90,33.0,53.937786
+(a) stable,P90,33.25,54.27684
+(a) stable,P90,33.5,54.082924
+(a) stable,P90,33.75,54.23134
+(a) stable,P90,34.0,54.168133
+(a) stable,P90,34.25,54.15372
+(a) stable,P90,34.5,53.71293
+(a) stable,P90,34.75,54.0817
+(a) stable,P90,35.0,54.334633
+(a) stable,P90,35.25,54.07425
+(a) stable,P90,35.5,54.026573
+(a) stable,P90,35.75,53.837463
+(a) stable,P90,36.0,53.942455
+(a) stable,P90,36.25,54.006695
+(a) stable,P90,36.5,54.166637
+(a) stable,P90,36.75,54.275166
+(a) stable,P90,37.0,54.344395
+(a) stable,P90,37.25,54.177
+(a) stable,P90,37.5,53.950634
+(a) stable,P90,37.75,54.213676
+(a) stable,P90,38.0,53.981014
+(a) stable,P90,38.25,54.21073
+(a) stable,P90,38.5,54.058098
+(a) stable,P90,38.75,53.917618
+(a) stable,P90,39.0,54.28326
+(a) stable,P90,39.25,54.144806
+(a) stable,P90,39.5,53.926994
+(a) stable,P90,39.75,53.96844
+(a) stable,P90,40.0,54.21669
+(a) stable,P90,40.25,54.100624
+(a) stable,P90,40.5,53.924557
+(a) stable,P90,40.75,53.868706
+(a) stable,P90,41.0,54.165684
+(a) stable,P90,41.25,54.101784
+(a) stable,P90,41.5,54.25265
+(a) stable,P90,41.75,54.32196
+(a) stable,P90,42.0,54.233364
+(a) stable,P90,42.25,54.207844
+(a) stable,P90,42.5,54.497627
+(a) stable,P90,42.75,54.443714
+(a) stable,P90,43.0,54.19319
+(a) stable,P90,43.25,53.890587
+(a) stable,P90,43.5,54.129173
+(a) stable,P90,43.75,54.215965
+(a) stable,P90,44.0,54.073616
+(a) stable,P90,44.25,53.680412
+(a) stable,P90,44.5,53.696857
+(a) stable,P90,44.75,53.952503
+(a) stable,P90,45.0,53.967167
+(a) stable,P90,45.25,54.17386
+(a) stable,P90,45.5,54.463173
+(a) stable,P90,45.75,54.159702
+(a) stable,P90,46.0,53.783463
+(a) stable,P90,46.25,54.030033
+(a) stable,P90,46.5,54.071156
+(a) stable,P90,46.75,54.35194
+(a) stable,P90,47.0,53.571228
+(a) stable,P90,47.25,53.60892
+(a) stable,P90,47.5,54.19018
+(a) stable,P90,47.75,54.40409
+(a) stable,P90,48.0,54.21034
+(a) stable,P90,48.25,54.24434
+(a) stable,P90,48.5,54.41872
+(a) stable,P90,48.75,54.316704
+(a) stable,P90,49.0,54.241283
+(a) stable,P90,49.25,54.180553
+(a) stable,P90,49.5,54.223583
+(a) stable,P90,49.75,53.99723
+(a) stable,P90,50.0,54.495872
+(a) stable,P90,50.25,54.96884
+(a) stable,P90,50.5,54.5655
+(a) stable,P90,50.75,54.445637
+(a) stable,P90,51.0,54.49027
+(a) stable,P90,51.25,54.24565
+(a) stable,P90,51.5,54.256893
+(a) stable,P90,51.75,54.2111
+(a) stable,P90,52.0,54.057724
+(a) stable,P90,52.25,53.959457
+(a) stable,P90,52.5,54.179066
+(a) stable,P90,52.75,54.14509
+(a) stable,P90,53.0,54.52393
+(a) stable,P90,53.25,54.65821
+(a) stable,P90,53.5,54.242416
+(a) stable,P90,53.75,54.578976
+(a) stable,P90,54.0,54.395493
+(a) stable,P90,54.25,54.22829
+(a) stable,P90,54.5,54.30625
+(a) stable,P90,54.75,54.308674
+(a) stable,P90,55.0,54.382942
+(a) stable,P90,55.25,54.4729
+(a) stable,P90,55.5,54.24823
+(a) stable,P90,55.75,54.30217
+(a) stable,P90,56.0,54.72167
+(a) stable,P90,56.25,54.255257
+(a) stable,P90,56.5,54.06746
+(a) stable,P90,56.75,54.264446
+(a) stable,P90,57.0,54.338245
+(a) stable,P90,57.25,54.38935
+(a) stable,P90,57.5,54.4719
+(a) stable,P90,57.75,54.32292
+(a) stable,P90,58.0,54.63526
+(a) stable,P90,58.25,54.470894
+(a) stable,P90,58.5,54.438805
+(a) stable,P90,58.75,54.298103
+(a) stable,P90,59.0,54.636654
+(a) stable,P90,59.25,54.36104
+(a) stable,P90,59.5,54.46488
+(a) stable,P90,59.75,54.312294
+(a) stable,P90,60.0,54.41346
+(a) stable,persistence,0.25,51.711823
+(a) stable,persistence,0.5,51.711823
+(a) stable,persistence,0.75,51.711823
+(a) stable,persistence,1.0,51.711823
+(a) stable,persistence,1.25,51.711823
+(a) stable,persistence,1.5,51.711823
+(a) stable,persistence,1.75,51.711823
+(a) stable,persistence,2.0,51.711823
+(a) stable,persistence,2.25,51.711823
+(a) stable,persistence,2.5,51.711823
+(a) stable,persistence,2.75,51.711823
+(a) stable,persistence,3.0,51.711823
+(a) stable,persistence,3.25,51.711823
+(a) stable,persistence,3.5,51.711823
+(a) stable,persistence,3.75,51.711823
+(a) stable,persistence,4.0,51.711823
+(a) stable,persistence,4.25,51.711823
+(a) stable,persistence,4.5,51.711823
+(a) stable,persistence,4.75,51.711823
+(a) stable,persistence,5.0,51.711823
+(a) stable,persistence,5.25,51.711823
+(a) stable,persistence,5.5,51.711823
+(a) stable,persistence,5.75,51.711823
+(a) stable,persistence,6.0,51.711823
+(a) stable,persistence,6.25,51.711823
+(a) stable,persistence,6.5,51.711823
+(a) stable,persistence,6.75,51.711823
+(a) stable,persistence,7.0,51.711823
+(a) stable,persistence,7.25,51.711823
+(a) stable,persistence,7.5,51.711823
+(a) stable,persistence,7.75,51.711823
+(a) stable,persistence,8.0,51.711823
+(a) stable,persistence,8.25,51.711823
+(a) stable,persistence,8.5,51.711823
+(a) stable,persistence,8.75,51.711823
+(a) stable,persistence,9.0,51.711823
+(a) stable,persistence,9.25,51.711823
+(a) stable,persistence,9.5,51.711823
+(a) stable,persistence,9.75,51.711823
+(a) stable,persistence,10.0,51.711823
+(a) stable,persistence,10.25,51.711823
+(a) stable,persistence,10.5,51.711823
+(a) stable,persistence,10.75,51.711823
+(a) stable,persistence,11.0,51.711823
+(a) stable,persistence,11.25,51.711823
+(a) stable,persistence,11.5,51.711823
+(a) stable,persistence,11.75,51.711823
+(a) stable,persistence,12.0,51.711823
+(a) stable,persistence,12.25,51.711823
+(a) stable,persistence,12.5,51.711823
+(a) stable,persistence,12.75,51.711823
+(a) stable,persistence,13.0,51.711823
+(a) stable,persistence,13.25,51.711823
+(a) stable,persistence,13.5,51.711823
+(a) stable,persistence,13.75,51.711823
+(a) stable,persistence,14.0,51.711823
+(a) stable,persistence,14.25,51.711823
+(a) stable,persistence,14.5,51.711823
+(a) stable,persistence,14.75,51.711823
+(a) stable,persistence,15.0,51.711823
+(a) stable,persistence,15.25,51.711823
+(a) stable,persistence,15.5,51.711823
+(a) stable,persistence,15.75,51.711823
+(a) stable,persistence,16.0,51.711823
+(a) stable,persistence,16.25,51.711823
+(a) stable,persistence,16.5,51.711823
+(a) stable,persistence,16.75,51.711823
+(a) stable,persistence,17.0,51.711823
+(a) stable,persistence,17.25,51.711823
+(a) stable,persistence,17.5,51.711823
+(a) stable,persistence,17.75,51.711823
+(a) stable,persistence,18.0,51.711823
+(a) stable,persistence,18.25,51.711823
+(a) stable,persistence,18.5,51.711823
+(a) stable,persistence,18.75,51.711823
+(a) stable,persistence,19.0,51.711823
+(a) stable,persistence,19.25,51.711823
+(a) stable,persistence,19.5,51.711823
+(a) stable,persistence,19.75,51.711823
+(a) stable,persistence,20.0,51.711823
+(a) stable,persistence,20.25,51.711823
+(a) stable,persistence,20.5,51.711823
+(a) stable,persistence,20.75,51.711823
+(a) stable,persistence,21.0,51.711823
+(a) stable,persistence,21.25,51.711823
+(a) stable,persistence,21.5,51.711823
+(a) stable,persistence,21.75,51.711823
+(a) stable,persistence,22.0,51.711823
+(a) stable,persistence,22.25,51.711823
+(a) stable,persistence,22.5,51.711823
+(a) stable,persistence,22.75,51.711823
+(a) stable,persistence,23.0,51.711823
+(a) stable,persistence,23.25,51.711823
+(a) stable,persistence,23.5,51.711823
+(a) stable,persistence,23.75,51.711823
+(a) stable,persistence,24.0,51.711823
+(a) stable,persistence,24.25,51.711823
+(a) stable,persistence,24.5,51.711823
+(a) stable,persistence,24.75,51.711823
+(a) stable,persistence,25.0,51.711823
+(a) stable,persistence,25.25,51.711823
+(a) stable,persistence,25.5,51.711823
+(a) stable,persistence,25.75,51.711823
+(a) stable,persistence,26.0,51.711823
+(a) stable,persistence,26.25,51.711823
+(a) stable,persistence,26.5,51.711823
+(a) stable,persistence,26.75,51.711823
+(a) stable,persistence,27.0,51.711823
+(a) stable,persistence,27.25,51.711823
+(a) stable,persistence,27.5,51.711823
+(a) stable,persistence,27.75,51.711823
+(a) stable,persistence,28.0,51.711823
+(a) stable,persistence,28.25,51.711823
+(a) stable,persistence,28.5,51.711823
+(a) stable,persistence,28.75,51.711823
+(a) stable,persistence,29.0,51.711823
+(a) stable,persistence,29.25,51.711823
+(a) stable,persistence,29.5,51.711823
+(a) stable,persistence,29.75,51.711823
+(a) stable,persistence,30.0,51.711823
+(a) stable,persistence,30.25,51.711823
+(a) stable,persistence,30.5,51.711823
+(a) stable,persistence,30.75,51.711823
+(a) stable,persistence,31.0,51.711823
+(a) stable,persistence,31.25,51.711823
+(a) stable,persistence,31.5,51.711823
+(a) stable,persistence,31.75,51.711823
+(a) stable,persistence,32.0,51.711823
+(a) stable,persistence,32.25,51.711823
+(a) stable,persistence,32.5,51.711823
+(a) stable,persistence,32.75,51.711823
+(a) stable,persistence,33.0,51.711823
+(a) stable,persistence,33.25,51.711823
+(a) stable,persistence,33.5,51.711823
+(a) stable,persistence,33.75,51.711823
+(a) stable,persistence,34.0,51.711823
+(a) stable,persistence,34.25,51.711823
+(a) stable,persistence,34.5,51.711823
+(a) stable,persistence,34.75,51.711823
+(a) stable,persistence,35.0,51.711823
+(a) stable,persistence,35.25,51.711823
+(a) stable,persistence,35.5,51.711823
+(a) stable,persistence,35.75,51.711823
+(a) stable,persistence,36.0,51.711823
+(a) stable,persistence,36.25,51.711823
+(a) stable,persistence,36.5,51.711823
+(a) stable,persistence,36.75,51.711823
+(a) stable,persistence,37.0,51.711823
+(a) stable,persistence,37.25,51.711823
+(a) stable,persistence,37.5,51.711823
+(a) stable,persistence,37.75,51.711823
+(a) stable,persistence,38.0,51.711823
+(a) stable,persistence,38.25,51.711823
+(a) stable,persistence,38.5,51.711823
+(a) stable,persistence,38.75,51.711823
+(a) stable,persistence,39.0,51.711823
+(a) stable,persistence,39.25,51.711823
+(a) stable,persistence,39.5,51.711823
+(a) stable,persistence,39.75,51.711823
+(a) stable,persistence,40.0,51.711823
+(a) stable,persistence,40.25,51.711823
+(a) stable,persistence,40.5,51.711823
+(a) stable,persistence,40.75,51.711823
+(a) stable,persistence,41.0,51.711823
+(a) stable,persistence,41.25,51.711823
+(a) stable,persistence,41.5,51.711823
+(a) stable,persistence,41.75,51.711823
+(a) stable,persistence,42.0,51.711823
+(a) stable,persistence,42.25,51.711823
+(a) stable,persistence,42.5,51.711823
+(a) stable,persistence,42.75,51.711823
+(a) stable,persistence,43.0,51.711823
+(a) stable,persistence,43.25,51.711823
+(a) stable,persistence,43.5,51.711823
+(a) stable,persistence,43.75,51.711823
+(a) stable,persistence,44.0,51.711823
+(a) stable,persistence,44.25,51.711823
+(a) stable,persistence,44.5,51.711823
+(a) stable,persistence,44.75,51.711823
+(a) stable,persistence,45.0,51.711823
+(a) stable,persistence,45.25,51.711823
+(a) stable,persistence,45.5,51.711823
+(a) stable,persistence,45.75,51.711823
+(a) stable,persistence,46.0,51.711823
+(a) stable,persistence,46.25,51.711823
+(a) stable,persistence,46.5,51.711823
+(a) stable,persistence,46.75,51.711823
+(a) stable,persistence,47.0,51.711823
+(a) stable,persistence,47.25,51.711823
+(a) stable,persistence,47.5,51.711823
+(a) stable,persistence,47.75,51.711823
+(a) stable,persistence,48.0,51.711823
+(a) stable,persistence,48.25,51.711823
+(a) stable,persistence,48.5,51.711823
+(a) stable,persistence,48.75,51.711823
+(a) stable,persistence,49.0,51.711823
+(a) stable,persistence,49.25,51.711823
+(a) stable,persistence,49.5,51.711823
+(a) stable,persistence,49.75,51.711823
+(a) stable,persistence,50.0,51.711823
+(a) stable,persistence,50.25,51.711823
+(a) stable,persistence,50.5,51.711823
+(a) stable,persistence,50.75,51.711823
+(a) stable,persistence,51.0,51.711823
+(a) stable,persistence,51.25,51.711823
+(a) stable,persistence,51.5,51.711823
+(a) stable,persistence,51.75,51.711823
+(a) stable,persistence,52.0,51.711823
+(a) stable,persistence,52.25,51.711823
+(a) stable,persistence,52.5,51.711823
+(a) stable,persistence,52.75,51.711823
+(a) stable,persistence,53.0,51.711823
+(a) stable,persistence,53.25,51.711823
+(a) stable,persistence,53.5,51.711823
+(a) stable,persistence,53.75,51.711823
+(a) stable,persistence,54.0,51.711823
+(a) stable,persistence,54.25,51.711823
+(a) stable,persistence,54.5,51.711823
+(a) stable,persistence,54.75,51.711823
+(a) stable,persistence,55.0,51.711823
+(a) stable,persistence,55.25,51.711823
+(a) stable,persistence,55.5,51.711823
+(a) stable,persistence,55.75,51.711823
+(a) stable,persistence,56.0,51.711823
+(a) stable,persistence,56.25,51.711823
+(a) stable,persistence,56.5,51.711823
+(a) stable,persistence,56.75,51.711823
+(a) stable,persistence,57.0,51.711823
+(a) stable,persistence,57.25,51.711823
+(a) stable,persistence,57.5,51.711823
+(a) stable,persistence,57.75,51.711823
+(a) stable,persistence,58.0,51.711823
+(a) stable,persistence,58.25,51.711823
+(a) stable,persistence,58.5,51.711823
+(a) stable,persistence,58.75,51.711823
+(a) stable,persistence,59.0,51.711823
+(a) stable,persistence,59.25,51.711823
+(a) stable,persistence,59.5,51.711823
+(a) stable,persistence,59.75,51.711823
+(a) stable,persistence,60.0,51.711823
+(b) level change,hist,-60.0,64.16687
+(b) level change,hist,-59.75,79.53006
+(b) level change,hist,-59.5,75.06749
+(b) level change,hist,-59.25,65.33562
+(b) level change,hist,-59.0,74.01858
+(b) level change,hist,-58.75,88.19877
+(b) level change,hist,-58.5,85.748
+(b) level change,hist,-58.25,86.98528
+(b) level change,hist,-58.0,92.12257
+(b) level change,hist,-57.75,90.96831
+(b) level change,hist,-57.5,91.222115
+(b) level change,hist,-57.25,91.41474
+(b) level change,hist,-57.0,87.53947
+(b) level change,hist,-56.75,87.480705
+(b) level change,hist,-56.5,83.87016
+(b) level change,hist,-56.25,79.82447
+(b) level change,hist,-56.0,82.235435
+(b) level change,hist,-55.75,84.707016
+(b) level change,hist,-55.5,87.41964
+(b) level change,hist,-55.25,91.37989
+(b) level change,hist,-55.0,92.56567
+(b) level change,hist,-54.75,90.067856
+(b) level change,hist,-54.5,86.05711
+(b) level change,hist,-54.25,83.870735
+(b) level change,hist,-54.0,84.19389
+(b) level change,hist,-53.75,78.53105
+(b) level change,hist,-53.5,82.42566
+(b) level change,hist,-53.25,92.22906
+(b) level change,hist,-53.0,88.84023
+(b) level change,hist,-52.75,87.32994
+(b) level change,hist,-52.5,89.63132
+(b) level change,hist,-52.25,84.86411
+(b) level change,hist,-52.0,85.89531
+(b) level change,hist,-51.75,82.2336
+(b) level change,hist,-51.5,81.23609
+(b) level change,hist,-51.25,82.36712
+(b) level change,hist,-51.0,81.53256
+(b) level change,hist,-50.75,86.898346
+(b) level change,hist,-50.5,87.511406
+(b) level change,hist,-50.25,89.317024
+(b) level change,hist,-50.0,92.62616
+(b) level change,hist,-49.75,91.38093
+(b) level change,hist,-49.5,91.02063
+(b) level change,hist,-49.25,89.05988
+(b) level change,hist,-49.0,81.91816
+(b) level change,hist,-48.75,78.95335
+(b) level change,hist,-48.5,83.667305
+(b) level change,hist,-48.25,84.017365
+(b) level change,hist,-48.0,78.75704
+(b) level change,hist,-47.75,80.78264
+(b) level change,hist,-47.5,84.58616
+(b) level change,hist,-47.25,81.18698
+(b) level change,hist,-47.0,79.27787
+(b) level change,hist,-46.75,80.70893
+(b) level change,hist,-46.5,85.786064
+(b) level change,hist,-46.25,87.99625
+(b) level change,hist,-46.0,81.07349
+(b) level change,hist,-45.75,81.32993
+(b) level change,hist,-45.5,85.11056
+(b) level change,hist,-45.25,83.11438
+(b) level change,hist,-45.0,84.309235
+(b) level change,hist,-44.75,87.75648
+(b) level change,hist,-44.5,90.906784
+(b) level change,hist,-44.25,89.788414
+(b) level change,hist,-44.0,78.9216
+(b) level change,hist,-43.75,76.92647
+(b) level change,hist,-43.5,80.08149
+(b) level change,hist,-43.25,81.37881
+(b) level change,hist,-43.0,84.81477
+(b) level change,hist,-42.75,86.310234
+(b) level change,hist,-42.5,81.04473
+(b) level change,hist,-42.25,77.26227
+(b) level change,hist,-42.0,80.50239
+(b) level change,hist,-41.75,83.188446
+(b) level change,hist,-41.5,84.16652
+(b) level change,hist,-41.25,83.337715
+(b) level change,hist,-41.0,84.98371
+(b) level change,hist,-40.75,86.509995
+(b) level change,hist,-40.5,85.916595
+(b) level change,hist,-40.25,86.60095
+(b) level change,hist,-40.0,91.981
+(b) level change,hist,-39.75,91.99192
+(b) level change,hist,-39.5,87.18228
+(b) level change,hist,-39.25,87.96969
+(b) level change,hist,-39.0,88.617935
+(b) level change,hist,-38.75,85.18392
+(b) level change,hist,-38.5,85.57378
+(b) level change,hist,-38.25,92.00032
+(b) level change,hist,-38.0,89.75391
+(b) level change,hist,-37.75,89.47883
+(b) level change,hist,-37.5,91.62473
+(b) level change,hist,-37.25,87.01944
+(b) level change,hist,-37.0,88.00603
+(b) level change,hist,-36.75,89.33025
+(b) level change,hist,-36.5,89.73977
+(b) level change,hist,-36.25,92.80934
+(b) level change,hist,-36.0,93.51222
+(b) level change,hist,-35.75,92.77818
+(b) level change,hist,-35.5,88.74754
+(b) level change,hist,-35.25,88.74042
+(b) level change,hist,-35.0,85.96397
+(b) level change,hist,-34.75,76.06788
+(b) level change,hist,-34.5,83.444664
+(b) level change,hist,-34.25,85.98156
+(b) level change,hist,-34.0,79.2313
+(b) level change,hist,-33.75,80.690994
+(b) level change,hist,-33.5,83.347725
+(b) level change,hist,-33.25,80.71089
+(b) level change,hist,-33.0,77.510895
+(b) level change,hist,-32.75,83.2395
+(b) level change,hist,-32.5,86.391884
+(b) level change,hist,-32.25,86.186264
+(b) level change,hist,-32.0,85.5073
+(b) level change,hist,-31.75,84.98934
+(b) level change,hist,-31.5,90.241394
+(b) level change,hist,-31.25,91.87911
+(b) level change,hist,-31.0,90.58847
+(b) level change,hist,-30.75,89.820496
+(b) level change,hist,-30.5,91.33113
+(b) level change,hist,-30.25,91.78827
+(b) level change,hist,-30.0,91.43671
+(b) level change,hist,-29.75,92.265625
+(b) level change,hist,-29.5,92.47033
+(b) level change,hist,-29.25,94.73755
+(b) level change,hist,-29.0,89.7347
+(b) level change,hist,-28.75,83.218925
+(b) level change,hist,-28.5,79.90737
+(b) level change,hist,-28.25,79.76455
+(b) level change,hist,-28.0,90.14503
+(b) level change,hist,-27.75,100.82497
+(b) level change,hist,-27.5,102.6438
+(b) level change,hist,-27.25,102.4345
+(b) level change,hist,-27.0,92.018486
+(b) level change,hist,-26.75,83.88361
+(b) level change,hist,-26.5,76.84217
+(b) level change,hist,-26.25,62.196228
+(b) level change,hist,-26.0,54.269165
+(b) level change,hist,-25.75,51.439587
+(b) level change,hist,-25.5,52.330383
+(b) level change,hist,-25.25,53.65265
+(b) level change,hist,-25.0,68.659454
+(b) level change,hist,-24.75,82.00325
+(b) level change,hist,-24.5,76.962685
+(b) level change,hist,-24.25,71.09689
+(b) level change,hist,-24.0,73.51981
+(b) level change,hist,-23.75,79.0895
+(b) level change,hist,-23.5,80.961586
+(b) level change,hist,-23.25,78.44895
+(b) level change,hist,-23.0,76.43495
+(b) level change,hist,-22.75,77.323906
+(b) level change,hist,-22.5,73.972
+(b) level change,hist,-22.25,70.03325
+(b) level change,hist,-22.0,75.728966
+(b) level change,hist,-21.75,83.51792
+(b) level change,hist,-21.5,78.63801
+(b) level change,hist,-21.25,74.95169
+(b) level change,hist,-21.0,80.14244
+(b) level change,hist,-20.75,81.20309
+(b) level change,hist,-20.5,85.36148
+(b) level change,hist,-20.25,87.3741
+(b) level change,hist,-20.0,87.89275
+(b) level change,hist,-19.75,92.6373
+(b) level change,hist,-19.5,92.816475
+(b) level change,hist,-19.25,91.216934
+(b) level change,hist,-19.0,93.72854
+(b) level change,hist,-18.75,92.34175
+(b) level change,hist,-18.5,85.59885
+(b) level change,hist,-18.25,80.43431
+(b) level change,hist,-18.0,76.32007
+(b) level change,hist,-17.75,76.604355
+(b) level change,hist,-17.5,78.2546
+(b) level change,hist,-17.25,78.81166
+(b) level change,hist,-17.0,77.63659
+(b) level change,hist,-16.75,80.50124
+(b) level change,hist,-16.5,77.77919
+(b) level change,hist,-16.25,75.89779
+(b) level change,hist,-16.0,83.20409
+(b) level change,hist,-15.75,83.24468
+(b) level change,hist,-15.5,76.524536
+(b) level change,hist,-15.25,78.88043
+(b) level change,hist,-15.0,83.24284
+(b) level change,hist,-14.75,83.42834
+(b) level change,hist,-14.5,86.25952
+(b) level change,hist,-14.25,84.67344
+(b) level change,hist,-14.0,85.51812
+(b) level change,hist,-13.75,84.943344
+(b) level change,hist,-13.5,77.03778
+(b) level change,hist,-13.25,77.39578
+(b) level change,hist,-13.0,80.36105
+(b) level change,hist,-12.75,83.79093
+(b) level change,hist,-12.5,84.23656
+(b) level change,hist,-12.25,82.48119
+(b) level change,hist,-12.0,89.55461
+(b) level change,hist,-11.75,89.823944
+(b) level change,hist,-11.5,87.4768
+(b) level change,hist,-11.25,88.0595
+(b) level change,hist,-11.0,90.89057
+(b) level change,hist,-10.75,91.47351
+(b) level change,hist,-10.5,88.842186
+(b) level change,hist,-10.25,91.15886
+(b) level change,hist,-10.0,90.26106
+(b) level change,hist,-9.75,89.76437
+(b) level change,hist,-9.5,84.805
+(b) level change,hist,-9.25,83.497795
+(b) level change,hist,-9.0,83.02308
+(b) level change,hist,-8.75,78.13546
+(b) level change,hist,-8.5,77.9395
+(b) level change,hist,-8.25,78.93942
+(b) level change,hist,-8.0,76.66001
+(b) level change,hist,-7.75,77.020874
+(b) level change,hist,-7.5,77.54654
+(b) level change,hist,-7.25,77.78425
+(b) level change,hist,-7.0,82.77525
+(b) level change,hist,-6.75,85.03869
+(b) level change,hist,-6.5,86.001
+(b) level change,hist,-6.25,89.28195
+(b) level change,hist,-6.0,83.30103
+(b) level change,hist,-5.75,78.37328
+(b) level change,hist,-5.5,86.7968
+(b) level change,hist,-5.25,89.42283
+(b) level change,hist,-5.0,88.97916
+(b) level change,hist,-4.75,86.95297
+(b) level change,hist,-4.5,87.54073
+(b) level change,hist,-4.25,87.12673
+(b) level change,hist,-4.0,85.281906
+(b) level change,hist,-3.75,82.41645
+(b) level change,hist,-3.5,80.38118
+(b) level change,hist,-3.25,77.966644
+(b) level change,hist,-3.0,77.91155
+(b) level change,hist,-2.75,83.639015
+(b) level change,hist,-2.5,80.04273
+(b) level change,hist,-2.25,76.02348
+(b) level change,hist,-2.0,77.946625
+(b) level change,hist,-1.75,80.74722
+(b) level change,hist,-1.5,83.45892
+(b) level change,hist,-1.25,81.5137
+(b) level change,hist,-1.0,80.50136
+(b) level change,hist,-0.75,82.59827
+(b) level change,hist,-0.5,88.67659
+(b) level change,hist,-0.25,90.88677
+(b) level change,actual,0.25,84.492546
+(b) level change,actual,0.5,85.7917
+(b) level change,actual,0.75,82.7005
+(b) level change,actual,1.0,81.35271
+(b) level change,actual,1.25,84.906654
+(b) level change,actual,1.5,85.4705
+(b) level change,actual,1.75,87.28198
+(b) level change,actual,2.0,85.001076
+(b) level change,actual,2.25,76.423225
+(b) level change,actual,2.5,77.43339
+(b) level change,actual,2.75,84.03128
+(b) level change,actual,3.0,83.64166
+(b) level change,actual,3.25,84.46736
+(b) level change,actual,3.5,85.68475
+(b) level change,actual,3.75,84.68988
+(b) level change,actual,4.0,82.829414
+(b) level change,actual,4.25,82.589294
+(b) level change,actual,4.5,84.37329
+(b) level change,actual,4.75,87.57109
+(b) level change,actual,5.0,86.471695
+(b) level change,actual,5.25,88.36345
+(b) level change,actual,5.5,89.06
+(b) level change,actual,5.75,84.269104
+(b) level change,actual,6.0,86.52218
+(b) level change,actual,6.25,85.71143
+(b) level change,actual,6.5,83.4227
+(b) level change,actual,6.75,71.6298
+(b) level change,actual,7.0,54.39716
+(b) level change,actual,7.25,53.06408
+(b) level change,actual,7.5,52.90446
+(b) level change,actual,7.75,61.464603
+(b) level change,actual,8.0,74.82473
+(b) level change,actual,8.25,75.604195
+(b) level change,actual,8.5,67.29039
+(b) level change,actual,8.75,69.4364
+(b) level change,actual,9.0,78.90228
+(b) level change,actual,9.25,86.36188
+(b) level change,actual,9.5,89.82912
+(b) level change,actual,9.75,87.96842
+(b) level change,actual,10.0,88.08135
+(b) level change,actual,10.25,87.91747
+(b) level change,actual,10.5,88.29686
+(b) level change,actual,10.75,91.282265
+(b) level change,actual,11.0,92.139465
+(b) level change,actual,11.25,85.93154
+(b) level change,actual,11.5,83.15648
+(b) level change,actual,11.75,84.065674
+(b) level change,actual,12.0,87.42401
+(b) level change,actual,12.25,87.11972
+(b) level change,actual,12.5,77.260315
+(b) level change,actual,12.75,77.2702
+(b) level change,actual,13.0,81.49967
+(b) level change,actual,13.25,82.31295
+(b) level change,actual,13.5,86.42271
+(b) level change,actual,13.75,81.366615
+(b) level change,actual,14.0,78.568436
+(b) level change,actual,14.25,84.73381
+(b) level change,actual,14.5,87.57259
+(b) level change,actual,14.75,86.461815
+(b) level change,actual,15.0,87.17951
+(b) level change,actual,15.25,89.239174
+(b) level change,actual,15.5,83.4802
+(b) level change,actual,15.75,80.84394
+(b) level change,actual,16.0,84.594666
+(b) level change,actual,16.25,83.41511
+(b) level change,actual,16.5,85.35562
+(b) level change,actual,16.75,82.47729
+(b) level change,actual,17.0,79.58009
+(b) level change,actual,17.25,83.374054
+(b) level change,actual,17.5,82.75777
+(b) level change,actual,17.75,84.827774
+(b) level change,actual,18.0,85.217735
+(b) level change,actual,18.25,79.94683
+(b) level change,actual,18.5,79.125725
+(b) level change,actual,18.75,81.73266
+(b) level change,actual,19.0,80.73929
+(b) level change,actual,19.25,84.28842
+(b) level change,actual,19.5,89.91825
+(b) level change,actual,19.75,92.33474
+(b) level change,actual,20.0,89.85292
+(b) level change,actual,20.25,86.10772
+(b) level change,actual,20.5,87.954155
+(b) level change,actual,20.75,83.55162
+(b) level change,actual,21.0,82.34319
+(b) level change,actual,21.25,84.42573
+(b) level change,actual,21.5,79.018654
+(b) level change,actual,21.75,63.579105
+(b) level change,actual,22.0,48.202454
+(b) level change,actual,22.25,48.915455
+(b) level change,actual,22.5,48.79321
+(b) level change,actual,22.75,48.08872
+(b) level change,actual,23.0,48.039383
+(b) level change,actual,23.25,47.69358
+(b) level change,actual,23.5,47.650913
+(b) level change,actual,23.75,46.550133
+(b) level change,actual,24.0,46.52909
+(b) level change,actual,24.25,48.011673
+(b) level change,actual,24.5,48.08124
+(b) level change,actual,24.75,47.689095
+(b) level change,actual,25.0,48.774235
+(b) level change,actual,25.25,49.613045
+(b) level change,actual,25.5,49.45434
+(b) level change,actual,25.75,48.780216
+(b) level change,actual,26.0,49.04253
+(b) level change,actual,26.25,49.603962
+(b) level change,actual,26.5,49.334053
+(b) level change,actual,26.75,47.74809
+(b) level change,actual,27.0,47.91771
+(b) level change,actual,27.25,50.045563
+(b) level change,actual,27.5,50.487617
+(b) level change,actual,27.75,51.0755
+(b) level change,actual,28.0,51.071587
+(b) level change,actual,28.25,57.14428
+(b) level change,actual,28.5,62.61172
+(b) level change,actual,28.75,75.74933
+(b) level change,actual,29.0,88.78147
+(b) level change,actual,29.25,85.919235
+(b) level change,actual,29.5,87.97544
+(b) level change,actual,29.75,87.17124
+(b) level change,actual,30.0,88.58448
+(b) level change,actual,30.25,71.887505
+(b) level change,actual,30.5,53.53571
+(b) level change,actual,30.75,52.48273
+(b) level change,actual,31.0,51.038868
+(b) level change,actual,31.25,49.005627
+(b) level change,actual,31.5,47.683804
+(b) level change,actual,31.75,47.93439
+(b) level change,actual,32.0,47.906216
+(b) level change,actual,32.25,47.131805
+(b) level change,actual,32.5,47.11697
+(b) level change,actual,32.75,47.97027
+(b) level change,actual,33.0,49.002396
+(b) level change,actual,33.25,48.760433
+(b) level change,actual,33.5,48.72766
+(b) level change,actual,33.75,50.186665
+(b) level change,actual,34.0,50.20219
+(b) level change,actual,34.25,50.597103
+(b) level change,actual,34.5,50.579502
+(b) level change,actual,34.75,48.545383
+(b) level change,actual,35.0,48.677406
+(b) level change,actual,35.25,46.77887
+(b) level change,actual,35.5,48.411983
+(b) level change,actual,35.75,49.253437
+(b) level change,actual,36.0,48.526985
+(b) level change,actual,36.25,62.61494
+(b) level change,actual,36.5,77.230644
+(b) level change,actual,36.75,89.40029
+(b) level change,actual,37.0,103.41441
+(b) level change,actual,37.25,91.339066
+(b) level change,actual,37.5,72.523575
+(b) level change,actual,37.75,82.140335
+(b) level change,actual,38.0,100.56322
+(b) level change,actual,38.25,88.16127
+(b) level change,actual,38.5,68.4497
+(b) level change,actual,38.75,82.3593
+(b) level change,actual,39.0,95.67308
+(b) level change,actual,39.25,83.714455
+(b) level change,actual,39.5,70.36491
+(b) level change,actual,39.75,86.607285
+(b) level change,actual,40.0,110.06602
+(b) level change,actual,40.25,99.82273
+(b) level change,actual,40.5,82.66519
+(b) level change,actual,40.75,94.41061
+(b) level change,actual,41.0,110.27117
+(b) level change,actual,41.25,94.40877
+(b) level change,actual,41.5,78.08751
+(b) level change,actual,41.75,74.95582
+(b) level change,actual,42.0,70.6922
+(b) level change,actual,42.25,88.03362
+(b) level change,actual,42.5,102.485565
+(b) level change,actual,42.75,86.43984
+(b) level change,actual,43.0,78.99348
+(b) level change,actual,43.25,81.43538
+(b) level change,actual,43.5,74.33609
+(b) level change,actual,43.75,69.86248
+(b) level change,actual,44.0,61.073025
+(b) level change,actual,44.25,51.11506
+(b) level change,actual,44.5,48.062843
+(b) level change,actual,44.75,47.858837
+(b) level change,actual,45.0,47.793633
+(b) level change,actual,45.25,46.53691
+(b) level change,actual,45.5,46.4893
+(b) level change,actual,45.75,47.910587
+(b) level change,actual,46.0,48.898552
+(b) level change,actual,46.25,48.213036
+(b) level change,actual,46.5,48.196705
+(b) level change,actual,46.75,49.89054
+(b) level change,actual,47.0,51.647858
+(b) level change,actual,47.25,51.43097
+(b) level change,actual,47.5,49.66146
+(b) level change,actual,47.75,47.926228
+(b) level change,actual,48.0,48.114594
+(b) level change,actual,48.25,51.39589
+(b) level change,actual,48.5,52.29013
+(b) level change,actual,48.75,52.216644
+(b) level change,actual,49.0,54.25835
+(b) level change,actual,49.25,74.44039
+(b) level change,actual,49.5,98.713905
+(b) level change,actual,49.75,94.26547
+(b) level change,actual,50.0,88.42117
+(b) level change,actual,50.25,84.168594
+(b) level change,actual,50.5,77.40049
+(b) level change,actual,50.75,93.02313
+(b) level change,actual,51.0,110.68265
+(b) level change,actual,51.25,95.845924
+(b) level change,actual,51.5,77.26364
+(b) level change,actual,51.75,83.416374
+(b) level change,actual,52.0,89.017334
+(b) level change,actual,52.25,86.635
+(b) level change,actual,52.5,78.28542
+(b) level change,actual,52.75,89.18742
+(b) level change,actual,53.0,110.32914
+(b) level change,actual,53.25,101.93161
+(b) level change,actual,53.5,92.90341
+(b) level change,actual,53.75,84.5635
+(b) level change,actual,54.0,71.86819
+(b) level change,actual,54.25,82.34538
+(b) level change,actual,54.5,94.91327
+(b) level change,actual,54.75,88.135056
+(b) level change,actual,55.0,76.74281
+(b) level change,actual,55.25,89.90491
+(b) level change,actual,55.5,110.95001
+(b) level change,actual,55.75,98.28231
+(b) level change,actual,56.0,82.282936
+(b) level change,actual,56.25,76.342606
+(b) level change,actual,56.5,71.9181
+(b) level change,actual,56.75,82.82539
+(b) level change,actual,57.0,92.209045
+(b) level change,actual,57.25,93.89989
+(b) level change,actual,57.5,97.207405
+(b) level change,actual,57.75,85.032814
+(b) level change,actual,58.0,65.83794
+(b) level change,actual,58.25,77.48283
+(b) level change,actual,58.5,93.09937
+(b) level change,actual,58.75,85.89428
+(b) level change,actual,59.0,76.06144
+(b) level change,actual,59.25,74.47248
+(b) level change,actual,59.5,75.086815
+(b) level change,actual,59.75,81.39398
+(b) level change,actual,60.0,91.050186
+(b) level change,P50,0.25,88.27409
+(b) level change,P50,0.5,84.841705
+(b) level change,P50,0.75,85.37594
+(b) level change,P50,1.0,86.32245
+(b) level change,P50,1.25,86.03362
+(b) level change,P50,1.5,85.06343
+(b) level change,P50,1.75,84.79498
+(b) level change,P50,2.0,84.77838
+(b) level change,P50,2.25,83.62828
+(b) level change,P50,2.5,82.57415
+(b) level change,P50,2.75,83.65816
+(b) level change,P50,3.0,84.62788
+(b) level change,P50,3.25,82.27407
+(b) level change,P50,3.5,81.56934
+(b) level change,P50,3.75,82.14524
+(b) level change,P50,4.0,83.896736
+(b) level change,P50,4.25,83.70612
+(b) level change,P50,4.5,83.57567
+(b) level change,P50,4.75,81.78049
+(b) level change,P50,5.0,81.832726
+(b) level change,P50,5.25,82.971695
+(b) level change,P50,5.5,83.91882
+(b) level change,P50,5.75,83.6634
+(b) level change,P50,6.0,83.674835
+(b) level change,P50,6.25,81.82129
+(b) level change,P50,6.5,81.28418
+(b) level change,P50,6.75,82.067535
+(b) level change,P50,7.0,82.24552
+(b) level change,P50,7.25,81.85437
+(b) level change,P50,7.5,83.3317
+(b) level change,P50,7.75,82.2942
+(b) level change,P50,8.0,82.25926
+(b) level change,P50,8.25,82.43118
+(b) level change,P50,8.5,83.147964
+(b) level change,P50,8.75,82.42235
+(b) level change,P50,9.0,82.2382
+(b) level change,P50,9.25,81.98334
+(b) level change,P50,9.5,82.432686
+(b) level change,P50,9.75,83.518555
+(b) level change,P50,10.0,83.72786
+(b) level change,P50,10.25,83.855385
+(b) level change,P50,10.5,84.34386
+(b) level change,P50,10.75,83.76112
+(b) level change,P50,11.0,84.356804
+(b) level change,P50,11.25,84.05208
+(b) level change,P50,11.5,83.34678
+(b) level change,P50,11.75,82.56814
+(b) level change,P50,12.0,83.188965
+(b) level change,P50,12.25,83.6552
+(b) level change,P50,12.5,84.17932
+(b) level change,P50,12.75,83.29428
+(b) level change,P50,13.0,84.02919
+(b) level change,P50,13.25,83.69665
+(b) level change,P50,13.5,85.04936
+(b) level change,P50,13.75,83.91633
+(b) level change,P50,14.0,83.94543
+(b) level change,P50,14.25,84.318245
+(b) level change,P50,14.5,84.516464
+(b) level change,P50,14.75,83.15509
+(b) level change,P50,15.0,83.40307
+(b) level change,P50,15.25,84.55956
+(b) level change,P50,15.5,84.64145
+(b) level change,P50,15.75,82.13672
+(b) level change,P50,16.0,81.74884
+(b) level change,P50,16.25,81.959145
+(b) level change,P50,16.5,82.905266
+(b) level change,P50,16.75,81.10278
+(b) level change,P50,17.0,80.01849
+(b) level change,P50,17.25,80.47103
+(b) level change,P50,17.5,82.45433
+(b) level change,P50,17.75,81.40158
+(b) level change,P50,18.0,80.733315
+(b) level change,P50,18.25,82.09055
+(b) level change,P50,18.5,83.65494
+(b) level change,P50,18.75,81.93152
+(b) level change,P50,19.0,81.35558
+(b) level change,P50,19.25,82.252
+(b) level change,P50,19.5,84.54103
+(b) level change,P50,19.75,84.62317
+(b) level change,P50,20.0,83.41448
+(b) level change,P50,20.25,82.77062
+(b) level change,P50,20.5,82.91278
+(b) level change,P50,20.75,83.386024
+(b) level change,P50,21.0,83.370804
+(b) level change,P50,21.25,83.11836
+(b) level change,P50,21.5,83.19278
+(b) level change,P50,21.75,82.3953
+(b) level change,P50,22.0,82.34824
+(b) level change,P50,22.25,83.728065
+(b) level change,P50,22.5,84.216125
+(b) level change,P50,22.75,84.24805
+(b) level change,P50,23.0,84.16582
+(b) level change,P50,23.25,83.24858
+(b) level change,P50,23.5,83.443115
+(b) level change,P50,23.75,84.276665
+(b) level change,P50,24.0,85.11956
+(b) level change,P50,24.25,84.94213
+(b) level change,P50,24.5,84.477646
+(b) level change,P50,24.75,82.94913
+(b) level change,P50,25.0,84.06171
+(b) level change,P50,25.25,84.31827
+(b) level change,P50,25.5,84.14872
+(b) level change,P50,25.75,82.50666
+(b) level change,P50,26.0,83.4249
+(b) level change,P50,26.25,82.21349
+(b) level change,P50,26.5,81.90068
+(b) level change,P50,26.75,80.88344
+(b) level change,P50,27.0,82.22454
+(b) level change,P50,27.25,81.302216
+(b) level change,P50,27.5,80.76636
+(b) level change,P50,27.75,80.25429
+(b) level change,P50,28.0,82.668724
+(b) level change,P50,28.25,82.53365
+(b) level change,P50,28.5,82.61874
+(b) level change,P50,28.75,81.063965
+(b) level change,P50,29.0,81.76957
+(b) level change,P50,29.25,81.600365
+(b) level change,P50,29.5,82.18518
+(b) level change,P50,29.75,82.4336
+(b) level change,P50,30.0,84.37076
+(b) level change,P50,30.25,84.01766
+(b) level change,P50,30.5,82.931244
+(b) level change,P50,30.75,82.24527
+(b) level change,P50,31.0,82.37695
+(b) level change,P50,31.25,81.598274
+(b) level change,P50,31.5,82.00482
+(b) level change,P50,31.75,82.54496
+(b) level change,P50,32.0,83.86664
+(b) level change,P50,32.25,83.08024
+(b) level change,P50,32.5,82.552536
+(b) level change,P50,32.75,83.74649
+(b) level change,P50,33.0,84.89372
+(b) level change,P50,33.25,84.09335
+(b) level change,P50,33.5,84.372536
+(b) level change,P50,33.75,84.90934
+(b) level change,P50,34.0,84.26322
+(b) level change,P50,34.25,83.71965
+(b) level change,P50,34.5,83.47683
+(b) level change,P50,34.75,83.26657
+(b) level change,P50,35.0,83.22458
+(b) level change,P50,35.25,82.59643
+(b) level change,P50,35.5,81.990234
+(b) level change,P50,35.75,81.74473
+(b) level change,P50,36.0,80.98238
+(b) level change,P50,36.25,80.268616
+(b) level change,P50,36.5,81.502785
+(b) level change,P50,36.75,81.25351
+(b) level change,P50,37.0,81.14687
+(b) level change,P50,37.25,81.20374
+(b) level change,P50,37.5,83.317986
+(b) level change,P50,37.75,83.30935
+(b) level change,P50,38.0,82.86207
+(b) level change,P50,38.25,83.001595
+(b) level change,P50,38.5,84.87808
+(b) level change,P50,38.75,84.07341
+(b) level change,P50,39.0,83.24168
+(b) level change,P50,39.25,83.050224
+(b) level change,P50,39.5,84.35008
+(b) level change,P50,39.75,84.2268
+(b) level change,P50,40.0,83.542816
+(b) level change,P50,40.25,83.178635
+(b) level change,P50,40.5,83.56178
+(b) level change,P50,40.75,84.18117
+(b) level change,P50,41.0,83.63946
+(b) level change,P50,41.25,83.77928
+(b) level change,P50,41.5,82.74324
+(b) level change,P50,41.75,82.1573
+(b) level change,P50,42.0,82.83062
+(b) level change,P50,42.25,83.91626
+(b) level change,P50,42.5,84.317535
+(b) level change,P50,42.75,83.563095
+(b) level change,P50,43.0,82.58879
+(b) level change,P50,43.25,82.27804
+(b) level change,P50,43.5,82.735054
+(b) level change,P50,43.75,83.254944
+(b) level change,P50,44.0,83.8663
+(b) level change,P50,44.25,83.71064
+(b) level change,P50,44.5,82.52604
+(b) level change,P50,44.75,82.35921
+(b) level change,P50,45.0,83.19993
+(b) level change,P50,45.25,83.84569
+(b) level change,P50,45.5,84.64487
+(b) level change,P50,45.75,83.40295
+(b) level change,P50,46.0,82.73411
+(b) level change,P50,46.25,81.70883
+(b) level change,P50,46.5,81.98341
+(b) level change,P50,46.75,81.88145
+(b) level change,P50,47.0,82.89848
+(b) level change,P50,47.25,81.97024
+(b) level change,P50,47.5,81.78253
+(b) level change,P50,47.75,80.2037
+(b) level change,P50,48.0,80.537384
+(b) level change,P50,48.25,82.09718
+(b) level change,P50,48.5,83.54369
+(b) level change,P50,48.75,82.71771
+(b) level change,P50,49.0,83.77971
+(b) level change,P50,49.25,83.97536
+(b) level change,P50,49.5,84.163284
+(b) level change,P50,49.75,83.288246
+(b) level change,P50,50.0,84.03198
+(b) level change,P50,50.25,83.932144
+(b) level change,P50,50.5,83.64089
+(b) level change,P50,50.75,83.32244
+(b) level change,P50,51.0,83.68422
+(b) level change,P50,51.25,84.137085
+(b) level change,P50,51.5,82.67502
+(b) level change,P50,51.75,81.73777
+(b) level change,P50,52.0,83.22775
+(b) level change,P50,52.25,83.236
+(b) level change,P50,52.5,83.365654
+(b) level change,P50,52.75,82.807785
+(b) level change,P50,53.0,83.11439
+(b) level change,P50,53.25,82.9197
+(b) level change,P50,53.5,83.012215
+(b) level change,P50,53.75,83.79864
+(b) level change,P50,54.0,83.89197
+(b) level change,P50,54.25,83.46106
+(b) level change,P50,54.5,83.41754
+(b) level change,P50,54.75,82.6284
+(b) level change,P50,55.0,81.99102
+(b) level change,P50,55.25,81.808586
+(b) level change,P50,55.5,82.56921
+(b) level change,P50,55.75,82.48829
+(b) level change,P50,56.0,82.27049
+(b) level change,P50,56.25,81.53059
+(b) level change,P50,56.5,81.85303
+(b) level change,P50,56.75,81.844315
+(b) level change,P50,57.0,81.52068
+(b) level change,P50,57.25,81.48376
+(b) level change,P50,57.5,83.067924
+(b) level change,P50,57.75,83.379845
+(b) level change,P50,58.0,82.49329
+(b) level change,P50,58.25,82.85741
+(b) level change,P50,58.5,83.60347
+(b) level change,P50,58.75,83.68331
+(b) level change,P50,59.0,83.91812
+(b) level change,P50,59.25,84.11625
+(b) level change,P50,59.5,84.05136
+(b) level change,P50,59.75,82.654526
+(b) level change,P50,60.0,82.652145
+(b) level change,P90,0.25,91.74099
+(b) level change,P90,0.5,91.40671
+(b) level change,P90,0.75,90.142914
+(b) level change,P90,1.0,90.73785
+(b) level change,P90,1.25,90.30552
+(b) level change,P90,1.5,90.10473
+(b) level change,P90,1.75,89.57189
+(b) level change,P90,2.0,90.30656
+(b) level change,P90,2.25,89.46657
+(b) level change,P90,2.5,89.28617
+(b) level change,P90,2.75,89.485794
+(b) level change,P90,3.0,90.2688
+(b) level change,P90,3.25,88.13082
+(b) level change,P90,3.5,88.348366
+(b) level change,P90,3.75,88.46401
+(b) level change,P90,4.0,90.14339
+(b) level change,P90,4.25,89.029274
+(b) level change,P90,4.5,88.80225
+(b) level change,P90,4.75,87.731995
+(b) level change,P90,5.0,87.996796
+(b) level change,P90,5.25,88.2367
+(b) level change,P90,5.5,89.8997
+(b) level change,P90,5.75,90.16696
+(b) level change,P90,6.0,90.19404
+(b) level change,P90,6.25,88.28912
+(b) level change,P90,6.5,88.372856
+(b) level change,P90,6.75,89.45508
+(b) level change,P90,7.0,89.232025
+(b) level change,P90,7.25,89.006355
+(b) level change,P90,7.5,90.61937
+(b) level change,P90,7.75,89.55452
+(b) level change,P90,8.0,89.69498
+(b) level change,P90,8.25,89.174614
+(b) level change,P90,8.5,90.263214
+(b) level change,P90,8.75,89.19041
+(b) level change,P90,9.0,88.8381
+(b) level change,P90,9.25,88.53381
+(b) level change,P90,9.5,88.71292
+(b) level change,P90,9.75,89.18444
+(b) level change,P90,10.0,89.90223
+(b) level change,P90,10.25,90.32027
+(b) level change,P90,10.5,91.20646
+(b) level change,P90,10.75,90.1318
+(b) level change,P90,11.0,90.92131
+(b) level change,P90,11.25,90.37987
+(b) level change,P90,11.5,89.02357
+(b) level change,P90,11.75,88.271065
+(b) level change,P90,12.0,89.47009
+(b) level change,P90,12.25,89.92733
+(b) level change,P90,12.5,90.475494
+(b) level change,P90,12.75,89.38108
+(b) level change,P90,13.0,90.01053
+(b) level change,P90,13.25,89.17554
+(b) level change,P90,13.5,90.31201
+(b) level change,P90,13.75,89.394745
+(b) level change,P90,14.0,90.23462
+(b) level change,P90,14.25,90.0791
+(b) level change,P90,14.5,90.26566
+(b) level change,P90,14.75,89.108894
+(b) level change,P90,15.0,89.532906
+(b) level change,P90,15.25,90.28432
+(b) level change,P90,15.5,91.159744
+(b) level change,P90,15.75,88.60976
+(b) level change,P90,16.0,88.58328
+(b) level change,P90,16.25,88.26686
+(b) level change,P90,16.5,89.29183
+(b) level change,P90,16.75,87.35545
+(b) level change,P90,17.0,87.101616
+(b) level change,P90,17.25,87.01332
+(b) level change,P90,17.5,88.54091
+(b) level change,P90,17.75,87.80847
+(b) level change,P90,18.0,87.97207
+(b) level change,P90,18.25,88.85471
+(b) level change,P90,18.5,89.42777
+(b) level change,P90,18.75,87.99865
+(b) level change,P90,19.0,88.2984
+(b) level change,P90,19.25,88.882645
+(b) level change,P90,19.5,90.76955
+(b) level change,P90,19.75,89.91394
+(b) level change,P90,20.0,89.478874
+(b) level change,P90,20.25,89.391716
+(b) level change,P90,20.5,90.026215
+(b) level change,P90,20.75,89.70161
+(b) level change,P90,21.0,89.9759
+(b) level change,P90,21.25,88.783585
+(b) level change,P90,21.5,89.07343
+(b) level change,P90,21.75,88.47094
+(b) level change,P90,22.0,88.86279
+(b) level change,P90,22.25,89.0902
+(b) level change,P90,22.5,89.18886
+(b) level change,P90,22.75,89.52495
+(b) level change,P90,23.0,89.40822
+(b) level change,P90,23.25,88.503006
+(b) level change,P90,23.5,89.23429
+(b) level change,P90,23.75,90.09637
+(b) level change,P90,24.0,90.86608
+(b) level change,P90,24.25,90.69501
+(b) level change,P90,24.5,90.295074
+(b) level change,P90,24.75,89.10386
+(b) level change,P90,25.0,89.94508
+(b) level change,P90,25.25,89.88622
+(b) level change,P90,25.5,90.3453
+(b) level change,P90,25.75,88.83475
+(b) level change,P90,26.0,89.46924
+(b) level change,P90,26.25,87.92566
+(b) level change,P90,26.5,88.70346
+(b) level change,P90,26.75,88.822586
+(b) level change,P90,27.0,89.49033
+(b) level change,P90,27.25,88.744774
+(b) level change,P90,27.5,88.46119
+(b) level change,P90,27.75,88.61125
+(b) level change,P90,28.0,91.17935
+(b) level change,P90,28.25,90.42723
+(b) level change,P90,28.5,90.14183
+(b) level change,P90,28.75,89.638054
+(b) level change,P90,29.0,89.74982
+(b) level change,P90,29.25,88.720924
+(b) level change,P90,29.5,89.56861
+(b) level change,P90,29.75,89.94869
+(b) level change,P90,30.0,91.352554
+(b) level change,P90,30.25,90.49368
+(b) level change,P90,30.5,90.16921
+(b) level change,P90,30.75,88.99113
+(b) level change,P90,31.0,89.44312
+(b) level change,P90,31.25,88.14857
+(b) level change,P90,31.5,89.300804
+(b) level change,P90,31.75,89.324265
+(b) level change,P90,32.0,90.7287
+(b) level change,P90,32.25,89.8267
+(b) level change,P90,32.5,89.802414
+(b) level change,P90,32.75,90.12359
+(b) level change,P90,33.0,90.990524
+(b) level change,P90,33.25,90.71903
+(b) level change,P90,33.5,90.757774
+(b) level change,P90,33.75,90.48601
+(b) level change,P90,34.0,90.06159
+(b) level change,P90,34.25,89.99485
+(b) level change,P90,34.5,90.18596
+(b) level change,P90,34.75,89.721855
+(b) level change,P90,35.0,89.93109
+(b) level change,P90,35.25,89.42815
+(b) level change,P90,35.5,89.46722
+(b) level change,P90,35.75,88.77933
+(b) level change,P90,36.0,88.93144
+(b) level change,P90,36.25,89.08525
+(b) level change,P90,36.5,90.17949
+(b) level change,P90,36.75,90.11363
+(b) level change,P90,37.0,89.85969
+(b) level change,P90,37.25,90.267105
+(b) level change,P90,37.5,91.91816
+(b) level change,P90,37.75,91.93683
+(b) level change,P90,38.0,91.57992
+(b) level change,P90,38.25,91.642815
+(b) level change,P90,38.5,92.871124
+(b) level change,P90,38.75,92.414536
+(b) level change,P90,39.0,92.006966
+(b) level change,P90,39.25,90.93866
+(b) level change,P90,39.5,91.85765
+(b) level change,P90,39.75,91.492355
+(b) level change,P90,40.0,91.453804
+(b) level change,P90,40.25,91.485504
+(b) level change,P90,40.5,91.96571
+(b) level change,P90,40.75,91.632576
+(b) level change,P90,41.0,91.13465
+(b) level change,P90,41.25,90.865524
+(b) level change,P90,41.5,90.38687
+(b) level change,P90,41.75,90.467834
+(b) level change,P90,42.0,90.79703
+(b) level change,P90,42.25,90.48788
+(b) level change,P90,42.5,90.91781
+(b) level change,P90,42.75,90.625046
+(b) level change,P90,43.0,90.20575
+(b) level change,P90,43.25,90.399216
+(b) level change,P90,43.5,91.22071
+(b) level change,P90,43.75,90.774734
+(b) level change,P90,44.0,91.12785
+(b) level change,P90,44.25,91.14867
+(b) level change,P90,44.5,90.2065
+(b) level change,P90,44.75,90.28427
+(b) level change,P90,45.0,91.54435
+(b) level change,P90,45.25,91.575294
+(b) level change,P90,45.5,92.00104
+(b) level change,P90,45.75,90.98197
+(b) level change,P90,46.0,91.27233
+(b) level change,P90,46.25,90.10842
+(b) level change,P90,46.5,90.819824
+(b) level change,P90,46.75,90.38856
+(b) level change,P90,47.0,91.00553
+(b) level change,P90,47.25,89.75892
+(b) level change,P90,47.5,90.235794
+(b) level change,P90,47.75,89.11181
+(b) level change,P90,48.0,89.30368
+(b) level change,P90,48.25,90.23501
+(b) level change,P90,48.5,91.26929
+(b) level change,P90,48.75,90.980675
+(b) level change,P90,49.0,91.344955
+(b) level change,P90,49.25,91.01271
+(b) level change,P90,49.5,91.80188
+(b) level change,P90,49.75,91.551186
+(b) level change,P90,50.0,91.86846
+(b) level change,P90,50.25,91.633736
+(b) level change,P90,50.5,91.73165
+(b) level change,P90,50.75,91.404236
+(b) level change,P90,51.0,91.5237
+(b) level change,P90,51.25,92.051765
+(b) level change,P90,51.5,91.612564
+(b) level change,P90,51.75,90.57948
+(b) level change,P90,52.0,91.64287
+(b) level change,P90,52.25,90.99892
+(b) level change,P90,52.5,91.48995
+(b) level change,P90,52.75,91.2767
+(b) level change,P90,53.0,91.62904
+(b) level change,P90,53.25,91.745285
+(b) level change,P90,53.5,92.05532
+(b) level change,P90,53.75,92.421936
+(b) level change,P90,54.0,92.76013
+(b) level change,P90,54.25,92.245674
+(b) level change,P90,54.5,92.179184
+(b) level change,P90,54.75,91.37066
+(b) level change,P90,55.0,90.96483
+(b) level change,P90,55.25,90.78789
+(b) level change,P90,55.5,91.48271
+(b) level change,P90,55.75,90.59257
+(b) level change,P90,56.0,91.05774
+(b) level change,P90,56.25,90.13842
+(b) level change,P90,56.5,89.803444
+(b) level change,P90,56.75,89.399826
+(b) level change,P90,57.0,90.51667
+(b) level change,P90,57.25,91.05306
+(b) level change,P90,57.5,91.40777
+(b) level change,P90,57.75,90.48242
+(b) level change,P90,58.0,90.54465
+(b) level change,P90,58.25,90.99871
+(b) level change,P90,58.5,91.2999
+(b) level change,P90,58.75,91.368004
+(b) level change,P90,59.0,91.933876
+(b) level change,P90,59.25,91.05333
+(b) level change,P90,59.5,91.10878
+(b) level change,P90,59.75,90.14303
+(b) level change,P90,60.0,90.02632
+(b) level change,persistence,0.25,85.66575
+(b) level change,persistence,0.5,85.66575
+(b) level change,persistence,0.75,85.66575
+(b) level change,persistence,1.0,85.66575
+(b) level change,persistence,1.25,85.66575
+(b) level change,persistence,1.5,85.66575
+(b) level change,persistence,1.75,85.66575
+(b) level change,persistence,2.0,85.66575
+(b) level change,persistence,2.25,85.66575
+(b) level change,persistence,2.5,85.66575
+(b) level change,persistence,2.75,85.66575
+(b) level change,persistence,3.0,85.66575
+(b) level change,persistence,3.25,85.66575
+(b) level change,persistence,3.5,85.66575
+(b) level change,persistence,3.75,85.66575
+(b) level change,persistence,4.0,85.66575
+(b) level change,persistence,4.25,85.66575
+(b) level change,persistence,4.5,85.66575
+(b) level change,persistence,4.75,85.66575
+(b) level change,persistence,5.0,85.66575
+(b) level change,persistence,5.25,85.66575
+(b) level change,persistence,5.5,85.66575
+(b) level change,persistence,5.75,85.66575
+(b) level change,persistence,6.0,85.66575
+(b) level change,persistence,6.25,85.66575
+(b) level change,persistence,6.5,85.66575
+(b) level change,persistence,6.75,85.66575
+(b) level change,persistence,7.0,85.66575
+(b) level change,persistence,7.25,85.66575
+(b) level change,persistence,7.5,85.66575
+(b) level change,persistence,7.75,85.66575
+(b) level change,persistence,8.0,85.66575
+(b) level change,persistence,8.25,85.66575
+(b) level change,persistence,8.5,85.66575
+(b) level change,persistence,8.75,85.66575
+(b) level change,persistence,9.0,85.66575
+(b) level change,persistence,9.25,85.66575
+(b) level change,persistence,9.5,85.66575
+(b) level change,persistence,9.75,85.66575
+(b) level change,persistence,10.0,85.66575
+(b) level change,persistence,10.25,85.66575
+(b) level change,persistence,10.5,85.66575
+(b) level change,persistence,10.75,85.66575
+(b) level change,persistence,11.0,85.66575
+(b) level change,persistence,11.25,85.66575
+(b) level change,persistence,11.5,85.66575
+(b) level change,persistence,11.75,85.66575
+(b) level change,persistence,12.0,85.66575
+(b) level change,persistence,12.25,85.66575
+(b) level change,persistence,12.5,85.66575
+(b) level change,persistence,12.75,85.66575
+(b) level change,persistence,13.0,85.66575
+(b) level change,persistence,13.25,85.66575
+(b) level change,persistence,13.5,85.66575
+(b) level change,persistence,13.75,85.66575
+(b) level change,persistence,14.0,85.66575
+(b) level change,persistence,14.25,85.66575
+(b) level change,persistence,14.5,85.66575
+(b) level change,persistence,14.75,85.66575
+(b) level change,persistence,15.0,85.66575
+(b) level change,persistence,15.25,85.66575
+(b) level change,persistence,15.5,85.66575
+(b) level change,persistence,15.75,85.66575
+(b) level change,persistence,16.0,85.66575
+(b) level change,persistence,16.25,85.66575
+(b) level change,persistence,16.5,85.66575
+(b) level change,persistence,16.75,85.66575
+(b) level change,persistence,17.0,85.66575
+(b) level change,persistence,17.25,85.66575
+(b) level change,persistence,17.5,85.66575
+(b) level change,persistence,17.75,85.66575
+(b) level change,persistence,18.0,85.66575
+(b) level change,persistence,18.25,85.66575
+(b) level change,persistence,18.5,85.66575
+(b) level change,persistence,18.75,85.66575
+(b) level change,persistence,19.0,85.66575
+(b) level change,persistence,19.25,85.66575
+(b) level change,persistence,19.5,85.66575
+(b) level change,persistence,19.75,85.66575
+(b) level change,persistence,20.0,85.66575
+(b) level change,persistence,20.25,85.66575
+(b) level change,persistence,20.5,85.66575
+(b) level change,persistence,20.75,85.66575
+(b) level change,persistence,21.0,85.66575
+(b) level change,persistence,21.25,85.66575
+(b) level change,persistence,21.5,85.66575
+(b) level change,persistence,21.75,85.66575
+(b) level change,persistence,22.0,85.66575
+(b) level change,persistence,22.25,85.66575
+(b) level change,persistence,22.5,85.66575
+(b) level change,persistence,22.75,85.66575
+(b) level change,persistence,23.0,85.66575
+(b) level change,persistence,23.25,85.66575
+(b) level change,persistence,23.5,85.66575
+(b) level change,persistence,23.75,85.66575
+(b) level change,persistence,24.0,85.66575
+(b) level change,persistence,24.25,85.66575
+(b) level change,persistence,24.5,85.66575
+(b) level change,persistence,24.75,85.66575
+(b) level change,persistence,25.0,85.66575
+(b) level change,persistence,25.25,85.66575
+(b) level change,persistence,25.5,85.66575
+(b) level change,persistence,25.75,85.66575
+(b) level change,persistence,26.0,85.66575
+(b) level change,persistence,26.25,85.66575
+(b) level change,persistence,26.5,85.66575
+(b) level change,persistence,26.75,85.66575
+(b) level change,persistence,27.0,85.66575
+(b) level change,persistence,27.25,85.66575
+(b) level change,persistence,27.5,85.66575
+(b) level change,persistence,27.75,85.66575
+(b) level change,persistence,28.0,85.66575
+(b) level change,persistence,28.25,85.66575
+(b) level change,persistence,28.5,85.66575
+(b) level change,persistence,28.75,85.66575
+(b) level change,persistence,29.0,85.66575
+(b) level change,persistence,29.25,85.66575
+(b) level change,persistence,29.5,85.66575
+(b) level change,persistence,29.75,85.66575
+(b) level change,persistence,30.0,85.66575
+(b) level change,persistence,30.25,85.66575
+(b) level change,persistence,30.5,85.66575
+(b) level change,persistence,30.75,85.66575
+(b) level change,persistence,31.0,85.66575
+(b) level change,persistence,31.25,85.66575
+(b) level change,persistence,31.5,85.66575
+(b) level change,persistence,31.75,85.66575
+(b) level change,persistence,32.0,85.66575
+(b) level change,persistence,32.25,85.66575
+(b) level change,persistence,32.5,85.66575
+(b) level change,persistence,32.75,85.66575
+(b) level change,persistence,33.0,85.66575
+(b) level change,persistence,33.25,85.66575
+(b) level change,persistence,33.5,85.66575
+(b) level change,persistence,33.75,85.66575
+(b) level change,persistence,34.0,85.66575
+(b) level change,persistence,34.25,85.66575
+(b) level change,persistence,34.5,85.66575
+(b) level change,persistence,34.75,85.66575
+(b) level change,persistence,35.0,85.66575
+(b) level change,persistence,35.25,85.66575
+(b) level change,persistence,35.5,85.66575
+(b) level change,persistence,35.75,85.66575
+(b) level change,persistence,36.0,85.66575
+(b) level change,persistence,36.25,85.66575
+(b) level change,persistence,36.5,85.66575
+(b) level change,persistence,36.75,85.66575
+(b) level change,persistence,37.0,85.66575
+(b) level change,persistence,37.25,85.66575
+(b) level change,persistence,37.5,85.66575
+(b) level change,persistence,37.75,85.66575
+(b) level change,persistence,38.0,85.66575
+(b) level change,persistence,38.25,85.66575
+(b) level change,persistence,38.5,85.66575
+(b) level change,persistence,38.75,85.66575
+(b) level change,persistence,39.0,85.66575
+(b) level change,persistence,39.25,85.66575
+(b) level change,persistence,39.5,85.66575
+(b) level change,persistence,39.75,85.66575
+(b) level change,persistence,40.0,85.66575
+(b) level change,persistence,40.25,85.66575
+(b) level change,persistence,40.5,85.66575
+(b) level change,persistence,40.75,85.66575
+(b) level change,persistence,41.0,85.66575
+(b) level change,persistence,41.25,85.66575
+(b) level change,persistence,41.5,85.66575
+(b) level change,persistence,41.75,85.66575
+(b) level change,persistence,42.0,85.66575
+(b) level change,persistence,42.25,85.66575
+(b) level change,persistence,42.5,85.66575
+(b) level change,persistence,42.75,85.66575
+(b) level change,persistence,43.0,85.66575
+(b) level change,persistence,43.25,85.66575
+(b) level change,persistence,43.5,85.66575
+(b) level change,persistence,43.75,85.66575
+(b) level change,persistence,44.0,85.66575
+(b) level change,persistence,44.25,85.66575
+(b) level change,persistence,44.5,85.66575
+(b) level change,persistence,44.75,85.66575
+(b) level change,persistence,45.0,85.66575
+(b) level change,persistence,45.25,85.66575
+(b) level change,persistence,45.5,85.66575
+(b) level change,persistence,45.75,85.66575
+(b) level change,persistence,46.0,85.66575
+(b) level change,persistence,46.25,85.66575
+(b) level change,persistence,46.5,85.66575
+(b) level change,persistence,46.75,85.66575
+(b) level change,persistence,47.0,85.66575
+(b) level change,persistence,47.25,85.66575
+(b) level change,persistence,47.5,85.66575
+(b) level change,persistence,47.75,85.66575
+(b) level change,persistence,48.0,85.66575
+(b) level change,persistence,48.25,85.66575
+(b) level change,persistence,48.5,85.66575
+(b) level change,persistence,48.75,85.66575
+(b) level change,persistence,49.0,85.66575
+(b) level change,persistence,49.25,85.66575
+(b) level change,persistence,49.5,85.66575
+(b) level change,persistence,49.75,85.66575
+(b) level change,persistence,50.0,85.66575
+(b) level change,persistence,50.25,85.66575
+(b) level change,persistence,50.5,85.66575
+(b) level change,persistence,50.75,85.66575
+(b) level change,persistence,51.0,85.66575
+(b) level change,persistence,51.25,85.66575
+(b) level change,persistence,51.5,85.66575
+(b) level change,persistence,51.75,85.66575
+(b) level change,persistence,52.0,85.66575
+(b) level change,persistence,52.25,85.66575
+(b) level change,persistence,52.5,85.66575
+(b) level change,persistence,52.75,85.66575
+(b) level change,persistence,53.0,85.66575
+(b) level change,persistence,53.25,85.66575
+(b) level change,persistence,53.5,85.66575
+(b) level change,persistence,53.75,85.66575
+(b) level change,persistence,54.0,85.66575
+(b) level change,persistence,54.25,85.66575
+(b) level change,persistence,54.5,85.66575
+(b) level change,persistence,54.75,85.66575
+(b) level change,persistence,55.0,85.66575
+(b) level change,persistence,55.25,85.66575
+(b) level change,persistence,55.5,85.66575
+(b) level change,persistence,55.75,85.66575
+(b) level change,persistence,56.0,85.66575
+(b) level change,persistence,56.25,85.66575
+(b) level change,persistence,56.5,85.66575
+(b) level change,persistence,56.75,85.66575
+(b) level change,persistence,57.0,85.66575
+(b) level change,persistence,57.25,85.66575
+(b) level change,persistence,57.5,85.66575
+(b) level change,persistence,57.75,85.66575
+(b) level change,persistence,58.0,85.66575
+(b) level change,persistence,58.25,85.66575
+(b) level change,persistence,58.5,85.66575
+(b) level change,persistence,58.75,85.66575
+(b) level change,persistence,59.0,85.66575
+(b) level change,persistence,59.25,85.66575
+(b) level change,persistence,59.5,85.66575
+(b) level change,persistence,59.75,85.66575
+(b) level change,persistence,60.0,85.66575
+(c) abrupt rise,hist,-60.0,58.31659
+(c) abrupt rise,hist,-59.75,58.061054
+(c) abrupt rise,hist,-59.5,58.10493
+(c) abrupt rise,hist,-59.25,58.531868
+(c) abrupt rise,hist,-59.0,58.5501
+(c) abrupt rise,hist,-58.75,58.18928
+(c) abrupt rise,hist,-58.5,58.46851
+(c) abrupt rise,hist,-58.25,58.90378
+(c) abrupt rise,hist,-58.0,58.520374
+(c) abrupt rise,hist,-57.75,57.305626
+(c) abrupt rise,hist,-57.5,57.67052
+(c) abrupt rise,hist,-57.25,57.765163
+(c) abrupt rise,hist,-57.0,57.86188
+(c) abrupt rise,hist,-56.75,57.675117
+(c) abrupt rise,hist,-56.5,57.871082
+(c) abrupt rise,hist,-56.25,57.863377
+(c) abrupt rise,hist,-56.0,57.65212
+(c) abrupt rise,hist,-55.75,55.793602
+(c) abrupt rise,hist,-55.5,55.203884
+(c) abrupt rise,hist,-55.25,56.189896
+(c) abrupt rise,hist,-55.0,56.5219
+(c) abrupt rise,hist,-54.75,56.845688
+(c) abrupt rise,hist,-54.5,56.963882
+(c) abrupt rise,hist,-54.25,58.470245
+(c) abrupt rise,hist,-54.0,58.46424
+(c) abrupt rise,hist,-53.75,58.858242
+(c) abrupt rise,hist,-53.5,58.557972
+(c) abrupt rise,hist,-53.25,58.227924
+(c) abrupt rise,hist,-53.0,57.39866
+(c) abrupt rise,hist,-52.75,57.706398
+(c) abrupt rise,hist,-52.5,57.906265
+(c) abrupt rise,hist,-52.25,56.206455
+(c) abrupt rise,hist,-52.0,56.062477
+(c) abrupt rise,hist,-51.75,55.620644
+(c) abrupt rise,hist,-51.5,55.960007
+(c) abrupt rise,hist,-51.25,57.215237
+(c) abrupt rise,hist,-51.0,56.355957
+(c) abrupt rise,hist,-50.75,54.479156
+(c) abrupt rise,hist,-50.5,52.83604
+(c) abrupt rise,hist,-50.25,53.173447
+(c) abrupt rise,hist,-50.0,52.38524
+(c) abrupt rise,hist,-49.75,51.472305
+(c) abrupt rise,hist,-49.5,52.229843
+(c) abrupt rise,hist,-49.25,53.662888
+(c) abrupt rise,hist,-49.0,53.582985
+(c) abrupt rise,hist,-48.75,53.399536
+(c) abrupt rise,hist,-48.5,53.42461
+(c) abrupt rise,hist,-48.25,53.4905
+(c) abrupt rise,hist,-48.0,53.392292
+(c) abrupt rise,hist,-47.75,53.791225
+(c) abrupt rise,hist,-47.5,54.07688
+(c) abrupt rise,hist,-47.25,54.358982
+(c) abrupt rise,hist,-47.0,54.017773
+(c) abrupt rise,hist,-46.75,54.242485
+(c) abrupt rise,hist,-46.5,54.4527
+(c) abrupt rise,hist,-46.25,53.861492
+(c) abrupt rise,hist,-46.0,53.89565
+(c) abrupt rise,hist,-45.75,53.995007
+(c) abrupt rise,hist,-45.5,53.502804
+(c) abrupt rise,hist,-45.25,53.832283
+(c) abrupt rise,hist,-45.0,53.757416
+(c) abrupt rise,hist,-44.75,52.7451
+(c) abrupt rise,hist,-44.5,53.110767
+(c) abrupt rise,hist,-44.25,52.55828
+(c) abrupt rise,hist,-44.0,52.466602
+(c) abrupt rise,hist,-43.75,53.48291
+(c) abrupt rise,hist,-43.5,53.64621
+(c) abrupt rise,hist,-43.25,53.50419
+(c) abrupt rise,hist,-43.0,53.011406
+(c) abrupt rise,hist,-42.75,53.228413
+(c) abrupt rise,hist,-42.5,53.765465
+(c) abrupt rise,hist,-42.25,53.65173
+(c) abrupt rise,hist,-42.0,53.38194
+(c) abrupt rise,hist,-41.75,53.504993
+(c) abrupt rise,hist,-41.5,53.94211
+(c) abrupt rise,hist,-41.25,53.75615
+(c) abrupt rise,hist,-41.0,53.52224
+(c) abrupt rise,hist,-40.75,52.117634
+(c) abrupt rise,hist,-40.5,52.47068
+(c) abrupt rise,hist,-40.25,54.808517
+(c) abrupt rise,hist,-40.0,54.511585
+(c) abrupt rise,hist,-39.75,53.701176
+(c) abrupt rise,hist,-39.5,53.245193
+(c) abrupt rise,hist,-39.25,53.93392
+(c) abrupt rise,hist,-39.0,54.290188
+(c) abrupt rise,hist,-38.75,51.75918
+(c) abrupt rise,hist,-38.5,51.75032
+(c) abrupt rise,hist,-38.25,50.963604
+(c) abrupt rise,hist,-38.0,50.84021
+(c) abrupt rise,hist,-37.75,50.93129
+(c) abrupt rise,hist,-37.5,51.370243
+(c) abrupt rise,hist,-37.25,51.30596
+(c) abrupt rise,hist,-37.0,50.918297
+(c) abrupt rise,hist,-36.75,50.374115
+(c) abrupt rise,hist,-36.5,50.53454
+(c) abrupt rise,hist,-36.25,52.07749
+(c) abrupt rise,hist,-36.0,51.92845
+(c) abrupt rise,hist,-35.75,51.86624
+(c) abrupt rise,hist,-35.5,51.716396
+(c) abrupt rise,hist,-35.25,53.633446
+(c) abrupt rise,hist,-35.0,53.80365
+(c) abrupt rise,hist,-34.75,54.277107
+(c) abrupt rise,hist,-34.5,54.301437
+(c) abrupt rise,hist,-34.25,51.82026
+(c) abrupt rise,hist,-34.0,51.467842
+(c) abrupt rise,hist,-33.75,50.611134
+(c) abrupt rise,hist,-33.5,50.718884
+(c) abrupt rise,hist,-33.25,52.485287
+(c) abrupt rise,hist,-33.0,52.68688
+(c) abrupt rise,hist,-32.75,50.83561
+(c) abrupt rise,hist,-32.5,50.68381
+(c) abrupt rise,hist,-32.25,51.118855
+(c) abrupt rise,hist,-32.0,51.487545
+(c) abrupt rise,hist,-31.75,50.66254
+(c) abrupt rise,hist,-31.5,50.512344
+(c) abrupt rise,hist,-31.25,51.290783
+(c) abrupt rise,hist,-31.0,51.572758
+(c) abrupt rise,hist,-30.75,50.5005
+(c) abrupt rise,hist,-30.5,50.271305
+(c) abrupt rise,hist,-30.25,50.29557
+(c) abrupt rise,hist,-30.0,50.080406
+(c) abrupt rise,hist,-29.75,50.847633
+(c) abrupt rise,hist,-29.5,50.683617
+(c) abrupt rise,hist,-29.25,51.370724
+(c) abrupt rise,hist,-29.0,51.303883
+(c) abrupt rise,hist,-28.75,50.86252
+(c) abrupt rise,hist,-28.5,51.18165
+(c) abrupt rise,hist,-28.25,50.807438
+(c) abrupt rise,hist,-28.0,50.688297
+(c) abrupt rise,hist,-27.75,50.771328
+(c) abrupt rise,hist,-27.5,50.270615
+(c) abrupt rise,hist,-27.25,51.278248
+(c) abrupt rise,hist,-27.0,52.088535
+(c) abrupt rise,hist,-26.75,51.885674
+(c) abrupt rise,hist,-26.5,51.4366
+(c) abrupt rise,hist,-26.25,51.277897
+(c) abrupt rise,hist,-26.0,51.363342
+(c) abrupt rise,hist,-25.75,50.396313
+(c) abrupt rise,hist,-25.5,50.68979
+(c) abrupt rise,hist,-25.25,51.25387
+(c) abrupt rise,hist,-25.0,51.157383
+(c) abrupt rise,hist,-24.75,50.678455
+(c) abrupt rise,hist,-24.5,50.653324
+(c) abrupt rise,hist,-24.25,50.78896
+(c) abrupt rise,hist,-24.0,50.91022
+(c) abrupt rise,hist,-23.75,52.174553
+(c) abrupt rise,hist,-23.5,52.130394
+(c) abrupt rise,hist,-23.25,50.57962
+(c) abrupt rise,hist,-23.0,50.55858
+(c) abrupt rise,hist,-22.75,51.75929
+(c) abrupt rise,hist,-22.5,51.981705
+(c) abrupt rise,hist,-22.25,52.086006
+(c) abrupt rise,hist,-22.0,51.829437
+(c) abrupt rise,hist,-21.75,51.470062
+(c) abrupt rise,hist,-21.5,51.199814
+(c) abrupt rise,hist,-21.25,51.34207
+(c) abrupt rise,hist,-21.0,51.454884
+(c) abrupt rise,hist,-20.75,51.45385
+(c) abrupt rise,hist,-20.5,51.531937
+(c) abrupt rise,hist,-20.25,50.230824
+(c) abrupt rise,hist,-20.0,50.899433
+(c) abrupt rise,hist,-19.75,51.903187
+(c) abrupt rise,hist,-19.5,51.45993
+(c) abrupt rise,hist,-19.25,50.61532
+(c) abrupt rise,hist,-19.0,50.775806
+(c) abrupt rise,hist,-18.75,51.36875
+(c) abrupt rise,hist,-18.5,50.779263
+(c) abrupt rise,hist,-18.25,49.86846
+(c) abrupt rise,hist,-18.0,50.16527
+(c) abrupt rise,hist,-17.75,50.758327
+(c) abrupt rise,hist,-17.5,50.397804
+(c) abrupt rise,hist,-17.25,50.017616
+(c) abrupt rise,hist,-17.0,50.840096
+(c) abrupt rise,hist,-16.75,50.769947
+(c) abrupt rise,hist,-16.5,50.126865
+(c) abrupt rise,hist,-16.25,50.517635
+(c) abrupt rise,hist,-16.0,50.842968
+(c) abrupt rise,hist,-15.75,50.65046
+(c) abrupt rise,hist,-15.5,50.85148
+(c) abrupt rise,hist,-15.25,50.435295
+(c) abrupt rise,hist,-15.0,49.941025
+(c) abrupt rise,hist,-14.75,50.186634
+(c) abrupt rise,hist,-14.5,50.106297
+(c) abrupt rise,hist,-14.25,50.01918
+(c) abrupt rise,hist,-14.0,50.027626
+(c) abrupt rise,hist,-13.75,50.153088
+(c) abrupt rise,hist,-13.5,50.24566
+(c) abrupt rise,hist,-13.25,50.155155
+(c) abrupt rise,hist,-13.0,50.061314
+(c) abrupt rise,hist,-12.75,50.29718
+(c) abrupt rise,hist,-12.5,50.53983
+(c) abrupt rise,hist,-12.25,50.742462
+(c) abrupt rise,hist,-12.0,50.305
+(c) abrupt rise,hist,-11.75,50.704395
+(c) abrupt rise,hist,-11.5,51.26824
+(c) abrupt rise,hist,-11.25,50.67737
+(c) abrupt rise,hist,-11.0,50.344788
+(c) abrupt rise,hist,-10.75,50.494865
+(c) abrupt rise,hist,-10.5,50.680134
+(c) abrupt rise,hist,-10.25,51.328156
+(c) abrupt rise,hist,-10.0,51.66717
+(c) abrupt rise,hist,-9.75,50.389603
+(c) abrupt rise,hist,-9.5,50.135525
+(c) abrupt rise,hist,-9.25,50.286713
+(c) abrupt rise,hist,-9.0,50.154648
+(c) abrupt rise,hist,-8.75,49.86478
+(c) abrupt rise,hist,-8.5,49.861675
+(c) abrupt rise,hist,-8.25,50.031414
+(c) abrupt rise,hist,-8.0,50.04372
+(c) abrupt rise,hist,-7.75,50.05315
+(c) abrupt rise,hist,-7.5,49.8772
+(c) abrupt rise,hist,-7.25,49.450783
+(c) abrupt rise,hist,-7.0,49.76887
+(c) abrupt rise,hist,-6.75,49.44871
+(c) abrupt rise,hist,-6.5,49.00159
+(c) abrupt rise,hist,-6.25,50.203915
+(c) abrupt rise,hist,-6.0,50.31719
+(c) abrupt rise,hist,-5.75,50.421726
+(c) abrupt rise,hist,-5.5,50.260265
+(c) abrupt rise,hist,-5.25,50.61389
+(c) abrupt rise,hist,-5.0,50.99489
+(c) abrupt rise,hist,-4.75,50.50443
+(c) abrupt rise,hist,-4.5,50.414944
+(c) abrupt rise,hist,-4.25,48.77354
+(c) abrupt rise,hist,-4.0,48.664276
+(c) abrupt rise,hist,-3.75,50.399532
+(c) abrupt rise,hist,-3.5,50.354107
+(c) abrupt rise,hist,-3.25,49.378906
+(c) abrupt rise,hist,-3.0,49.638687
+(c) abrupt rise,hist,-2.75,49.244698
+(c) abrupt rise,hist,-2.5,49.251717
+(c) abrupt rise,hist,-2.25,51.616
+(c) abrupt rise,hist,-2.0,51.717773
+(c) abrupt rise,hist,-1.75,50.60009
+(c) abrupt rise,hist,-1.5,50.06097
+(c) abrupt rise,hist,-1.25,49.544964
+(c) abrupt rise,hist,-1.0,49.735405
+(c) abrupt rise,hist,-0.75,51.06101
+(c) abrupt rise,hist,-0.5,51.43982
+(c) abrupt rise,hist,-0.25,50.59986
+(c) abrupt rise,actual,0.25,50.507053
+(c) abrupt rise,actual,0.5,49.1463
+(c) abrupt rise,actual,0.75,49.28903
+(c) abrupt rise,actual,1.0,50.715843
+(c) abrupt rise,actual,1.25,50.571186
+(c) abrupt rise,actual,1.5,50.70152
+(c) abrupt rise,actual,1.75,50.32685
+(c) abrupt rise,actual,2.0,50.404015
+(c) abrupt rise,actual,2.25,50.725555
+(c) abrupt rise,actual,2.5,51.197517
+(c) abrupt rise,actual,2.75,51.4527
+(c) abrupt rise,actual,3.0,50.758327
+(c) abrupt rise,actual,3.25,50.651608
+(c) abrupt rise,actual,3.5,50.583874
+(c) abrupt rise,actual,3.75,50.81054
+(c) abrupt rise,actual,4.0,51.70064
+(c) abrupt rise,actual,4.25,51.056065
+(c) abrupt rise,actual,4.5,49.71263
+(c) abrupt rise,actual,4.75,50.710377
+(c) abrupt rise,actual,5.0,52.29185
+(c) abrupt rise,actual,5.25,52.91711
+(c) abrupt rise,actual,5.5,52.934017
+(c) abrupt rise,actual,5.75,55.16594
+(c) abrupt rise,actual,6.0,58.969906
+(c) abrupt rise,actual,6.25,66.69653
+(c) abrupt rise,actual,6.5,72.40961
+(c) abrupt rise,actual,6.75,70.36054
+(c) abrupt rise,actual,7.0,69.49125
+(c) abrupt rise,actual,7.25,67.337875
+(c) abrupt rise,actual,7.5,64.76913
+(c) abrupt rise,actual,7.75,65.15208
+(c) abrupt rise,actual,8.0,65.550095
+(c) abrupt rise,actual,8.25,66.2248
+(c) abrupt rise,actual,8.5,66.567154
+(c) abrupt rise,actual,8.75,66.98023
+(c) abrupt rise,actual,9.0,73.17229
+(c) abrupt rise,actual,9.25,73.67875
+(c) abrupt rise,actual,9.5,74.20568
+(c) abrupt rise,actual,9.75,73.791794
+(c) abrupt rise,actual,10.0,75.12304
+(c) abrupt rise,actual,10.25,74.62612
+(c) abrupt rise,actual,10.5,72.44503
+(c) abrupt rise,actual,10.75,73.49177
+(c) abrupt rise,actual,11.0,74.7126
+(c) abrupt rise,actual,11.25,74.094475
+(c) abrupt rise,actual,11.5,73.22266
+(c) abrupt rise,actual,11.75,73.70842
+(c) abrupt rise,actual,12.0,69.77151
+(c) abrupt rise,actual,12.25,69.20399
+(c) abrupt rise,actual,12.5,73.9566
+(c) abrupt rise,actual,12.75,74.20982
+(c) abrupt rise,actual,13.0,74.55574
+(c) abrupt rise,actual,13.25,74.12553
+(c) abrupt rise,actual,13.5,72.815674
+(c) abrupt rise,actual,13.75,72.8266
+(c) abrupt rise,actual,14.0,71.856
+(c) abrupt rise,actual,14.25,71.42095
+(c) abrupt rise,actual,14.5,66.85857
+(c) abrupt rise,actual,14.75,66.98908
+(c) abrupt rise,actual,15.0,71.85244
+(c) abrupt rise,actual,15.25,71.74054
+(c) abrupt rise,actual,15.5,71.76917
+(c) abrupt rise,actual,15.75,72.340836
+(c) abrupt rise,actual,16.0,71.75503
+(c) abrupt rise,actual,16.25,71.32757
+(c) abrupt rise,actual,16.5,71.56413
+(c) abrupt rise,actual,16.75,70.15009
+(c) abrupt rise,actual,17.0,65.53273
+(c) abrupt rise,actual,17.25,64.56902
+(c) abrupt rise,actual,17.5,66.8857
+(c) abrupt rise,actual,17.75,65.54664
+(c) abrupt rise,actual,18.0,64.23231
+(c) abrupt rise,actual,18.25,62.96305
+(c) abrupt rise,actual,18.5,62.040638
+(c) abrupt rise,actual,18.75,60.96642
+(c) abrupt rise,actual,19.0,60.601067
+(c) abrupt rise,actual,19.25,60.056313
+(c) abrupt rise,actual,19.5,55.67124
+(c) abrupt rise,actual,19.75,54.46535
+(c) abrupt rise,actual,20.0,57.09529
+(c) abrupt rise,actual,20.25,57.389343
+(c) abrupt rise,actual,20.5,57.051704
+(c) abrupt rise,actual,20.75,57.09149
+(c) abrupt rise,actual,21.0,57.591747
+(c) abrupt rise,actual,21.25,61.158703
+(c) abrupt rise,actual,21.5,64.61031
+(c) abrupt rise,actual,21.75,64.83766
+(c) abrupt rise,actual,22.0,63.44628
+(c) abrupt rise,actual,22.25,63.466408
+(c) abrupt rise,actual,22.5,62.73374
+(c) abrupt rise,actual,22.75,63.224216
+(c) abrupt rise,actual,23.0,65.23383
+(c) abrupt rise,actual,23.25,64.91552
+(c) abrupt rise,actual,23.5,66.491936
+(c) abrupt rise,actual,23.75,67.085106
+(c) abrupt rise,actual,24.0,67.45541
+(c) abrupt rise,actual,24.25,66.95861
+(c) abrupt rise,actual,24.5,66.27574
+(c) abrupt rise,actual,24.75,66.26286
+(c) abrupt rise,actual,25.0,64.39112
+(c) abrupt rise,actual,25.25,64.97325
+(c) abrupt rise,actual,25.5,66.97449
+(c) abrupt rise,actual,25.75,66.77806
+(c) abrupt rise,actual,26.0,67.10386
+(c) abrupt rise,actual,26.25,67.264046
+(c) abrupt rise,actual,26.5,66.35222
+(c) abrupt rise,actual,26.75,65.857605
+(c) abrupt rise,actual,27.0,66.548515
+(c) abrupt rise,actual,27.25,62.536972
+(c) abrupt rise,actual,27.5,56.086624
+(c) abrupt rise,actual,27.75,56.15873
+(c) abrupt rise,actual,28.0,58.29083
+(c) abrupt rise,actual,28.25,58.26461
+(c) abrupt rise,actual,28.5,58.338093
+(c) abrupt rise,actual,28.75,58.403526
+(c) abrupt rise,actual,29.0,57.624294
+(c) abrupt rise,actual,29.25,57.299988
+(c) abrupt rise,actual,29.5,58.246094
+(c) abrupt rise,actual,29.75,59.078926
+(c) abrupt rise,actual,30.0,54.841866
+(c) abrupt rise,actual,30.25,55.187668
+(c) abrupt rise,actual,30.5,59.095257
+(c) abrupt rise,actual,30.75,58.468853
+(c) abrupt rise,actual,31.0,59.611374
+(c) abrupt rise,actual,31.25,60.38981
+(c) abrupt rise,actual,31.5,59.00728
+(c) abrupt rise,actual,31.75,59.032352
+(c) abrupt rise,actual,32.0,59.956375
+(c) abrupt rise,actual,32.25,60.106678
+(c) abrupt rise,actual,32.5,60.058384
+(c) abrupt rise,actual,32.75,60.287117
+(c) abrupt rise,actual,33.0,54.398426
+(c) abrupt rise,actual,33.25,55.13109
+(c) abrupt rise,actual,33.5,62.482464
+(c) abrupt rise,actual,33.75,62.203358
+(c) abrupt rise,actual,34.0,61.842377
+(c) abrupt rise,actual,34.25,61.897575
+(c) abrupt rise,actual,34.5,62.624146
+(c) abrupt rise,actual,34.75,62.39725
+(c) abrupt rise,actual,35.0,58.55809
+(c) abrupt rise,actual,35.25,58.775436
+(c) abrupt rise,actual,35.5,62.09779
+(c) abrupt rise,actual,35.75,62.237972
+(c) abrupt rise,actual,36.0,61.534172
+(c) abrupt rise,actual,36.25,61.23391
+(c) abrupt rise,actual,36.5,62.455437
+(c) abrupt rise,actual,36.75,62.0879
+(c) abrupt rise,actual,37.0,61.19907
+(c) abrupt rise,actual,37.25,61.699776
+(c) abrupt rise,actual,37.5,62.453835
+(c) abrupt rise,actual,37.75,62.671986
+(c) abrupt rise,actual,38.0,57.41361
+(c) abrupt rise,actual,38.25,56.98132
+(c) abrupt rise,actual,38.5,61.71001
+(c) abrupt rise,actual,38.75,61.665165
+(c) abrupt rise,actual,39.0,61.304523
+(c) abrupt rise,actual,39.25,61.16951
+(c) abrupt rise,actual,39.5,61.613297
+(c) abrupt rise,actual,39.75,61.706676
+(c) abrupt rise,actual,40.0,61.178368
+(c) abrupt rise,actual,40.25,61.167786
+(c) abrupt rise,actual,40.5,61.27657
+(c) abrupt rise,actual,40.75,62.03351
+(c) abrupt rise,actual,41.0,59.635983
+(c) abrupt rise,actual,41.25,58.44758
+(c) abrupt rise,actual,41.5,60.602444
+(c) abrupt rise,actual,41.75,60.984703
+(c) abrupt rise,actual,42.0,60.733086
+(c) abrupt rise,actual,42.25,60.366352
+(c) abrupt rise,actual,42.5,61.83628
+(c) abrupt rise,actual,42.75,61.637672
+(c) abrupt rise,actual,43.0,60.391075
+(c) abrupt rise,actual,43.25,60.716408
+(c) abrupt rise,actual,43.5,60.31598
+(c) abrupt rise,actual,43.75,60.31759
+(c) abrupt rise,actual,44.0,61.322803
+(c) abrupt rise,actual,44.25,61.68437
+(c) abrupt rise,actual,44.5,60.658905
+(c) abrupt rise,actual,44.75,60.431553
+(c) abrupt rise,actual,45.0,61.507843
+(c) abrupt rise,actual,45.25,62.320316
+(c) abrupt rise,actual,45.5,62.072033
+(c) abrupt rise,actual,45.75,62.592983
+(c) abrupt rise,actual,46.0,62.904976
+(c) abrupt rise,actual,46.25,62.277306
+(c) abrupt rise,actual,46.5,58.480694
+(c) abrupt rise,actual,46.75,58.34787
+(c) abrupt rise,actual,47.0,62.06237
+(c) abrupt rise,actual,47.25,61.927937
+(c) abrupt rise,actual,47.5,61.97532
+(c) abrupt rise,actual,47.75,62.109978
+(c) abrupt rise,actual,48.0,61.795795
+(c) abrupt rise,actual,48.25,61.54786
+(c) abrupt rise,actual,48.5,61.424812
+(c) abrupt rise,actual,48.75,61.742897
+(c) abrupt rise,actual,49.0,61.6095
+(c) abrupt rise,actual,49.25,61.1932
+(c) abrupt rise,actual,49.5,57.481693
+(c) abrupt rise,actual,49.75,57.420048
+(c) abrupt rise,actual,50.0,60.70445
+(c) abrupt rise,actual,50.25,60.892704
+(c) abrupt rise,actual,50.5,62.115845
+(c) abrupt rise,actual,50.75,61.821102
+(c) abrupt rise,actual,51.0,61.443092
+(c) abrupt rise,actual,51.25,61.358685
+(c) abrupt rise,actual,51.5,61.406525
+(c) abrupt rise,actual,51.75,61.748417
+(c) abrupt rise,actual,52.0,61.26726
+(c) abrupt rise,actual,52.25,60.864758
+(c) abrupt rise,actual,52.5,60.081264
+(c) abrupt rise,actual,52.75,60.449383
+(c) abrupt rise,actual,53.0,58.167664
+(c) abrupt rise,actual,53.25,57.58933
+(c) abrupt rise,actual,53.5,59.975353
+(c) abrupt rise,actual,53.75,60.34059
+(c) abrupt rise,actual,54.0,60.537468
+(c) abrupt rise,actual,54.25,60.665466
+(c) abrupt rise,actual,54.5,61.03968
+(c) abrupt rise,actual,54.75,60.8965
+(c) abrupt rise,actual,55.0,60.357727
+(c) abrupt rise,actual,55.25,60.10484
+(c) abrupt rise,actual,55.5,56.790657
+(c) abrupt rise,actual,55.75,57.054577
+(c) abrupt rise,actual,56.0,58.454704
+(c) abrupt rise,actual,56.25,58.252647
+(c) abrupt rise,actual,56.5,60.022152
+(c) abrupt rise,actual,56.75,59.961433
+(c) abrupt rise,actual,57.0,60.383137
+(c) abrupt rise,actual,57.25,60.472496
+(c) abrupt rise,actual,57.5,55.213314
+(c) abrupt rise,actual,57.75,55.873184
+(c) abrupt rise,actual,58.0,58.17859
+(c) abrupt rise,actual,58.25,57.16889
+(c) abrupt rise,actual,58.5,60.40902
+(c) abrupt rise,actual,58.75,60.497566
+(c) abrupt rise,actual,59.0,60.39671
+(c) abrupt rise,actual,59.25,60.867634
+(c) abrupt rise,actual,59.5,60.34634
+(c) abrupt rise,actual,59.75,60.353584
+(c) abrupt rise,actual,60.0,60.747807
+(c) abrupt rise,P50,0.25,50.202457
+(c) abrupt rise,P50,0.5,49.935326
+(c) abrupt rise,P50,0.75,49.9389
+(c) abrupt rise,P50,1.0,50.220787
+(c) abrupt rise,P50,1.25,50.476025
+(c) abrupt rise,P50,1.5,50.370945
+(c) abrupt rise,P50,1.75,50.162624
+(c) abrupt rise,P50,2.0,50.208508
+(c) abrupt rise,P50,2.25,50.682976
+(c) abrupt rise,P50,2.5,50.901077
+(c) abrupt rise,P50,2.75,50.741005
+(c) abrupt rise,P50,3.0,50.624138
+(c) abrupt rise,P50,3.25,50.39363
+(c) abrupt rise,P50,3.5,50.34946
+(c) abrupt rise,P50,3.75,50.482483
+(c) abrupt rise,P50,4.0,50.518932
+(c) abrupt rise,P50,4.25,50.57357
+(c) abrupt rise,P50,4.5,50.688442
+(c) abrupt rise,P50,4.75,50.681145
+(c) abrupt rise,P50,5.0,50.496647
+(c) abrupt rise,P50,5.25,50.678127
+(c) abrupt rise,P50,5.5,50.687347
+(c) abrupt rise,P50,5.75,50.75934
+(c) abrupt rise,P50,6.0,50.487564
+(c) abrupt rise,P50,6.25,50.156452
+(c) abrupt rise,P50,6.5,50.57335
+(c) abrupt rise,P50,6.75,50.50767
+(c) abrupt rise,P50,7.0,50.381737
+(c) abrupt rise,P50,7.25,50.24453
+(c) abrupt rise,P50,7.5,50.222427
+(c) abrupt rise,P50,7.75,50.327957
+(c) abrupt rise,P50,8.0,50.644207
+(c) abrupt rise,P50,8.25,50.70718
+(c) abrupt rise,P50,8.5,50.518223
+(c) abrupt rise,P50,8.75,50.19543
+(c) abrupt rise,P50,9.0,50.23092
+(c) abrupt rise,P50,9.25,50.21807
+(c) abrupt rise,P50,9.5,50.36211
+(c) abrupt rise,P50,9.75,50.378517
+(c) abrupt rise,P50,10.0,50.06867
+(c) abrupt rise,P50,10.25,50.284515
+(c) abrupt rise,P50,10.5,50.3893
+(c) abrupt rise,P50,10.75,50.11807
+(c) abrupt rise,P50,11.0,50.071873
+(c) abrupt rise,P50,11.25,50.418755
+(c) abrupt rise,P50,11.5,50.209164
+(c) abrupt rise,P50,11.75,50.453716
+(c) abrupt rise,P50,12.0,50.089275
+(c) abrupt rise,P50,12.25,49.96262
+(c) abrupt rise,P50,12.5,50.11902
+(c) abrupt rise,P50,12.75,50.46574
+(c) abrupt rise,P50,13.0,50.434708
+(c) abrupt rise,P50,13.25,50.104313
+(c) abrupt rise,P50,13.5,50.0723
+(c) abrupt rise,P50,13.75,50.009167
+(c) abrupt rise,P50,14.0,50.24826
+(c) abrupt rise,P50,14.25,50.447723
+(c) abrupt rise,P50,14.5,50.104156
+(c) abrupt rise,P50,14.75,50.246704
+(c) abrupt rise,P50,15.0,50.644417
+(c) abrupt rise,P50,15.25,50.694393
+(c) abrupt rise,P50,15.5,50.298832
+(c) abrupt rise,P50,15.75,50.21758
+(c) abrupt rise,P50,16.0,50.92114
+(c) abrupt rise,P50,16.25,50.392616
+(c) abrupt rise,P50,16.5,50.346977
+(c) abrupt rise,P50,16.75,50.35282
+(c) abrupt rise,P50,17.0,50.406445
+(c) abrupt rise,P50,17.25,50.04134
+(c) abrupt rise,P50,17.5,50.142113
+(c) abrupt rise,P50,17.75,50.15811
+(c) abrupt rise,P50,18.0,50.198807
+(c) abrupt rise,P50,18.25,50.137287
+(c) abrupt rise,P50,18.5,50.20646
+(c) abrupt rise,P50,18.75,50.21623
+(c) abrupt rise,P50,19.0,50.14209
+(c) abrupt rise,P50,19.25,50.3163
+(c) abrupt rise,P50,19.5,50.25804
+(c) abrupt rise,P50,19.75,50.299877
+(c) abrupt rise,P50,20.0,50.092304
+(c) abrupt rise,P50,20.25,50.07501
+(c) abrupt rise,P50,20.5,50.142673
+(c) abrupt rise,P50,20.75,50.281685
+(c) abrupt rise,P50,21.0,49.940273
+(c) abrupt rise,P50,21.25,50.13115
+(c) abrupt rise,P50,21.5,50.010693
+(c) abrupt rise,P50,21.75,50.127174
+(c) abrupt rise,P50,22.0,49.78091
+(c) abrupt rise,P50,22.25,49.84813
+(c) abrupt rise,P50,22.5,50.026886
+(c) abrupt rise,P50,22.75,50.51223
+(c) abrupt rise,P50,23.0,50.296654
+(c) abrupt rise,P50,23.25,50.11292
+(c) abrupt rise,P50,23.5,49.81145
+(c) abrupt rise,P50,23.75,49.673935
+(c) abrupt rise,P50,24.0,50.31013
+(c) abrupt rise,P50,24.25,50.294098
+(c) abrupt rise,P50,24.5,50.380806
+(c) abrupt rise,P50,24.75,49.916897
+(c) abrupt rise,P50,25.0,50.280216
+(c) abrupt rise,P50,25.25,50.241177
+(c) abrupt rise,P50,25.5,49.978165
+(c) abrupt rise,P50,25.75,49.98808
+(c) abrupt rise,P50,26.0,50.025787
+(c) abrupt rise,P50,26.25,50.014793
+(c) abrupt rise,P50,26.5,50.107925
+(c) abrupt rise,P50,26.75,49.954178
+(c) abrupt rise,P50,27.0,49.97644
+(c) abrupt rise,P50,27.25,50.097157
+(c) abrupt rise,P50,27.5,50.396336
+(c) abrupt rise,P50,27.75,50.314877
+(c) abrupt rise,P50,28.0,49.967377
+(c) abrupt rise,P50,28.25,49.901035
+(c) abrupt rise,P50,28.5,49.918537
+(c) abrupt rise,P50,28.75,50.11767
+(c) abrupt rise,P50,29.0,50.11349
+(c) abrupt rise,P50,29.25,50.233692
+(c) abrupt rise,P50,29.5,50.302616
+(c) abrupt rise,P50,29.75,50.257175
+(c) abrupt rise,P50,30.0,49.983536
+(c) abrupt rise,P50,30.25,50.022274
+(c) abrupt rise,P50,30.5,50.054104
+(c) abrupt rise,P50,30.75,49.98573
+(c) abrupt rise,P50,31.0,50.24378
+(c) abrupt rise,P50,31.25,50.40375
+(c) abrupt rise,P50,31.5,50.29979
+(c) abrupt rise,P50,31.75,49.84487
+(c) abrupt rise,P50,32.0,49.664764
+(c) abrupt rise,P50,32.25,49.89678
+(c) abrupt rise,P50,32.5,49.92217
+(c) abrupt rise,P50,32.75,50.11189
+(c) abrupt rise,P50,33.0,50.238407
+(c) abrupt rise,P50,33.25,50.206142
+(c) abrupt rise,P50,33.5,49.945267
+(c) abrupt rise,P50,33.75,50.129375
+(c) abrupt rise,P50,34.0,50.236412
+(c) abrupt rise,P50,34.25,50.434296
+(c) abrupt rise,P50,34.5,50.03924
+(c) abrupt rise,P50,34.75,50.036255
+(c) abrupt rise,P50,35.0,50.301327
+(c) abrupt rise,P50,35.25,50.06735
+(c) abrupt rise,P50,35.5,49.87738
+(c) abrupt rise,P50,35.75,49.950455
+(c) abrupt rise,P50,36.0,50.030594
+(c) abrupt rise,P50,36.25,50.035156
+(c) abrupt rise,P50,36.5,49.97266
+(c) abrupt rise,P50,36.75,50.06157
+(c) abrupt rise,P50,37.0,50.06803
+(c) abrupt rise,P50,37.25,49.802677
+(c) abrupt rise,P50,37.5,50.122063
+(c) abrupt rise,P50,37.75,50.474327
+(c) abrupt rise,P50,38.0,50.05517
+(c) abrupt rise,P50,38.25,50.076775
+(c) abrupt rise,P50,38.5,50.058628
+(c) abrupt rise,P50,38.75,49.901806
+(c) abrupt rise,P50,39.0,50.242596
+(c) abrupt rise,P50,39.25,50.303253
+(c) abrupt rise,P50,39.5,50.02557
+(c) abrupt rise,P50,39.75,49.641693
+(c) abrupt rise,P50,40.0,49.734974
+(c) abrupt rise,P50,40.25,49.901905
+(c) abrupt rise,P50,40.5,49.93525
+(c) abrupt rise,P50,40.75,49.989998
+(c) abrupt rise,P50,41.0,50.05289
+(c) abrupt rise,P50,41.25,49.918453
+(c) abrupt rise,P50,41.5,49.800106
+(c) abrupt rise,P50,41.75,49.750446
+(c) abrupt rise,P50,42.0,49.96791
+(c) abrupt rise,P50,42.25,50.112724
+(c) abrupt rise,P50,42.5,50.25063
+(c) abrupt rise,P50,42.75,50.151833
+(c) abrupt rise,P50,43.0,50.449184
+(c) abrupt rise,P50,43.25,50.101036
+(c) abrupt rise,P50,43.5,49.833977
+(c) abrupt rise,P50,43.75,49.936867
+(c) abrupt rise,P50,44.0,49.89723
+(c) abrupt rise,P50,44.25,49.88554
+(c) abrupt rise,P50,44.5,49.51794
+(c) abrupt rise,P50,44.75,50.022114
+(c) abrupt rise,P50,45.0,50.006893
+(c) abrupt rise,P50,45.25,50.171734
+(c) abrupt rise,P50,45.5,50.408123
+(c) abrupt rise,P50,45.75,50.246773
+(c) abrupt rise,P50,46.0,49.821087
+(c) abrupt rise,P50,46.25,49.87526
+(c) abrupt rise,P50,46.5,50.009495
+(c) abrupt rise,P50,46.75,50.34405
+(c) abrupt rise,P50,47.0,49.581985
+(c) abrupt rise,P50,47.25,49.63425
+(c) abrupt rise,P50,47.5,50.17069
+(c) abrupt rise,P50,47.75,50.31635
+(c) abrupt rise,P50,48.0,50.09843
+(c) abrupt rise,P50,48.25,49.86093
+(c) abrupt rise,P50,48.5,50.00504
+(c) abrupt rise,P50,48.75,49.847725
+(c) abrupt rise,P50,49.0,50.015118
+(c) abrupt rise,P50,49.25,50.107193
+(c) abrupt rise,P50,49.5,50.032223
+(c) abrupt rise,P50,49.75,49.86589
+(c) abrupt rise,P50,50.0,49.912006
+(c) abrupt rise,P50,50.25,50.238438
+(c) abrupt rise,P50,50.5,50.023113
+(c) abrupt rise,P50,50.75,49.9887
+(c) abrupt rise,P50,51.0,49.95467
+(c) abrupt rise,P50,51.25,49.858055
+(c) abrupt rise,P50,51.5,49.811474
+(c) abrupt rise,P50,51.75,49.83535
+(c) abrupt rise,P50,52.0,49.86779
+(c) abrupt rise,P50,52.25,49.88792
+(c) abrupt rise,P50,52.5,49.7983
+(c) abrupt rise,P50,52.75,49.948322
+(c) abrupt rise,P50,53.0,50.31549
+(c) abrupt rise,P50,53.25,50.214256
+(c) abrupt rise,P50,53.5,49.82363
+(c) abrupt rise,P50,53.75,50.008827
+(c) abrupt rise,P50,54.0,49.95959
+(c) abrupt rise,P50,54.25,50.011475
+(c) abrupt rise,P50,54.5,49.703423
+(c) abrupt rise,P50,54.75,49.946617
+(c) abrupt rise,P50,55.0,50.037655
+(c) abrupt rise,P50,55.25,49.893276
+(c) abrupt rise,P50,55.5,49.688374
+(c) abrupt rise,P50,55.75,49.964962
+(c) abrupt rise,P50,56.0,50.097538
+(c) abrupt rise,P50,56.25,49.642906
+(c) abrupt rise,P50,56.5,49.654163
+(c) abrupt rise,P50,56.75,49.910275
+(c) abrupt rise,P50,57.0,50.02431
+(c) abrupt rise,P50,57.25,49.834267
+(c) abrupt rise,P50,57.5,50.0478
+(c) abrupt rise,P50,57.75,50.106743
+(c) abrupt rise,P50,58.0,50.09552
+(c) abrupt rise,P50,58.25,49.84403
+(c) abrupt rise,P50,58.5,49.801205
+(c) abrupt rise,P50,58.75,49.636875
+(c) abrupt rise,P50,59.0,49.920895
+(c) abrupt rise,P50,59.25,49.915222
+(c) abrupt rise,P50,59.5,49.714745
+(c) abrupt rise,P50,59.75,49.5063
+(c) abrupt rise,P50,60.0,49.905724
+(c) abrupt rise,P90,0.25,50.8893
+(c) abrupt rise,P90,0.5,50.96943
+(c) abrupt rise,P90,0.75,51.02531
+(c) abrupt rise,P90,1.0,51.20958
+(c) abrupt rise,P90,1.25,51.528336
+(c) abrupt rise,P90,1.5,51.432713
+(c) abrupt rise,P90,1.75,51.296837
+(c) abrupt rise,P90,2.0,51.45859
+(c) abrupt rise,P90,2.25,52.03597
+(c) abrupt rise,P90,2.5,52.18428
+(c) abrupt rise,P90,2.75,51.98241
+(c) abrupt rise,P90,3.0,51.86111
+(c) abrupt rise,P90,3.25,51.75472
+(c) abrupt rise,P90,3.5,51.698204
+(c) abrupt rise,P90,3.75,51.77591
+(c) abrupt rise,P90,4.0,51.907394
+(c) abrupt rise,P90,4.25,51.937485
+(c) abrupt rise,P90,4.5,52.043774
+(c) abrupt rise,P90,4.75,52.250015
+(c) abrupt rise,P90,5.0,51.93765
+(c) abrupt rise,P90,5.25,51.97235
+(c) abrupt rise,P90,5.5,51.99169
+(c) abrupt rise,P90,5.75,52.064762
+(c) abrupt rise,P90,6.0,51.94114
+(c) abrupt rise,P90,6.25,51.58083
+(c) abrupt rise,P90,6.5,51.86194
+(c) abrupt rise,P90,6.75,51.81962
+(c) abrupt rise,P90,7.0,51.89748
+(c) abrupt rise,P90,7.25,51.81752
+(c) abrupt rise,P90,7.5,51.590332
+(c) abrupt rise,P90,7.75,51.774094
+(c) abrupt rise,P90,8.0,52.105835
+(c) abrupt rise,P90,8.25,52.128567
+(c) abrupt rise,P90,8.5,51.984936
+(c) abrupt rise,P90,8.75,51.687042
+(c) abrupt rise,P90,9.0,51.699825
+(c) abrupt rise,P90,9.25,51.6199
+(c) abrupt rise,P90,9.5,51.810673
+(c) abrupt rise,P90,9.75,51.796406
+(c) abrupt rise,P90,10.0,51.470882
+(c) abrupt rise,P90,10.25,51.841255
+(c) abrupt rise,P90,10.5,51.77094
+(c) abrupt rise,P90,10.75,51.654884
+(c) abrupt rise,P90,11.0,51.604076
+(c) abrupt rise,P90,11.25,52.051723
+(c) abrupt rise,P90,11.5,51.859814
+(c) abrupt rise,P90,11.75,52.099594
+(c) abrupt rise,P90,12.0,51.679604
+(c) abrupt rise,P90,12.25,51.679394
+(c) abrupt rise,P90,12.5,51.96928
+(c) abrupt rise,P90,12.75,52.185448
+(c) abrupt rise,P90,13.0,52.112312
+(c) abrupt rise,P90,13.25,51.766068
+(c) abrupt rise,P90,13.5,51.726944
+(c) abrupt rise,P90,13.75,51.972626
+(c) abrupt rise,P90,14.0,52.348377
+(c) abrupt rise,P90,14.25,52.449825
+(c) abrupt rise,P90,14.5,51.929043
+(c) abrupt rise,P90,14.75,52.106342
+(c) abrupt rise,P90,15.0,52.48327
+(c) abrupt rise,P90,15.25,52.5601
+(c) abrupt rise,P90,15.5,52.15665
+(c) abrupt rise,P90,15.75,52.135876
+(c) abrupt rise,P90,16.0,52.734356
+(c) abrupt rise,P90,16.25,52.171146
+(c) abrupt rise,P90,16.5,52.074074
+(c) abrupt rise,P90,16.75,52.12915
+(c) abrupt rise,P90,17.0,52.269386
+(c) abrupt rise,P90,17.25,52.122406
+(c) abrupt rise,P90,17.5,52.15834
+(c) abrupt rise,P90,17.75,52.306873
+(c) abrupt rise,P90,18.0,52.28978
+(c) abrupt rise,P90,18.25,52.23366
+(c) abrupt rise,P90,18.5,52.203735
+(c) abrupt rise,P90,18.75,52.323128
+(c) abrupt rise,P90,19.0,52.05851
+(c) abrupt rise,P90,19.25,52.380756
+(c) abrupt rise,P90,19.5,52.268898
+(c) abrupt rise,P90,19.75,52.352425
+(c) abrupt rise,P90,20.0,52.368862
+(c) abrupt rise,P90,20.25,52.555058
+(c) abrupt rise,P90,20.5,52.709377
+(c) abrupt rise,P90,20.75,52.771763
+(c) abrupt rise,P90,21.0,52.424423
+(c) abrupt rise,P90,21.25,52.62913
+(c) abrupt rise,P90,21.5,52.42299
+(c) abrupt rise,P90,21.75,52.3607
+(c) abrupt rise,P90,22.0,52.12864
+(c) abrupt rise,P90,22.25,52.35736
+(c) abrupt rise,P90,22.5,52.440105
+(c) abrupt rise,P90,22.75,53.02888
+(c) abrupt rise,P90,23.0,52.754936
+(c) abrupt rise,P90,23.25,52.71731
+(c) abrupt rise,P90,23.5,52.51029
+(c) abrupt rise,P90,23.75,52.316837
+(c) abrupt rise,P90,24.0,53.08024
+(c) abrupt rise,P90,24.25,53.118176
+(c) abrupt rise,P90,24.5,53.038166
+(c) abrupt rise,P90,24.75,52.977287
+(c) abrupt rise,P90,25.0,53.247837
+(c) abrupt rise,P90,25.25,53.174934
+(c) abrupt rise,P90,25.5,52.87426
+(c) abrupt rise,P90,25.75,52.806473
+(c) abrupt rise,P90,26.0,52.9209
+(c) abrupt rise,P90,26.25,52.923843
+(c) abrupt rise,P90,26.5,52.96351
+(c) abrupt rise,P90,26.75,52.78833
+(c) abrupt rise,P90,27.0,52.79388
+(c) abrupt rise,P90,27.25,52.966354
+(c) abrupt rise,P90,27.5,53.16558
+(c) abrupt rise,P90,27.75,53.182556
+(c) abrupt rise,P90,28.0,52.78986
+(c) abrupt rise,P90,28.25,52.818333
+(c) abrupt rise,P90,28.5,52.936745
+(c) abrupt rise,P90,28.75,53.389534
+(c) abrupt rise,P90,29.0,53.28862
+(c) abrupt rise,P90,29.25,53.481773
+(c) abrupt rise,P90,29.5,53.57574
+(c) abrupt rise,P90,29.75,53.502567
+(c) abrupt rise,P90,30.0,53.051647
+(c) abrupt rise,P90,30.25,53.269367
+(c) abrupt rise,P90,30.5,53.08926
+(c) abrupt rise,P90,30.75,53.42875
+(c) abrupt rise,P90,31.0,53.439613
+(c) abrupt rise,P90,31.25,53.79672
+(c) abrupt rise,P90,31.5,53.53857
+(c) abrupt rise,P90,31.75,53.28179
+(c) abrupt rise,P90,32.0,53.032852
+(c) abrupt rise,P90,32.25,53.209965
+(c) abrupt rise,P90,32.5,53.217396
+(c) abrupt rise,P90,32.75,53.38322
+(c) abrupt rise,P90,33.0,53.31724
+(c) abrupt rise,P90,33.25,53.63573
+(c) abrupt rise,P90,33.5,53.33515
+(c) abrupt rise,P90,33.75,53.49413
+(c) abrupt rise,P90,34.0,53.795235
+(c) abrupt rise,P90,34.25,53.956062
+(c) abrupt rise,P90,34.5,53.362545
+(c) abrupt rise,P90,34.75,53.657703
+(c) abrupt rise,P90,35.0,53.9349
+(c) abrupt rise,P90,35.25,53.434574
+(c) abrupt rise,P90,35.5,53.270893
+(c) abrupt rise,P90,35.75,53.535316
+(c) abrupt rise,P90,36.0,53.62392
+(c) abrupt rise,P90,36.25,53.476776
+(c) abrupt rise,P90,36.5,53.480446
+(c) abrupt rise,P90,36.75,53.685703
+(c) abrupt rise,P90,37.0,53.730198
+(c) abrupt rise,P90,37.25,53.61667
+(c) abrupt rise,P90,37.5,53.608265
+(c) abrupt rise,P90,37.75,53.97816
+(c) abrupt rise,P90,38.0,53.542477
+(c) abrupt rise,P90,38.25,53.69897
+(c) abrupt rise,P90,38.5,53.759544
+(c) abrupt rise,P90,38.75,53.703205
+(c) abrupt rise,P90,39.0,53.98961
+(c) abrupt rise,P90,39.25,53.97872
+(c) abrupt rise,P90,39.5,53.582825
+(c) abrupt rise,P90,39.75,53.46867
+(c) abrupt rise,P90,40.0,53.49179
+(c) abrupt rise,P90,40.25,53.5616
+(c) abrupt rise,P90,40.5,53.59815
+(c) abrupt rise,P90,40.75,53.45654
+(c) abrupt rise,P90,41.0,53.66792
+(c) abrupt rise,P90,41.25,53.646976
+(c) abrupt rise,P90,41.5,53.722656
+(c) abrupt rise,P90,41.75,53.935814
+(c) abrupt rise,P90,42.0,54.06803
+(c) abrupt rise,P90,42.25,54.152287
+(c) abrupt rise,P90,42.5,54.314983
+(c) abrupt rise,P90,42.75,54.088863
+(c) abrupt rise,P90,43.0,54.089424
+(c) abrupt rise,P90,43.25,54.0098
+(c) abrupt rise,P90,43.5,53.921814
+(c) abrupt rise,P90,43.75,53.860588
+(c) abrupt rise,P90,44.0,54.026707
+(c) abrupt rise,P90,44.25,53.73034
+(c) abrupt rise,P90,44.5,53.676235
+(c) abrupt rise,P90,44.75,53.886593
+(c) abrupt rise,P90,45.0,53.93233
+(c) abrupt rise,P90,45.25,54.145744
+(c) abrupt rise,P90,45.5,54.395695
+(c) abrupt rise,P90,45.75,54.12404
+(c) abrupt rise,P90,46.0,53.754135
+(c) abrupt rise,P90,46.25,54.053284
+(c) abrupt rise,P90,46.5,53.972935
+(c) abrupt rise,P90,46.75,54.382538
+(c) abrupt rise,P90,47.0,53.442837
+(c) abrupt rise,P90,47.25,53.535618
+(c) abrupt rise,P90,47.5,54.306953
+(c) abrupt rise,P90,47.75,54.633904
+(c) abrupt rise,P90,48.0,54.169327
+(c) abrupt rise,P90,48.25,54.16143
+(c) abrupt rise,P90,48.5,54.252594
+(c) abrupt rise,P90,48.75,54.159855
+(c) abrupt rise,P90,49.0,54.167496
+(c) abrupt rise,P90,49.25,54.199417
+(c) abrupt rise,P90,49.5,54.14164
+(c) abrupt rise,P90,49.75,53.75341
+(c) abrupt rise,P90,50.0,54.257607
+(c) abrupt rise,P90,50.25,54.79045
+(c) abrupt rise,P90,50.5,54.502773
+(c) abrupt rise,P90,50.75,54.44704
+(c) abrupt rise,P90,51.0,54.099407
+(c) abrupt rise,P90,51.25,53.81265
+(c) abrupt rise,P90,51.5,54.0283
+(c) abrupt rise,P90,51.75,53.785866
+(c) abrupt rise,P90,52.0,53.788635
+(c) abrupt rise,P90,52.25,53.88637
+(c) abrupt rise,P90,52.5,53.83113
+(c) abrupt rise,P90,52.75,53.771946
+(c) abrupt rise,P90,53.0,54.242393
+(c) abrupt rise,P90,53.25,54.347885
+(c) abrupt rise,P90,53.5,53.672047
+(c) abrupt rise,P90,53.75,54.142754
+(c) abrupt rise,P90,54.0,54.153797
+(c) abrupt rise,P90,54.25,54.010998
+(c) abrupt rise,P90,54.5,53.98072
+(c) abrupt rise,P90,54.75,54.124752
+(c) abrupt rise,P90,55.0,54.22871
+(c) abrupt rise,P90,55.25,54.350677
+(c) abrupt rise,P90,55.5,53.982365
+(c) abrupt rise,P90,55.75,54.184338
+(c) abrupt rise,P90,56.0,54.74199
+(c) abrupt rise,P90,56.25,54.112095
+(c) abrupt rise,P90,56.5,53.766163
+(c) abrupt rise,P90,56.75,53.97303
+(c) abrupt rise,P90,57.0,54.03885
+(c) abrupt rise,P90,57.25,54.117443
+(c) abrupt rise,P90,57.5,54.209297
+(c) abrupt rise,P90,57.75,54.291527
+(c) abrupt rise,P90,58.0,54.43478
+(c) abrupt rise,P90,58.25,54.168163
+(c) abrupt rise,P90,58.5,54.148525
+(c) abrupt rise,P90,58.75,54.28671
+(c) abrupt rise,P90,59.0,54.63235
+(c) abrupt rise,P90,59.25,54.39112
+(c) abrupt rise,P90,59.5,54.006283
+(c) abrupt rise,P90,59.75,53.666306
+(c) abrupt rise,P90,60.0,54.00252
+(c) abrupt rise,persistence,0.25,50.709023
+(c) abrupt rise,persistence,0.5,50.709023
+(c) abrupt rise,persistence,0.75,50.709023
+(c) abrupt rise,persistence,1.0,50.709023
+(c) abrupt rise,persistence,1.25,50.709023
+(c) abrupt rise,persistence,1.5,50.709023
+(c) abrupt rise,persistence,1.75,50.709023
+(c) abrupt rise,persistence,2.0,50.709023
+(c) abrupt rise,persistence,2.25,50.709023
+(c) abrupt rise,persistence,2.5,50.709023
+(c) abrupt rise,persistence,2.75,50.709023
+(c) abrupt rise,persistence,3.0,50.709023
+(c) abrupt rise,persistence,3.25,50.709023
+(c) abrupt rise,persistence,3.5,50.709023
+(c) abrupt rise,persistence,3.75,50.709023
+(c) abrupt rise,persistence,4.0,50.709023
+(c) abrupt rise,persistence,4.25,50.709023
+(c) abrupt rise,persistence,4.5,50.709023
+(c) abrupt rise,persistence,4.75,50.709023
+(c) abrupt rise,persistence,5.0,50.709023
+(c) abrupt rise,persistence,5.25,50.709023
+(c) abrupt rise,persistence,5.5,50.709023
+(c) abrupt rise,persistence,5.75,50.709023
+(c) abrupt rise,persistence,6.0,50.709023
+(c) abrupt rise,persistence,6.25,50.709023
+(c) abrupt rise,persistence,6.5,50.709023
+(c) abrupt rise,persistence,6.75,50.709023
+(c) abrupt rise,persistence,7.0,50.709023
+(c) abrupt rise,persistence,7.25,50.709023
+(c) abrupt rise,persistence,7.5,50.709023
+(c) abrupt rise,persistence,7.75,50.709023
+(c) abrupt rise,persistence,8.0,50.709023
+(c) abrupt rise,persistence,8.25,50.709023
+(c) abrupt rise,persistence,8.5,50.709023
+(c) abrupt rise,persistence,8.75,50.709023
+(c) abrupt rise,persistence,9.0,50.709023
+(c) abrupt rise,persistence,9.25,50.709023
+(c) abrupt rise,persistence,9.5,50.709023
+(c) abrupt rise,persistence,9.75,50.709023
+(c) abrupt rise,persistence,10.0,50.709023
+(c) abrupt rise,persistence,10.25,50.709023
+(c) abrupt rise,persistence,10.5,50.709023
+(c) abrupt rise,persistence,10.75,50.709023
+(c) abrupt rise,persistence,11.0,50.709023
+(c) abrupt rise,persistence,11.25,50.709023
+(c) abrupt rise,persistence,11.5,50.709023
+(c) abrupt rise,persistence,11.75,50.709023
+(c) abrupt rise,persistence,12.0,50.709023
+(c) abrupt rise,persistence,12.25,50.709023
+(c) abrupt rise,persistence,12.5,50.709023
+(c) abrupt rise,persistence,12.75,50.709023
+(c) abrupt rise,persistence,13.0,50.709023
+(c) abrupt rise,persistence,13.25,50.709023
+(c) abrupt rise,persistence,13.5,50.709023
+(c) abrupt rise,persistence,13.75,50.709023
+(c) abrupt rise,persistence,14.0,50.709023
+(c) abrupt rise,persistence,14.25,50.709023
+(c) abrupt rise,persistence,14.5,50.709023
+(c) abrupt rise,persistence,14.75,50.709023
+(c) abrupt rise,persistence,15.0,50.709023
+(c) abrupt rise,persistence,15.25,50.709023
+(c) abrupt rise,persistence,15.5,50.709023
+(c) abrupt rise,persistence,15.75,50.709023
+(c) abrupt rise,persistence,16.0,50.709023
+(c) abrupt rise,persistence,16.25,50.709023
+(c) abrupt rise,persistence,16.5,50.709023
+(c) abrupt rise,persistence,16.75,50.709023
+(c) abrupt rise,persistence,17.0,50.709023
+(c) abrupt rise,persistence,17.25,50.709023
+(c) abrupt rise,persistence,17.5,50.709023
+(c) abrupt rise,persistence,17.75,50.709023
+(c) abrupt rise,persistence,18.0,50.709023
+(c) abrupt rise,persistence,18.25,50.709023
+(c) abrupt rise,persistence,18.5,50.709023
+(c) abrupt rise,persistence,18.75,50.709023
+(c) abrupt rise,persistence,19.0,50.709023
+(c) abrupt rise,persistence,19.25,50.709023
+(c) abrupt rise,persistence,19.5,50.709023
+(c) abrupt rise,persistence,19.75,50.709023
+(c) abrupt rise,persistence,20.0,50.709023
+(c) abrupt rise,persistence,20.25,50.709023
+(c) abrupt rise,persistence,20.5,50.709023
+(c) abrupt rise,persistence,20.75,50.709023
+(c) abrupt rise,persistence,21.0,50.709023
+(c) abrupt rise,persistence,21.25,50.709023
+(c) abrupt rise,persistence,21.5,50.709023
+(c) abrupt rise,persistence,21.75,50.709023
+(c) abrupt rise,persistence,22.0,50.709023
+(c) abrupt rise,persistence,22.25,50.709023
+(c) abrupt rise,persistence,22.5,50.709023
+(c) abrupt rise,persistence,22.75,50.709023
+(c) abrupt rise,persistence,23.0,50.709023
+(c) abrupt rise,persistence,23.25,50.709023
+(c) abrupt rise,persistence,23.5,50.709023
+(c) abrupt rise,persistence,23.75,50.709023
+(c) abrupt rise,persistence,24.0,50.709023
+(c) abrupt rise,persistence,24.25,50.709023
+(c) abrupt rise,persistence,24.5,50.709023
+(c) abrupt rise,persistence,24.75,50.709023
+(c) abrupt rise,persistence,25.0,50.709023
+(c) abrupt rise,persistence,25.25,50.709023
+(c) abrupt rise,persistence,25.5,50.709023
+(c) abrupt rise,persistence,25.75,50.709023
+(c) abrupt rise,persistence,26.0,50.709023
+(c) abrupt rise,persistence,26.25,50.709023
+(c) abrupt rise,persistence,26.5,50.709023
+(c) abrupt rise,persistence,26.75,50.709023
+(c) abrupt rise,persistence,27.0,50.709023
+(c) abrupt rise,persistence,27.25,50.709023
+(c) abrupt rise,persistence,27.5,50.709023
+(c) abrupt rise,persistence,27.75,50.709023
+(c) abrupt rise,persistence,28.0,50.709023
+(c) abrupt rise,persistence,28.25,50.709023
+(c) abrupt rise,persistence,28.5,50.709023
+(c) abrupt rise,persistence,28.75,50.709023
+(c) abrupt rise,persistence,29.0,50.709023
+(c) abrupt rise,persistence,29.25,50.709023
+(c) abrupt rise,persistence,29.5,50.709023
+(c) abrupt rise,persistence,29.75,50.709023
+(c) abrupt rise,persistence,30.0,50.709023
+(c) abrupt rise,persistence,30.25,50.709023
+(c) abrupt rise,persistence,30.5,50.709023
+(c) abrupt rise,persistence,30.75,50.709023
+(c) abrupt rise,persistence,31.0,50.709023
+(c) abrupt rise,persistence,31.25,50.709023
+(c) abrupt rise,persistence,31.5,50.709023
+(c) abrupt rise,persistence,31.75,50.709023
+(c) abrupt rise,persistence,32.0,50.709023
+(c) abrupt rise,persistence,32.25,50.709023
+(c) abrupt rise,persistence,32.5,50.709023
+(c) abrupt rise,persistence,32.75,50.709023
+(c) abrupt rise,persistence,33.0,50.709023
+(c) abrupt rise,persistence,33.25,50.709023
+(c) abrupt rise,persistence,33.5,50.709023
+(c) abrupt rise,persistence,33.75,50.709023
+(c) abrupt rise,persistence,34.0,50.709023
+(c) abrupt rise,persistence,34.25,50.709023
+(c) abrupt rise,persistence,34.5,50.709023
+(c) abrupt rise,persistence,34.75,50.709023
+(c) abrupt rise,persistence,35.0,50.709023
+(c) abrupt rise,persistence,35.25,50.709023
+(c) abrupt rise,persistence,35.5,50.709023
+(c) abrupt rise,persistence,35.75,50.709023
+(c) abrupt rise,persistence,36.0,50.709023
+(c) abrupt rise,persistence,36.25,50.709023
+(c) abrupt rise,persistence,36.5,50.709023
+(c) abrupt rise,persistence,36.75,50.709023
+(c) abrupt rise,persistence,37.0,50.709023
+(c) abrupt rise,persistence,37.25,50.709023
+(c) abrupt rise,persistence,37.5,50.709023
+(c) abrupt rise,persistence,37.75,50.709023
+(c) abrupt rise,persistence,38.0,50.709023
+(c) abrupt rise,persistence,38.25,50.709023
+(c) abrupt rise,persistence,38.5,50.709023
+(c) abrupt rise,persistence,38.75,50.709023
+(c) abrupt rise,persistence,39.0,50.709023
+(c) abrupt rise,persistence,39.25,50.709023
+(c) abrupt rise,persistence,39.5,50.709023
+(c) abrupt rise,persistence,39.75,50.709023
+(c) abrupt rise,persistence,40.0,50.709023
+(c) abrupt rise,persistence,40.25,50.709023
+(c) abrupt rise,persistence,40.5,50.709023
+(c) abrupt rise,persistence,40.75,50.709023
+(c) abrupt rise,persistence,41.0,50.709023
+(c) abrupt rise,persistence,41.25,50.709023
+(c) abrupt rise,persistence,41.5,50.709023
+(c) abrupt rise,persistence,41.75,50.709023
+(c) abrupt rise,persistence,42.0,50.709023
+(c) abrupt rise,persistence,42.25,50.709023
+(c) abrupt rise,persistence,42.5,50.709023
+(c) abrupt rise,persistence,42.75,50.709023
+(c) abrupt rise,persistence,43.0,50.709023
+(c) abrupt rise,persistence,43.25,50.709023
+(c) abrupt rise,persistence,43.5,50.709023
+(c) abrupt rise,persistence,43.75,50.709023
+(c) abrupt rise,persistence,44.0,50.709023
+(c) abrupt rise,persistence,44.25,50.709023
+(c) abrupt rise,persistence,44.5,50.709023
+(c) abrupt rise,persistence,44.75,50.709023
+(c) abrupt rise,persistence,45.0,50.709023
+(c) abrupt rise,persistence,45.25,50.709023
+(c) abrupt rise,persistence,45.5,50.709023
+(c) abrupt rise,persistence,45.75,50.709023
+(c) abrupt rise,persistence,46.0,50.709023
+(c) abrupt rise,persistence,46.25,50.709023
+(c) abrupt rise,persistence,46.5,50.709023
+(c) abrupt rise,persistence,46.75,50.709023
+(c) abrupt rise,persistence,47.0,50.709023
+(c) abrupt rise,persistence,47.25,50.709023
+(c) abrupt rise,persistence,47.5,50.709023
+(c) abrupt rise,persistence,47.75,50.709023
+(c) abrupt rise,persistence,48.0,50.709023
+(c) abrupt rise,persistence,48.25,50.709023
+(c) abrupt rise,persistence,48.5,50.709023
+(c) abrupt rise,persistence,48.75,50.709023
+(c) abrupt rise,persistence,49.0,50.709023
+(c) abrupt rise,persistence,49.25,50.709023
+(c) abrupt rise,persistence,49.5,50.709023
+(c) abrupt rise,persistence,49.75,50.709023
+(c) abrupt rise,persistence,50.0,50.709023
+(c) abrupt rise,persistence,50.25,50.709023
+(c) abrupt rise,persistence,50.5,50.709023
+(c) abrupt rise,persistence,50.75,50.709023
+(c) abrupt rise,persistence,51.0,50.709023
+(c) abrupt rise,persistence,51.25,50.709023
+(c) abrupt rise,persistence,51.5,50.709023
+(c) abrupt rise,persistence,51.75,50.709023
+(c) abrupt rise,persistence,52.0,50.709023
+(c) abrupt rise,persistence,52.25,50.709023
+(c) abrupt rise,persistence,52.5,50.709023
+(c) abrupt rise,persistence,52.75,50.709023
+(c) abrupt rise,persistence,53.0,50.709023
+(c) abrupt rise,persistence,53.25,50.709023
+(c) abrupt rise,persistence,53.5,50.709023
+(c) abrupt rise,persistence,53.75,50.709023
+(c) abrupt rise,persistence,54.0,50.709023
+(c) abrupt rise,persistence,54.25,50.709023
+(c) abrupt rise,persistence,54.5,50.709023
+(c) abrupt rise,persistence,54.75,50.709023
+(c) abrupt rise,persistence,55.0,50.709023
+(c) abrupt rise,persistence,55.25,50.709023
+(c) abrupt rise,persistence,55.5,50.709023
+(c) abrupt rise,persistence,55.75,50.709023
+(c) abrupt rise,persistence,56.0,50.709023
+(c) abrupt rise,persistence,56.25,50.709023
+(c) abrupt rise,persistence,56.5,50.709023
+(c) abrupt rise,persistence,56.75,50.709023
+(c) abrupt rise,persistence,57.0,50.709023
+(c) abrupt rise,persistence,57.25,50.709023
+(c) abrupt rise,persistence,57.5,50.709023
+(c) abrupt rise,persistence,57.75,50.709023
+(c) abrupt rise,persistence,58.0,50.709023
+(c) abrupt rise,persistence,58.25,50.709023
+(c) abrupt rise,persistence,58.5,50.709023
+(c) abrupt rise,persistence,58.75,50.709023
+(c) abrupt rise,persistence,59.0,50.709023
+(c) abrupt rise,persistence,59.25,50.709023
+(c) abrupt rise,persistence,59.5,50.709023
+(c) abrupt rise,persistence,59.75,50.709023
+(c) abrupt rise,persistence,60.0,50.709023

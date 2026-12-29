@@ -1,0 +1,4 @@
+example,group size,candidates before the captured condition,group median MAE P50,group mean P90 coverage,chosen window,origin time,MAE P50,MAE persistence,P90 coverage,MAE rank in group
+(a) stable,271,271,0.8331403,0.9692189421894218,848,2023-08-04 04:00:00,0.8331403,0.7938152,0.9625,136/271
+(b) level change,59,90,14.73635,0.648728813559322,1885,2023-08-15 15:00:00,14.73635,15.519421,0.8666666666666667,30/59
+(c) abrupt rise,16,16,10.396822,0.32265625,891,2023-08-05 23:00:00,11.710688,11.151265,0.07916666666666666,9/16

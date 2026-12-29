@@ -1,0 +1,138 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="7.0in" height="4.28in" viewBox="0 0 700 428" font-family="DejaVu Sans, Arial, sans-serif">
+<defs>
+<marker id="a-dark" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,0.5 L10,5 L0,9.5 z" fill="#3e4a55"/></marker>
+<marker id="a-cold" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,0.5 L10,5 L0,9.5 z" fill="#3775BA"/></marker>
+<marker id="a-warm" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,0.5 L10,5 L0,9.5 z" fill="#B64342"/></marker>
+<marker id="a-heat" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,0.5 L10,5 L0,9.5 z" fill="#B64342"/></marker>
+<marker id="a-teal" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,0.5 L10,5 L0,9.5 z" fill="#42949E"/></marker>
+</defs>
+<rect width="700" height="428" fill="white"/>
+<rect x="4.0" y="4.0" width="692.0" height="206.0" rx="6" fill="#fafafa" stroke="#d4d6d9" stroke-width="1.0"/>
+<text x="14.0" y="24.0" font-size="13" text-anchor="start" font-weight="bold" fill="#111111">(a) Plant design</text>
+<rect x="14.0" y="86.0" width="52.0" height="30.0" rx="3" fill="#ddecee" stroke="#42949E" stroke-width="1.0"/>
+<path d="M18,107 C26,91 33,91 40,101 S54,112 62,96" fill="none" stroke="#42949E" stroke-width="1.3"/>
+<text x="14.0" y="134.0" font-size="9.8" text-anchor="start" font-weight="bold" fill="#111111">Wet-bulb</text>
+<text x="14.0" y="146.0" font-size="9.8" text-anchor="start" font-weight="bold" fill="#111111">Temperature</text>
+<path d="M69.0,101.0 L98.0,101.0" fill="none" stroke="#42949E" stroke-width="1.3" marker-end="url(#a-teal)"/>
+<path d="M101,74 C108,101 106,116 93,148 L147,148 C134,116 132,101 139,74 Z" fill="#eceef1" stroke="#8a929b" stroke-width="1"/>
+<ellipse cx="120" cy="74" rx="19" ry="3.6" fill="white" stroke="#8a929b" stroke-width="1"/>
+<text x="120.0" y="164.0" font-size="10.5" text-anchor="middle" font-weight="normal" fill="#111111">Cooling tower</text>
+<rect x="71.5" y="50.0" width="97.0" height="16.0" rx="8" fill="#F2A93B" stroke="none" stroke-width="1.0"/>
+<text x="120.0" y="61.6" font-size="9.8" text-anchor="middle" font-weight="bold" fill="#2b1d00">Tower set-point</text>
+<path d="M142.0,100.0 L226.0,100.0" fill="none" stroke="#3775BA" stroke-width="1.7" marker-end="url(#a-cold)"/>
+<path d="M226.0,122.0 L142.0,122.0" fill="none" stroke="#B64342" stroke-width="1.7" marker-end="url(#a-warm)"/>
+<text x="185.0" y="90.0" font-size="10.5" text-anchor="middle" font-weight="normal" fill="#111111">Tower loop</text>
+<rect x="228.0" y="91.0" width="18.0" height="40.0" rx="1.5" fill="white" stroke="#8a929b" stroke-width="0.9"/>
+<polyline points="231,94.0 243,100.8 231,107.6 243,114.4 231,121.2 243,128.0" fill="none" stroke="#8a929b" stroke-width="0.9"/>
+<text x="237.0" y="148.0" font-size="10.5" text-anchor="middle" font-weight="normal" fill="#111111">Economizers</text>
+<path d="M248.0,100.0 L356.0,100.0" fill="none" stroke="#3775BA" stroke-width="1.7" marker-end="url(#a-cold)"/>
+<path d="M356.0,122.0 L248.0,122.0" fill="none" stroke="#B64342" stroke-width="1.7" marker-end="url(#a-warm)"/>
+<text x="303.0" y="90.0" font-size="10.5" text-anchor="middle" font-weight="normal" fill="#111111">Facility water loop</text>
+<rect x="372.0" y="40.0" width="102.0" height="100.0" rx="3" fill="#fbfbfa" stroke="#9aa3ae" stroke-width="0.8"/>
+<rect x="368.5" y="43.5" width="102.0" height="100.0" rx="3" fill="#fbfbfa" stroke="#9aa3ae" stroke-width="0.8"/>
+<rect x="365.0" y="47.0" width="102.0" height="100.0" rx="3" fill="#fbfbfa" stroke="#9aa3ae" stroke-width="0.8"/>
+<rect x="361.5" y="50.5" width="102.0" height="100.0" rx="3" fill="#fbfbfa" stroke="#9aa3ae" stroke-width="0.8"/>
+<rect x="358.0" y="54.0" width="102.0" height="100.0" rx="3" fill="white" stroke="#9aa3ae" stroke-width="1.0"/>
+<text x="365.0" y="70.0" font-size="11.5" text-anchor="start" font-weight="bold" fill="#111111">CDU</text>
+<text x="453.0" y="70.0" font-size="11.5" text-anchor="end" font-weight="bold" fill="#111111">× 5</text>
+<rect x="370.0" y="82.0" width="16.0" height="30.0" rx="1.5" fill="white" stroke="#8a929b" stroke-width="0.9"/>
+<polyline points="373,85.0 383,89.8 373,94.6 383,99.4 373,104.2 383,109.0" fill="none" stroke="#8a929b" stroke-width="0.9"/>
+<text x="378.0" y="126.0" font-size="9.8" text-anchor="middle" font-weight="normal" fill="#111111">HX</text>
+<circle cx="416" cy="96" r="6.5" fill="#eceef1" stroke="#8a929b" stroke-width="0.9"/>
+<path d="M413.4,92.4 L419.6,96 L413.4,99.6 Z" fill="#8a929b"/>
+<circle cx="438" cy="96" r="6.5" fill="#eceef1" stroke="#8a929b" stroke-width="0.9"/>
+<path d="M435.4,92.4 L441.6,96 L435.4,99.6 Z" fill="#8a929b"/>
+<text x="427.0" y="120.0" font-size="9.8" text-anchor="middle" font-weight="normal" fill="#111111">2 pumps</text>
+<rect x="382.1" y="133.0" width="53.8" height="16.0" rx="8" fill="#F2A93B" stroke="none" stroke-width="1.0"/>
+<text x="409.0" y="144.6" font-size="9.8" text-anchor="middle" font-weight="bold" fill="#2b1d00">Pump Δp</text>
+<rect x="344.3" y="166.0" width="129.4" height="16.0" rx="8" fill="white" stroke="#9aa3ae" stroke-width="0.9"/>
+<text x="409.0" y="177.6" font-size="9.8" text-anchor="middle" font-weight="normal" fill="#111111">Supply fixed at 20 °C</text>
+<path d="M476.0,100.0 L498.0,100.0" fill="none" stroke="#3775BA" stroke-width="1.7" marker-end="url(#a-cold)"/>
+<path d="M498.0,122.0 L476.0,122.0" fill="none" stroke="#B64342" stroke-width="1.7" marker-end="url(#a-warm)"/>
+<rect x="508.0" y="46.0" width="108.0" height="100.0" rx="3" fill="#fbfbfa" stroke="#9aa3ae" stroke-width="0.8"/>
+<rect x="504.0" y="50.0" width="108.0" height="100.0" rx="3" fill="#fbfbfa" stroke="#9aa3ae" stroke-width="0.8"/>
+<rect x="500.0" y="54.0" width="108.0" height="100.0" rx="3" fill="white" stroke="#9aa3ae" stroke-width="1.0"/>
+<text x="507.0" y="70.0" font-size="11.5" text-anchor="start" font-weight="bold" fill="#111111">Rack</text>
+<text x="601.0" y="70.0" font-size="11.5" text-anchor="end" font-weight="bold" fill="#111111">× 3</text>
+<path d="M507.5,83.0 L520.5,92.0 L520.5,83.0 L507.5,92.0 Z" fill="white" stroke="#555c63" stroke-width="0.9"/>
+<rect x="527.0" y="79.0" width="74.0" height="17.0" rx="2" fill="#e2b4b3" stroke="none" stroke-width="1.0"/>
+<text x="564.0" y="91.0" font-size="9.8" text-anchor="middle" font-weight="normal" fill="#111111">Blade group 1</text>
+<path d="M507.5,107.0 L520.5,116.0 L520.5,107.0 L507.5,116.0 Z" fill="white" stroke="#555c63" stroke-width="0.9"/>
+<rect x="527.0" y="103.0" width="74.0" height="17.0" rx="2" fill="#e2b4b3" stroke="none" stroke-width="1.0"/>
+<text x="564.0" y="115.0" font-size="9.8" text-anchor="middle" font-weight="normal" fill="#111111">Blade group 2</text>
+<path d="M507.5,131.0 L520.5,140.0 L520.5,131.0 L507.5,140.0 Z" fill="white" stroke="#555c63" stroke-width="0.9"/>
+<rect x="527.0" y="127.0" width="74.0" height="17.0" rx="2" fill="#e2b4b3" stroke="none" stroke-width="1.0"/>
+<text x="564.0" y="139.0" font-size="9.8" text-anchor="middle" font-weight="normal" fill="#111111">Blade group 3</text>
+<rect x="489.3" y="166.0" width="129.4" height="16.0" rx="8" fill="white" stroke="#9aa3ae" stroke-width="0.9"/>
+<text x="554.0" y="177.6" font-size="9.8" text-anchor="middle" font-weight="normal" fill="#111111">Valves split by power</text>
+<rect x="644.0" y="80.0" width="44.0" height="30.0" rx="3" fill="#f8ecec" stroke="#d38e8e" stroke-width="0.8"/>
+<rect x="641.0" y="83.0" width="44.0" height="30.0" rx="3" fill="#f8ecec" stroke="#d38e8e" stroke-width="0.8"/>
+<rect x="638.0" y="86.0" width="44.0" height="30.0" rx="3" fill="#f0d9d9" stroke="#B64342" stroke-width="1.0"/>
+<polyline points="640,110 644,106 648,108 651,97 655,99 659,96 663,109 667,107 671,100 675,101 680,95" fill="none" stroke="#B64342" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="688.0" y="134.0" font-size="9.8" text-anchor="end" font-weight="bold" fill="#111111">IT heat load</text>
+<path d="M635.0,101.0 L619.0,101.0" fill="none" stroke="#B64342" stroke-width="1.3" marker-end="url(#a-heat)"/>
+<rect x="14.0" y="188.0" width="30.0" height="16.0" rx="8" fill="#F2A93B" stroke="none" stroke-width="1.0"/>
+<text x="51.0" y="199.6" font-size="10.5" text-anchor="start" font-weight="normal" fill="#111111">Set by a controller</text>
+<rect x="170.0" y="188.0" width="30.0" height="16.0" rx="8" fill="white" stroke="#9aa3ae" stroke-width="0.9"/>
+<text x="207.0" y="199.6" font-size="10.5" text-anchor="start" font-weight="normal" fill="#111111">Fixed rule</text>
+<rect x="4.0" y="218.0" width="692.0" height="206.0" rx="6" fill="#fafafa" stroke="#d4d6d9" stroke-width="1.0"/>
+<text x="14.0" y="238.0" font-size="13" text-anchor="start" font-weight="bold" fill="#111111">(b) Controller design</text>
+<rect x="14.0" y="280.0" width="100.0" height="28.0" rx="3" fill="white" stroke="#9aa3ae" stroke-width="1.0"/>
+<text x="20.0" y="292.0" font-size="10.5" text-anchor="start" font-weight="bold" fill="#111111">Wet-bulb</text>
+<text x="20.0" y="303.5" font-size="9.8" text-anchor="start" font-weight="normal" fill="#111111">Now</text>
+<path d="M114.0,294.0 L134.0,294.0" fill="none" stroke="#3e4a55" stroke-width="1.0" marker-end="url(#a-dark)"/>
+<rect x="14.0" y="314.0" width="100.0" height="28.0" rx="3" fill="white" stroke="#9aa3ae" stroke-width="1.0"/>
+<text x="20.0" y="326.0" font-size="10.5" text-anchor="start" font-weight="bold" fill="#111111">IT heat load</text>
+<text x="20.0" y="337.5" font-size="9.8" text-anchor="start" font-weight="normal" fill="#111111">Last 60 min</text>
+<path d="M114.0,328.0 L122.0,328.0" fill="none" stroke="#3e4a55" stroke-width="1.0"/>
+<rect x="14.0" y="348.0" width="100.0" height="28.0" rx="3" fill="white" stroke="#9aa3ae" stroke-width="1.0"/>
+<text x="20.0" y="360.0" font-size="10.5" text-anchor="start" font-weight="bold" fill="#111111">Plant sensors</text>
+<text x="20.0" y="371.5" font-size="9.8" text-anchor="start" font-weight="normal" fill="#111111">Last 30 min</text>
+<path d="M114.0,362.0 L122.0,362.0" fill="none" stroke="#3e4a55" stroke-width="1.0"/>
+<path d="M122.0,328.0 L122.0,394.0" fill="none" stroke="#3e4a55" stroke-width="1.0"/>
+<path d="M122.0,394.0 L572.0,394.0" fill="none" stroke="#3e4a55" stroke-width="1.0"/>
+<path d="M211.0,394.0 L211.0,382.0" fill="none" stroke="#3e4a55" stroke-width="1.0" marker-end="url(#a-dark)"/>
+<path d="M388.0,394.0 L388.0,382.0" fill="none" stroke="#3e4a55" stroke-width="1.0" marker-end="url(#a-dark)"/>
+<path d="M572.0,394.0 L572.0,382.0" fill="none" stroke="#3e4a55" stroke-width="1.0" marker-end="url(#a-dark)"/>
+<text x="136.0" y="409.0" font-size="9.8" text-anchor="start" font-weight="normal" fill="#111111">Each CDU controller reads only its own CDU; the tower reads the totals</text>
+<rect x="136.0" y="278.0" width="150.0" height="102.0" rx="3" fill="white" stroke="#0F4D92" stroke-width="1.0"/>
+<g transform="translate(143,283) scale(1.15)" fill="none" stroke="#0F4D92" stroke-width="1.1"><line x1="6.5" y1="0.8" x2="6.5" y2="3"/><circle cx="6.5" cy="0.8" r="0.9" fill="#0F4D92"/><rect x="1" y="3" width="11" height="9" rx="2.2" fill="white"/><circle cx="4.3" cy="6.8" r="1.1" fill="#0F4D92" stroke="none"/><circle cx="8.7" cy="6.8" r="1.1" fill="#0F4D92" stroke="none"/><line x1="4.5" y1="9.6" x2="8.5" y2="9.6"/></g>
+<text x="163.0" y="295.0" font-size="11.5" text-anchor="start" font-weight="bold" fill="#111111">Tower controller</text>
+<text x="144.0" y="318.0" font-size="10.5" text-anchor="start" font-weight="normal" fill="#111111">Tower model (GRU)</text>
+<text x="144.0" y="334.0" font-size="10.5" text-anchor="start" font-weight="normal" fill="#111111">Tries 10 tower offsets</text>
+<rect x="162.5" y="359.0" width="97.0" height="16.0" rx="8" fill="#F2A93B" stroke="none" stroke-width="1.0"/>
+<text x="211.0" y="370.6" font-size="9.8" text-anchor="middle" font-weight="bold" fill="#2b1d00">Tower set-point</text>
+<rect x="302.0" y="278.0" width="172.0" height="102.0" rx="3" fill="white" stroke="#0F4D92" stroke-width="1.0"/>
+<g transform="translate(309,283) scale(1.15)" fill="none" stroke="#0F4D92" stroke-width="1.1"><line x1="6.5" y1="0.8" x2="6.5" y2="3"/><circle cx="6.5" cy="0.8" r="0.9" fill="#0F4D92"/><rect x="1" y="3" width="11" height="9" rx="2.2" fill="white"/><circle cx="4.3" cy="6.8" r="1.1" fill="#0F4D92" stroke="none"/><circle cx="8.7" cy="6.8" r="1.1" fill="#0F4D92" stroke="none"/><line x1="4.5" y1="9.6" x2="8.5" y2="9.6"/></g>
+<text x="329.0" y="295.0" font-size="11.5" text-anchor="start" font-weight="bold" fill="#111111">CDU 1 controller</text>
+<path d="M325,316 L347,303 L347,311 Z" fill="#dcdfe3"/>
+<polyline points="310,316 315,313 320,317 325,315.5" fill="none" stroke="#555c63" stroke-width="1"/>
+<path d="M325.0,315.5 L347.0,310.0" fill="none" stroke="#0F4D92" stroke-width="1.2"/>
+<path d="M325.0,315.5 L347.0,303.5" fill="none" stroke="#0F4D92" stroke-width="0.9" stroke-dasharray="2,1.4"/>
+<text x="353.0" y="309.0" font-size="10.5" text-anchor="start" font-weight="normal" fill="#111111">Forecast (1D-CNN)</text>
+<text x="353.0" y="321.0" font-size="10.5" text-anchor="start" font-weight="normal" fill="#111111">P50 and P90</text>
+<text x="310.0" y="336.0" font-size="10.5" text-anchor="start" font-weight="normal" fill="#111111">CDU model (GRU)</text>
+<text x="310.0" y="350.0" font-size="10.5" text-anchor="start" font-weight="normal" fill="#111111">Tries 5 Δp levels per offset</text>
+<rect x="361.1" y="359.0" width="53.8" height="16.0" rx="8" fill="#F2A93B" stroke="none" stroke-width="1.0"/>
+<text x="388.0" y="370.6" font-size="9.8" text-anchor="middle" font-weight="bold" fill="#2b1d00">Pump Δp</text>
+<rect x="500.0" y="270.0" width="160.0" height="102.0" rx="3" fill="#fbfbfa" stroke="#9aa3ae" stroke-width="0.8"/>
+<rect x="496.0" y="274.0" width="160.0" height="102.0" rx="3" fill="#fbfbfa" stroke="#9aa3ae" stroke-width="0.8"/>
+<rect x="492.0" y="278.0" width="160.0" height="102.0" rx="3" fill="white" stroke="#0F4D92" stroke-width="1.0"/>
+<g transform="translate(499,283) scale(1.15)" fill="none" stroke="#0F4D92" stroke-width="1.1"><line x1="6.5" y1="0.8" x2="6.5" y2="3"/><circle cx="6.5" cy="0.8" r="0.9" fill="#0F4D92"/><rect x="1" y="3" width="11" height="9" rx="2.2" fill="white"/><circle cx="4.3" cy="6.8" r="1.1" fill="#0F4D92" stroke="none"/><circle cx="8.7" cy="6.8" r="1.1" fill="#0F4D92" stroke="none"/><line x1="4.5" y1="9.6" x2="8.5" y2="9.6"/></g>
+<text x="519.0" y="295.0" font-size="11.5" text-anchor="start" font-weight="bold" fill="#111111">CDU 2–5 controllers</text>
+<text x="500.0" y="316.0" font-size="10.5" text-anchor="start" font-weight="normal" fill="#111111">Same design as CDU 1</text>
+<text x="500.0" y="330.0" font-size="9.8" text-anchor="start" font-weight="normal" fill="#111111">Each with its own forecast</text>
+<rect x="545.1" y="359.0" width="53.8" height="16.0" rx="8" fill="#F2A93B" stroke="none" stroke-width="1.0"/>
+<text x="572.0" y="370.6" font-size="9.8" text-anchor="middle" font-weight="bold" fill="#2b1d00">Pump Δp</text>
+<path d="M211.0,266.0 L572.0,266.0" fill="none" stroke="#3e4a55" stroke-width="1.0"/>
+<path d="M211.0,266.0 L211.0,278.0" fill="none" stroke="#3e4a55" stroke-width="1.0"/>
+<circle cx="211.0" cy="266" r="1.8" fill="#3e4a55"/>
+<path d="M388.0,266.0 L388.0,278.0" fill="none" stroke="#3e4a55" stroke-width="1.0"/>
+<circle cx="388.0" cy="266" r="1.8" fill="#3e4a55"/>
+<path d="M572.0,266.0 L572.0,270.0" fill="none" stroke="#3e4a55" stroke-width="1.0"/>
+<circle cx="572.0" cy="266" r="1.8" fill="#3e4a55"/>
+<text x="217.0" y="259" font-size="10.5" fill="#111111">Supply plans <tspan font-style="italic">θ</tspan><tspan font-size="7.5" dy="2.2" font-style="italic">o</tspan></text>
+<path d="M309.0,255.5 L331.0,255.5" fill="none" stroke="#3e4a55" stroke-width="1.2" marker-end="url(#a-dark)"/>
+<text x="566.0" y="259" font-size="10.5" text-anchor="end" fill="#111111">Costs <tspan font-style="italic">J</tspan><tspan font-size="7.5" dy="2.2" font-style="italic">c</tspan><tspan dy="-2.2">(</tspan><tspan font-style="italic">o</tspan><tspan>)</tspan></text>
+<path d="M500.0,255.5 L478.0,255.5" fill="none" stroke="#3e4a55" stroke-width="1.2" marker-end="url(#a-dark)"/>
+</svg>

@@ -1,0 +1,18 @@
+name: tmpc
+channels:
+  - conda-forge
+dependencies:
+  - python=3.10
+  - pyfmi            # only for scripts/fmu_check.py (LC-Opt's reference simulator)
+  - gymnasium
+  - numpy
+  - pandas
+  - pyarrow          # only to rebuild the traces
+  - scipy
+  - threadpoolctl
+  - matplotlib
+  - librsvg          # only for the two diagrams (rsvg-convert)
+  - pip
+  - pip:
+      - torch>=2.1
+      - -e .

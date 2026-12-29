@@ -1,0 +1,38 @@
+{
+ "variant": "mlp",
+ "env": "CoolingEnv",
+ "reward": "lcopt",
+ "actions": "lcopt",
+ "max_steps": 2000000,
+ "eval_every": 20000,
+ "patience": 40,
+ "seed": 1,
+ "gamma": 0.8,
+ "action_std": 0.6,
+ "update_timestep": 480,
+ "tower_offsets": [
+  -2.0,
+  -1.0,
+  -0.5,
+  0.0,
+  0.5,
+  1.0,
+  2.0,
+  3.0,
+  4.0
+ ],
+ "pump_ref_kW": 6.5,
+ "warn_C": 38.0,
+ "limit_C": 40.0,
+ "warn_weight": 0.1,
+ "limit_penalty": 10.0,
+ "select_trace": "acme_train",
+ "val_blocks": [
+  12,
+  708,
+  1410
+ ],
+ "eval_hours": 8,
+ "viol_tol_Kh": 0.01,
+ "threads": 1
+}

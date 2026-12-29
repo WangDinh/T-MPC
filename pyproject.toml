@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tmpc"
+version = "1.0.0"
+description = "T-MPC: thermal model predictive control of a liquid-cooled data center"
+requires-python = ">=3.10"
+license = { file = "LICENSE" }
+dependencies = ["numpy", "pandas", "scipy", "threadpoolctl", "torch>=2.1", "gymnasium", "matplotlib"]
+
+[project.optional-dependencies]
+data = ["pyarrow", "openpyxl"]       # rebuild the traces from the source datasets
+
+[tool.setuptools.packages.find]
+include = ["tmpc*"]
+
+[tool.setuptools.package-data]
+"tmpc.plant" = ["*.json"]

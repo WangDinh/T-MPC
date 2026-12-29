@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+*.egg-info/
+.ipynb_checkpoints/
+*.partial
+results/fmu_logs/
+results/daily/fmu_check/
+figures/previews/
+data/source/
+data/plant_rollouts/
+# rebuilt locally: warm states of the training trace, scaling and climate traces, the 103 MB multi-quantile forecaster
+data/plant_states/acme_train_*.pkl
+data/traces/weather_*.npz
+data/traces/*_c[0-9]*.npz
+data/traces/acme_*_*_*.npz
+models/forecast/cnn1d_mq_L60.pt
